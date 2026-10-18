@@ -1,0 +1,29 @@
+.F...F...
+======================================================================
+FAIL: test_axis_matrix_requires_read_and_is_reported (__main__.LogTests.test_axis_matrix_requires_read_and_is_reported)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\test_portal_physics_probe_log.py", line 57, in test_axis_matrix_requires_read_and_is_reported
+    self.assertEqual(result['quality'],'partial')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'complete' != 'partial'
+- complete
++ partial
+
+
+======================================================================
+FAIL: test_invalidated_capture_is_never_complete (__main__.LogTests.test_invalidated_capture_is_never_complete)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\test_portal_physics_probe_log.py", line 49, in test_invalidated_capture_is_never_complete
+    self.assertEqual(result['quality'],'partial',reason)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'complete' != 'partial'
+- complete
++ partial
+ : binding-changed
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+FAILED (failures=2)

@@ -1,0 +1,29 @@
+PortalPhysicsProbeTests.cpp
+tests\PortalPhysicsProbeTests.cpp(43): error C2660: “PortalPhysicsProbePolicy::Capture::Start”: 函数不接受 2 个参数
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(20): note: 参见“PortalPhysicsProbePolicy::Capture::Start”的声明
+tests\PortalPhysicsProbeTests.cpp(43): note: 尝试匹配参数列表“(int, int)”时
+tests\PortalPhysicsProbeTests.cpp(44): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(46): error C2660: “PortalPhysicsProbePolicy::Capture::Start”: 函数不接受 2 个参数
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(20): note: 参见“PortalPhysicsProbePolicy::Capture::Start”的声明
+tests\PortalPhysicsProbeTests.cpp(46): note: 尝试匹配参数列表“(int, int)”时
+tests\PortalPhysicsProbeTests.cpp(48): error C2039: "BindController": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(49): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(50): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(51): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(52): error C2039: "BindController": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(53): error C2039: "BindController": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(54): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(55): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(56): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明
+tests\PortalPhysicsProbeTests.cpp(57): error C2039: "Relevant": 不是 "PortalPhysicsProbePolicy::Capture" 的成员
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/PortalPhysicsProbePolicy.h(14): note: 参见“PortalPhysicsProbePolicy::Capture”的声明

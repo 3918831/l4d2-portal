@@ -55,6 +55,7 @@
     <ClCompile Include="Portal\PortalEyeContinuity.cpp" />
     <ClCompile Include="Portal\PortalFallWrite.cpp" />
     <ClCompile Include="Portal\PortalNativeFallProbe.cpp" />
+    <ClCompile Include="Portal\PortalPhysicsProbe.cpp" />
     <ClCompile Include="Portal\PortalViewReorientation.cpp" />
     <ClCompile Include="Portal\PortalRenderCadenceTracker.cpp" />
     <ClCompile Include="Portal\PortalTransition.cpp" />
@@ -180,6 +181,10 @@
     <ClInclude Include="Portal\PortalFallWritePolicy.h" />
     <ClInclude Include="Portal\PortalFallWriteFingerprint.h" />
     <ClInclude Include="Portal\PortalNativeFallProbe.h" />
+    <ClInclude Include="Portal\PortalPhysicsProbe.h" />
+    <ClInclude Include="Portal\PortalPhysicsProbePolicy.h" />
+    <ClInclude Include="Portal\PortalPhysicsProbeFingerprint.h" />
+    <ClInclude Include="Portal\PortalPhysicsProbeABI.h" />
     <ClInclude Include="Portal\PortalNativeFallPolicy.h" />
     <ClInclude Include="Portal\PortalNativeOriginFingerprint.h" />
     <ClInclude Include="Portal\PortalNativeCadence.h" />

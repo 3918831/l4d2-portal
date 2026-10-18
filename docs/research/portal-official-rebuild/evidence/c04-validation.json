@@ -1,0 +1,118 @@
+{
+  "baseCommit": "70f5f92",
+  "scope": "read-only diagnostic candidate; no in-game validation",
+  "artifacts": [
+    {
+      "path": ".superpowers\\artifacts\\c04-readonly-2026-10-18\\L4D2_Portal.dll",
+      "size": 1413120,
+      "sha256": "882be049f1e07a17a43b195c2dc842ccebfb1149775d2732b0a0ee64015227ae"
+    },
+    {
+      "path": ".superpowers\\artifacts\\c04-readonly-2026-10-18\\L4D2_Portal.exe",
+      "size": 58880,
+      "sha256": "a0f64e3034e3dd07b060afec82c77d934d73223f8238509fc67bf9cd27f79615"
+    },
+    {
+      "path": ".superpowers\\artifacts\\c04-readonly-2026-10-18\\L4D2_Portal.pdb",
+      "size": 9162752,
+      "sha256": "74aebf0ff961cf11e06f34e673a0b9983906dbd879bc7a680dc9e4d4b9a596b5"
+    }
+  ],
+  "preservedBspBranch": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+  "deployedDllSha256": "30e4237e7e8a610a50a87beac7b8d27c6f6d0884b56fd327ca746cc590715a51",
+  "checks": {
+    "cppPolicyAndX86SolverABI": "pass",
+    "parserSyntheticTests": 9,
+    "fileLogPolicy": "pass",
+    "fileLogRuntime": "pass",
+    "staticVtables": "pass",
+    "DebugX86Solution": "pass",
+    "c02NativeExit": 0,
+    "c02StrictAllsolidExit": 8,
+    "inGame": "not run"
+  },
+  "logs": [
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-policy-red.log",
+      "sha256": "ea6d80abc12d8bd2bce350743b853e3c73d1eb034e9d786389abea08d0f53566"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-policy-green.log",
+      "sha256": "20e4b6e0bd852a1faae874b56ed8249834a0c3f47bd6fc613a6b21180d13d0a2"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-parser-red.log",
+      "sha256": "a73074508dc53f7321a80c486dcbd76a3cc04855091682d3814b7dd1fee04219"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-parser-green.log",
+      "sha256": "f18d65baf99ae215e614d0870c74c1ec4e56546756f73058af668f717d84da3c"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-fingerprint-red.log",
+      "sha256": "7c2ee2542af80fde09e7dcbe5c8107d3b9285778dcd7255e65cd899c1d53317e"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-filelog-policy.log",
+      "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-filelog-runtime.log",
+      "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-build.log",
+      "sha256": "39e3eb41fd381a48697d5d109220115b98f4c8f8bc2057d4f35456a5311fdcc3"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-c02-native.log",
+      "sha256": "9cd38a9b90a9d5ebd17fc30a8598264f7fc4d59e3d644adabebed8a9dc2e5bd5"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-c02-strict.log",
+      "sha256": "85dc1eb252c0f62bd6f2d116d7ed4f34adc7e974364b6a01532cb2fad70f029c"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-review-parser-red.log",
+      "sha256": "dfd36b854a1c898e83a8ab48cc976dd251285a20177d74e38ad4a62b5f52421d"
+    },
+    {
+      "path": "docs\\research\\portal-official-rebuild\\evidence\\c04-review-epoch-red.log",
+      "sha256": "c1f3ce734f9743dce8c557cab28ed6bfe63d15fc8940df5aee0ef3ce14ecb0d6"
+    }
+  ],
+  "sources": [
+    {
+      "path": "src\\Portal\\PortalPhysicsProbe.cpp",
+      "sha256": "078948d8602bc35237df1c1b09d433937ce8514348933150ec02a3d9884f91c1"
+    },
+    {
+      "path": "src\\Portal\\PortalPhysicsProbe.h",
+      "sha256": "7051e9cda9c4e580ec4fe9e7e84230abc5d83f15edc49559225acc36ddd635c0"
+    },
+    {
+      "path": "src\\Portal\\PortalPhysicsProbeABI.h",
+      "sha256": "3d005f0905b8799f938fb2590f8f7337d2075376c21f0998258b241bdcd5be4c"
+    },
+    {
+      "path": "src\\Portal\\PortalPhysicsProbeFingerprint.h",
+      "sha256": "98505a5c89885be731c52fa3c398690eeb4faee604018bcc3f6034cc97321042"
+    },
+    {
+      "path": "src\\Portal\\PortalPhysicsProbePolicy.h",
+      "sha256": "58223457066463252ad8124f0981023edc3cf63f156f16fec6b944478681972d"
+    },
+    {
+      "path": "tools\\analyze_portal_physics_probe.py",
+      "sha256": "99c980ccd5e53dd2181fc623acd41fd379cac44dbd3608af5e887e4bb040a57f"
+    },
+    {
+      "path": "tests\\PortalPhysicsProbeTests.cpp",
+      "sha256": "36696bbd0bed4e89a790c430927c4fbea17b73c85f6a65cb158f36b15f29f71e"
+    },
+    {
+      "path": "tests\\test_portal_physics_probe_log.py",
+      "sha256": "cbe3bef43f56ce963cb17f2c053f9ef8189be4c35f94813bd845b43b167302c3"
+    }
+  ]
+}

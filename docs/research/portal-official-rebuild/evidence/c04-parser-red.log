@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\test_portal_physics_probe_log.py", line 6, in <module>
+    probe=importlib.util.module_from_spec(spec); spec.loader.exec_module(probe)
+                                                 ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 755, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 892, in get_code
+  File "<frozen importlib._bootstrap_external>", line 950, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\tools\\analyze_portal_physics_probe.py'

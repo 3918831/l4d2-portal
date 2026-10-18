@@ -1,0 +1,117 @@
+生成启动时间为 2026/10/18 19:55:36。
+
+节点 1 上的项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)。
+ValidateSolutionConfiguration:
+  正在生成解决方案配置“Debug|x86”。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(2) (默认目标)。
+InitializeBuildStatus:
+  正在创建“DebugC02Fresh\l4d2_base.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“DebugC02Fresh\l4d2_base.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D PORTAL_RENDER_MODE=1 /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /permissive- /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"DebugC02Fresh\\" /Fd"DebugC02Fresh\vc142.pdb" /external:W3 /Gd /TP /wd4819 /analyze- /FC /errorReport:queue /D "_CRT_SECURE_NO_WARNINGS" Portal\PortalPhysicsProbe.cpp
+  PortalPhysicsProbe.cpp
+  所有输出均为最新。
+Link:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"DebugC02Fresh\L4D2_Portal.dll" /INCREMENTAL /ILK:"DebugC02Fresh\L4D2_Portal.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"DebugC02Fresh\L4D2_Portal.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"DebugC02Fresh\L4D2_Portal.lib" /MACHINE:X86 /DLL DebugC02Fresh\DllMain.obj
+  DebugC02Fresh\Entry.obj
+  DebugC02Fresh\EnginePrediction.obj
+  DebugC02Fresh\ESP.obj
+  DebugC02Fresh\NoSpread.obj
+  DebugC02Fresh\Vars.obj
+  DebugC02Fresh\BaseClient.obj
+  DebugC02Fresh\BasePlayer.obj
+  DebugC02Fresh\ClientMode.obj
+  DebugC02Fresh\ClientPrediction.obj
+  DebugC02Fresh\ServerPlayerRunCommand.obj
+  DebugC02Fresh\CL_Main.obj
+  DebugC02Fresh\Weapon_Pistol.obj
+  DebugC02Fresh\EngineServer.obj
+  DebugC02Fresh\EngineTrace.obj
+  DebugC02Fresh\RenderView.obj
+  DebugC02Fresh\EngineVGui.obj
+  DebugC02Fresh\CCSGameMovement.obj
+  DebugC02Fresh\Hooks.obj
+  DebugC02Fresh\ModelRenderSystem.obj
+  DebugC02Fresh\ModelRender.obj
+  DebugC02Fresh\SequenceTransitioner.obj
+  DebugC02Fresh\TerrorGameRules.obj
+  DebugC02Fresh\TerrorPlayer.obj
+  DebugC02Fresh\WndProc.obj
+  DebugC02Fresh\weapon_portalgun.obj
+  DebugC02Fresh\L4D2_Portal.obj
+  DebugC02Fresh\PortalBspData.obj
+  DebugC02Fresh\PortalBspQuery.obj
+  DebugC02Fresh\PortalBspCollisionCarver.obj
+  DebugC02Fresh\PortalBspPhase1.obj
+  DebugC02Fresh\PortalBspCommands.obj
+  DebugC02Fresh\PortalPlacementFloorSnap.obj
+  DebugC02Fresh\PortalCollisionBridge.obj
+  DebugC02Fresh\PortalStage1Probe.obj
+  DebugC02Fresh\PortalPlayerTeleport.obj
+  DebugC02Fresh\PortalEyeContinuity.obj
+  DebugC02Fresh\PortalFallWrite.obj
+  DebugC02Fresh\PortalNativeFallProbe.obj
+  DebugC02Fresh\PortalPhysicsProbe.obj
+  DebugC02Fresh\PortalViewReorientation.obj
+  DebugC02Fresh\PortalRenderCadenceTracker.obj
+  DebugC02Fresh\PortalTransition.obj
+  DebugC02Fresh\PortalTransitionDecision.obj
+  DebugC02Fresh\PortalTransitionSimulator.obj
+  DebugC02Fresh\PortalVisualContinuityDiagnostics.obj
+  DebugC02Fresh\PortalVisualContinuityTracker.obj
+  DebugC02Fresh\PortalTransform.obj
+  DebugC02Fresh\PortalNearViewRenderPolicy.obj
+  DebugC02Fresh\PortalRenderFixGeometry.obj
+  DebugC02Fresh\PortalRenderFixMeshWriter.obj
+  DebugC02Fresh\PortalRenderFixRenderer.obj
+  DebugC02Fresh\prop_portal.obj
+  DebugC02Fresh\DrawManager.obj
+  DebugC02Fresh\GameUtil.obj
+  DebugC02Fresh\KeyValues.obj
+  DebugC02Fresh\basehandle.obj
+  DebugC02Fresh\checksum_md5.obj
+  DebugC02Fresh\convar.obj
+  DebugC02Fresh\ServerDataMap.obj
+  DebugC02Fresh\SDK.obj
+  DebugC02Fresh\buffer.obj
+  DebugC02Fresh\hde32.obj
+  DebugC02Fresh\hde64.obj
+  DebugC02Fresh\hook.obj
+  DebugC02Fresh\trampoline.obj
+  DebugC02Fresh\Interface.obj
+  DebugC02Fresh\PortalFileLog.obj
+  DebugC02Fresh\Math.obj
+  DebugC02Fresh\NetVarManager.obj
+  DebugC02Fresh\Offsets.obj
+  DebugC02Fresh\PortalBspOffset.obj
+  DebugC02Fresh\Pattern.obj
+  DebugC02Fresh\Util.obj
+  DebugC02Fresh\VFunc.obj
+  DebugC02Fresh\CVarManager.obj
+  DebugC02Fresh\TestCVar.obj
+  DebugC02Fresh\TestCommands.obj
+  l4d2_base.vcxproj -> G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\DebugC02Fresh\L4D2_Portal.dll
+FinalizeBuildStatus:
+  正在删除文件“DebugC02Fresh\l4d2_base.tlog\unsuccessfulbuild”。
+  正在对“DebugC02Fresh\l4d2_base.tlog\l4d2_base.lastbuildstate”执行 Touch 任务。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标)的操作。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(3) (默认目标)。
+InitializeBuildStatus:
+  正在创建“DebugC02Fresh\Launcher.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“DebugC02Fresh\Launcher.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  所有输出均为最新。
+Link:
+  所有输出均为最新。
+  Launcher.vcxproj -> G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\DebugC02Fresh\L4D2_Portal.exe
+FinalizeBuildStatus:
+  正在删除文件“DebugC02Fresh\Launcher.tlog\unsuccessfulbuild”。
+  正在对“DebugC02Fresh\Launcher.tlog\Launcher.lastbuildstate”执行 Touch 任务。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(默认目标)的操作。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)的操作。
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:01.94

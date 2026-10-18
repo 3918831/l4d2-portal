@@ -1,0 +1,131 @@
+{
+  "baseCommit": "70f5f92",
+  "modules": [
+    {
+      "name": "server.dll",
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\server.dll",
+      "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+      "timestamp": "0x67465b02",
+      "imageSize": "0x982000",
+      "targets": [
+        {
+          "name": "PostThink",
+          "rva": "0x16fe40",
+          "first16": "558bec81ec80000000a1d8db7c1033c5",
+          "mask": "ffffffffffffffffffff00000000ffff"
+        },
+        {
+          "name": "UpdatePosition",
+          "rva": "0x170230",
+          "first16": "558bec83ec0856578bf98a873c010000",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        },
+        {
+          "name": "ShadowUpdate",
+          "rva": "0x2fb910",
+          "first16": "558bec568bf18b068b90e4070000ffd2",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        },
+        {
+          "name": "ShouldCollide",
+          "rva": "0x137130",
+          "first16": "558bec83ec1c538bd9ff83580100008b",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        }
+      ],
+      "verifiedVtableBindings": [
+        {
+          "table": "0x6973b4",
+          "slot": 169,
+          "entry": "0x2fb910"
+        },
+        {
+          "table": "0x661d24",
+          "slot": 169,
+          "entry": "0x23f960"
+        },
+        {
+          "table": "0x62d9c4",
+          "slot": 169,
+          "entry": "0x177640"
+        },
+        {
+          "table": "0x6249b8",
+          "slot": 0,
+          "entry": "0x137130"
+        }
+      ]
+    },
+    {
+      "name": "vphysics.dll",
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+      "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+      "timestamp": "0x6716e697",
+      "imageSize": "0x1b5000",
+      "targets": [
+        {
+          "name": "ControllerUpdate",
+          "rva": "0x99250",
+          "first16": "538bdc83ec0883e4f083c404558b6b04",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        },
+        {
+          "name": "ShadowPosition",
+          "rva": "0x9ab90",
+          "first16": "538bdc83ec0883e4f083c404558b6b04",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        },
+        {
+          "name": "ShadowVelocity",
+          "rva": "0x995e0",
+          "first16": "538bdc83ec0883e4f083c404558b6b04",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        },
+        {
+          "name": "TraceBox",
+          "rva": "0x81430",
+          "first16": "558bec83c1045de9f4800200cccccccc",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        },
+        {
+          "name": "DestroyCollide",
+          "rva": "0x83df0",
+          "first16": "558bec8b411448568b7508781d8b4908",
+          "mask": "ffffffffffffffffffffffffffffffff"
+        }
+      ],
+      "verifiedVtableBindings": [
+        {
+          "table": "0x1607d0",
+          "slot": 1,
+          "entry": "0x99250"
+        },
+        {
+          "table": "0x1607d0",
+          "slot": 6,
+          "entry": "0x9ab90"
+        },
+        {
+          "table": "0x1607d0",
+          "slot": 9,
+          "entry": "0x995e0"
+        },
+        {
+          "table": "0x15f0b8",
+          "slot": 36,
+          "entry": "0x81430"
+        },
+        {
+          "table": "0x15f0b8",
+          "slot": 16,
+          "entry": "0x83df0"
+        },
+        {
+          "table": "0x15fa30",
+          "slot": 33,
+          "entry": "0x8add0"
+        }
+      ]
+    }
+  ]
+}

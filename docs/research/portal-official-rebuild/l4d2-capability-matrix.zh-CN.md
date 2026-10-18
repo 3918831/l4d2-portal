@@ -15,7 +15,7 @@
 | C01 原几何提取 | brush 子集已运行证明（历史）；其他缺口 | 旧只读 BSP/EngineTrace 证据与目标 hash/RVA 对应 | 完整 static prop/displacement、表面数据、换图后缓存均正确 |
 | C02 碰撞模型 | 合成模型查询已运行证明（独立进程）；完整接入有缺口 | 已核对真实 engine caller；23 类场景/122 查询、101 创建/释放调用；严格 allsolid 几何反例保留 | 真实几何/材质、movement 重叠语义、游戏内寿命、完整门洞或内存无泄漏 |
 | C03 movement 覆盖 | 入口部分已运行证明（历史），完整覆盖缺口 | 已装 Hooks 与 server 两个 signature 唯一匹配；双侧 vtable 候选 | 所有 ground/step/stuck/物理纠正均走同一查询 |
-| C04 玩家物理/过滤 | 仅静态证明；运行接管缺口 | solver RTTI 子表及目标函数，发现与参考不同的栈 ABI | 只过滤参与者原墙接触、刷新缓存且不被 shadow 拉回 |
+| C04 玩家物理/过滤 | 静态 ABI 与只读采集候选；待游戏证据 | target/controller/shadow 链；solver 六参数来源/子对象/安装；限时采集及解析器 | 自然调用时序、只过滤参与者原墙接触、刷新缓存且不被 shadow 拉回 |
 | C05 远端实体阻挡 | 缺口 | 官方 transformed collideable 语义和现有实体访问基础 | 出口感染者/prop 的真实阻挡、响应及预测一致性 |
 | C06 提交/预测/历史 | BSP 已知粘滞根因及 signed fall 适配已运行证明；新路径接入缺口 | 第 27 轮同门位 A/B、第 28/29 轮回归；原生通知→存储→读回和同 cmd 状态关联 | 新碰撞路径已通过、任意朝向完整连续，或可安全改写全部 native history |
 | C07 身体/武器 | 现有门景基线；完整表示缺口 | 现有 renderer、第三人称 workaround、参考 ghost 筛选 | 手持枪 worldmodel、双侧裁切和 viewmodel 连续均已实现 |
@@ -77,6 +77,10 @@
 - **下一实验/失败信号：** 普通步行、落地、蹲伏、台阶/zero-length stuck，观察每个查询 caller+mask+player+command+result，列出绕过 TracePlayerBBox 的调用者；如果 client/server 使用不同碰撞表示或 shadow update 走原世界，则覆盖失败。对应 M3/M5/M6。
 
 ## C04：玩家物理代理、过滤和接触
+
+**2026-10-18 更新：** 已核实 solver caller `vphysics+8c64d` 六个参数的来源，末两个是两侧对象虚函数 `+160` 的返回原值，语义名称仍不确定。env slot33 的 setter、solver 实例 `server+7fcfec`、controller 子对象 this、PostThink/Update/Shadow 链均有静态证据。只读探针及解析器已准备，等待游戏普通移动与阻挡日志；没有启用过滤或物理接管。详见 [C04 本轮报告](c04-readonly-probe.zh-CN.md)。
+
+以下为 **10 月 11 日历史调查与仍适用的验证门槛**，其中“caller/参数来源未定”和“setter 未验证”已由上面的静态证据推进；运行可用性仍待确认。
 
 **当前最高风险项。** 官方机制依赖 PostThinkVPhysics/UpdateVPhysicsPosition/VPhysicsShadowUpdate 与 solver/event handler，而当前 server Teleport 日志明确仍记 `physicsSnapshot=unavailable`。
 

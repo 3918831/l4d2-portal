@@ -1,0 +1,46 @@
+identity-accepted vphysics.dll sha256=fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf
+identity-accepted engine.dll sha256=677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f
+collision_query_probe.cpp
+docs\research\portal-official-rebuild\evidence\collision_query_probe.cpp(28): warning C4324: “Ray”: 由于对齐说明符，结构被填充
+docs\research\portal-official-rebuild\evidence\collision_query_probe.cpp(61): warning C4324: “Query::Guarded”: 由于对齐说明符，结构被填充
+artifact-sha256 739cd71d5fbd9331e22b69a8ab0863de54436e9a21b32271a7b79ba00b964813 G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\.superpowers\sdd\2026-10-10-portal-official-mechanism-rebuild.zh-CN\collision_query_probe.exe
+artifact-sha256 b7eb4c08d58fdc207f90e873f9f822594fa204155f2e6c2c526aeec853fa66a6 G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\docs\research\portal-official-rebuild\evidence\collision_query_probe.cpp
+artifact-sha256 3a5122a4d37d5fd0f410ce9a2750dc0bede28e0f7ace8b25bda964b0bf4fc9ac G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\docs\research\portal-official-rebuild\evidence\collision_query_oracle.h
+slot=2 rva=00081af0 expected=00081af0
+slot=14 rva=00082780 expected=00082780
+slot=16 rva=00083df0 expected=00083df0
+slot=36 rva=00081430 expected=00081430
+slot=37 rva=00081400 expected=00081400
+point-hit fraction=0.374512 expected=0.375000 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+miss fraction=1.000000 expected=1.000000 startsolid=0 allsolid=0 normal=(0.000000,0.000000,0.000000) contents=0x0 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+yaw90 fraction=0.437012 expected=0.437500 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+yaw45 fraction=0.410921 expected=0.411612 startsolid=0 allsolid=0 normal=(-0.707107,0.707107,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+hull fraction=0.358887 expected=0.359375 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+inside fraction=0.000000 expected=0.000000 startsolid=1 allsolid=1 normal=(0.000000,0.000000,0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+translated fraction=0.374512 expected=0.375000 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+reverse fraction=0.374512 expected=0.375000 startsolid=0 allsolid=0 normal=(1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+oblique-point fraction=0.471754 expected=0.472189 startsolid=0 allsolid=0 normal=(-0.719128,0.594553,-0.359670) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+standing-hull fraction=0.374837 expected=0.375000 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+oblique-standing-hull fraction=0.379752 expected=0.379915 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+translated-asymmetric-hull fraction=0.341862 expected=0.342287 startsolid=0 allsolid=0 normal=(-0.612846,0.687739,-0.389146) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+diagonal-hull fraction=0.388502 expected=0.388822 startsolid=0 allsolid=0 normal=(-0.490218,-0.000000,-0.871600) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+zero-inside fraction=0.000000 expected=0.000000 startsolid=1 allsolid=1 normal=(0.000000,0.000000,0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+zero-outside fraction=1.000000 expected=1.000000 startsolid=0 allsolid=0 normal=(0.000000,0.000000,0.000000) contents=0x0 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+known-overlap-contract analyticAllsolid=0 nativeExpectedAllsolid=1 strictMath=1
+inside-to-outside fraction=0.000000 expected=0.000000 startsolid=1 allsolid=1 normal=(0.000000,0.000000,0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=0 fractionLeftSolid=0.000000
+inside-exit-endpoint-clear fraction=1.000000 expected=1.000000 startsolid=0 allsolid=0 normal=(0.000000,0.000000,0.000000) contents=0x0 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+contents-included fraction=0.374512 expected=0.375000 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x8 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+contents-excluded fraction=1.000000 expected=1.000000 startsolid=0 allsolid=0 normal=(0.000000,0.000000,0.000000) contents=0x0 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+mask-zero fraction=1.000000 expected=1.000000 startsolid=0 allsolid=0 normal=(0.000000,0.000000,0.000000) contents=0x0 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+contents-callback calls=2 gameData=0 pass=1
+compound-gap fraction=1.000000 expected=1.000000 startsolid=0 allsolid=0 normal=(0.000000,0.000000,0.000000) contents=0x0 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+compound-side fraction=0.468262 expected=0.468750 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+compound-wide-hull fraction=0.452637 expected=0.453125 startsolid=0 allsolid=0 normal=(-1.000000,-0.000000,-0.000000) contents=0x1 surfaceProps=0 surfaceFlags=0 guards=1 inputUnchanged=1 pass=1 fractionLeftSolid=0.000000
+created=101 destroyed=101 queries=122 pass=0 (call balance; not an allocator leak proof)
+CDynamicFunction: Loading library 'Kernel32.dll' (761C0000)
+CDynamicFunction: Lookup of 'TryEnterCriticalSection' in 'Kernel32.dll': 772B4810
+CDynamicFunction: Loading library 'psapi.dll' (75000000)
+CDynamicFunction: Lookup of 'GetProcessMemoryInfo' in 'psapi.dll': 75001530
+CDynamicFunction: Closing library 'psapi.dll' (75000000)
+CDynamicFunction: Closing library 'Kernel32.dll' (761C0000)
+native-exit=8 strictAllsolid=True

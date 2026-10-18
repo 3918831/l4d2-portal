@@ -4,6 +4,8 @@
 
 ## 版本和调用契约
 
+本日 C04 后续更新：上述实验再次复验 native contract exit 0 / strict allsolid exit 8。新增 slot36 原始 Ray/trace/callback/模型地址与自然 DestroyCollide 采集，见 [C04 报告](c04-readonly-probe.zh-CN.md)。尚无游戏日志；实际几何、最终 movement 语义及完整生命周期继续开放。
+
 实际目录为 `J:\Games\Left 4 Dead 2 v2.2.4.3\bin`；不是另一 Steam 安装目录。完整模块身份见 [M0](baseline-and-assets.zh-CN.md)及本轮 [验证记录](evidence/validation-2026-10-18.json)。
 
 - engine SHA-256：`677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f`。

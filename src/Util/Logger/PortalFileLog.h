@@ -38,6 +38,7 @@ namespace U::PortalFileLog
     };
 
     inline constexpr const char* kAlwaysNeedles[] = {
+        "PortalPhysicsProbe",
         "PortalFileLog",
         "PortalBsp",
         "PortalPhysicsMode",

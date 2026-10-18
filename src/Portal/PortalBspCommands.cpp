@@ -4,12 +4,18 @@
 #include "PortalTransitionDecision.h"
 #include "PortalPlacementFloorSnap.h"
 #include "PortalFallWrite.h"
+#include "PortalPhysicsProbe.h"
 #include "L4D2_Portal.h"
 
 #include "../SDK/L4D2/Includes/convar.h"
 #include "../Util/Logger/Logger.h"
 
 #include <cstdlib>
+
+CON_COMMAND(portal_physics_probe, "Read-only C04/C02 capture: portal_physics_probe <start|stop|status>")
+{
+    PortalPhysicsProbe::Command(args.ArgC() > 1 ? args.Arg(1) : "status");
+}
 
 CON_COMMAND(portal_server_fallfix, "Official signed fall update after portal commit: portal_server_fallfix <0|1>")
 {

@@ -1,0 +1,514 @@
+{
+  "sourceBranch": "codex/bsp-portal-traversal",
+  "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+  "targetBranch": "codex/portal-official-mechanism",
+  "targetBase": "cd636baeb5baf2568b2ed1d29827ac38a8439d1e",
+  "method": "explicit files; no merge/cherry-pick; runtime integration edits recorded separately",
+  "files": [
+    {
+      "path": "src/Portal/PortalFallWrite.cpp",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "7cd0c102431257e0f12b45775892fd599cd9d96773c02fbdeb6ed205817e0156"
+    },
+    {
+      "path": "src/Portal/PortalFallWrite.h",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "f28a3c025507f7dcbab82d4f94dcc37ac9f34effa097c9021466a0cd605262af"
+    },
+    {
+      "path": "src/Portal/PortalFallWritePolicy.h",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "69fa23fc02eb21e4dd1ab4f2388d615b8ae1b1fecf48f7f7c2a5934590954fc2"
+    },
+    {
+      "path": "src/Portal/PortalFallWriteFingerprint.h",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "e3a988da40865365da52d1eca35ddd704abba76c81a82f1789fe1bfccfb4eca0"
+    },
+    {
+      "path": "src/Portal/PortalNativeFallProbe.cpp",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "f5ff5f516f81347efef5019a863755ad7b011008b336364e2485427000d6880c"
+    },
+    {
+      "path": "src/Portal/PortalNativeFallProbe.h",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "ba966062be3521f55495f567d3f3455605c8f2b4d842916aabe21208d7ae5557"
+    },
+    {
+      "path": "src/Portal/PortalNativeFallPolicy.h",
+      "category": "fall-runtime-and-identity",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "93635ba2551cdbbd3fd310437c5cc348123ef28804a468448f3ae8261a837ef8"
+    },
+    {
+      "path": "src/Portal/PortalEyeContinuity.cpp",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "e9a73f0ec1aa8dc9c326db6064745eb37bfd077c6603be76cc105b8ed1553a8a"
+    },
+    {
+      "path": "src/Portal/PortalEyeContinuity.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "836cadc898f4dcbb95cbdd53735b750da1093e2145050ee576da391b62aa2c8f"
+    },
+    {
+      "path": "src/Portal/PortalViewReorientation.cpp",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "f22411dd27b5c04ee68e45a33fc4aecad541e0ab1fe6f719eb202ec8d7279a14"
+    },
+    {
+      "path": "src/Portal/PortalViewReorientation.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "c11aa7e46b3818652db3efb5857ad466bb7ba6179ec2a6f97d815b73c6f9c652"
+    },
+    {
+      "path": "src/Portal/PortalNativeCadence.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "08f3ad2a4f8e22835fb41535cd3374e98de774df7775086c02ba530e926761c9"
+    },
+    {
+      "path": "src/Portal/PortalNativeInterpolationPolicy.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "9cb70ede72f4cc3b85ba78a25f4b00d62e97f405e0637f6dafd0f1947e8da82b"
+    },
+    {
+      "path": "src/Portal/PortalNativePart1Policy.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "1e4389c25b1890317e37ec7104fb2acc493d7a7158c8e9cf4a070599f0625faf"
+    },
+    {
+      "path": "src/Portal/PortalNativeOriginPolicy.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "62b8067809b189a3dc946bd053a9671d9857de1379e7a82e45703a5e5c3c9a38"
+    },
+    {
+      "path": "src/Portal/PortalNativeOriginFingerprint.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "5bf9f0691d44998272b8b3943f9a779a86ecd6e1d7dcce345c19b29371749361"
+    },
+    {
+      "path": "src/Portal/PortalNativeResetPolicy.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "3358bf57715961ae768f2f6721880599f96708babfe653f7c0f56481db6c96ed"
+    },
+    {
+      "path": "src/Portal/PortalNativePredictionErrorPolicy.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "102e3a1532c81bc324eba62ef5ada5b1405e385a925ba3623903d539ff1cfbc8"
+    },
+    {
+      "path": "src/Portal/PortalNativePredictionErrorFingerprint.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "4fbbf47729fff96d62e917b500ac1aab1912674e863bd64018bb8893e91a14cc"
+    },
+    {
+      "path": "src/Portal/PortalNativeFieldPolicy.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "b563fede53fac47dd324de90ef42d59c8230bb07e986e283a9b1f8eb2f279795"
+    },
+    {
+      "path": "src/Portal/PortalNativeLoggingFingerprint.h",
+      "category": "portable-continuity-and-diagnostic-contracts",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8cfdd882b7fe01a7d801088bc4e6a729b610e0c93d14d4f5d5be9093291e868f"
+    },
+    {
+      "path": "src/Util/Logger/PortalFileLog.h",
+      "category": "logging-policy",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "3ed9dda69efb2e78cb4c1f5a7d597091ffcac8f3c46f2ce5a2cab56ae4a6d0c8"
+    },
+    {
+      "path": "tests/PortalEyeContinuityTests.cpp",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "eeddae38272c89f262347b96aea4adb42b9847dd0adfbd0ec57a67b872d60fd1"
+    },
+    {
+      "path": "tests/PortalViewReorientationTests.cpp",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "53f28f5f2016b1304d8bf5fee49ee388e75338e75d6bd2b554ad6a612b2c626a"
+    },
+    {
+      "path": "tests/PortalFallWriteTests.cpp",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "539c62c57a25455fabf0f311e9ae187e79b59b2f600d3fe867dd98c2bdb77fbc"
+    },
+    {
+      "path": "tests/PortalNativeCadenceTests.cpp",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8a015a415d4fabb9d7ccc5777d8d0286d38557953c6fc14a60199da433660066"
+    },
+    {
+      "path": "tests/PortalNativeInterpolationTests.cpp",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "2f973d0d06119f4b763823affdf87324a009b7d9dbaddbea9d536331afd11d41"
+    },
+    {
+      "path": "tests/PortalFileLogPolicyTests.cpp",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "e6e89ad777d87f809d5ff0d0493095ed397d2c2fe4996512dc567a78037f8be0"
+    },
+    {
+      "path": "tests/run_portal_fall_write_tests.cmd",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "5661b18089c8e2a1b42003ffb3e1f4070507fc10ff4823fe5d5625b586146066"
+    },
+    {
+      "path": "tests/run_portal_view_reorientation_tests.cmd",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "3f56938f237d20f7041b8e74928cdcd1eb6528eb351bc6ba6c46b046f7541c41"
+    },
+    {
+      "path": "tests/run_portal_native_cadence_tests.cmd",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "6a1242b5a141b370d00ba2ab40307001dd7a8449f6161d9bd3edefd1239d1b10"
+    },
+    {
+      "path": "tests/run_portal_native_interpolation_tests.cmd",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "f16c0628e8001f92dcf5c38a8ee0c69adfc73f1a04d248ead9f83e6b808c417a"
+    },
+    {
+      "path": "tests/audit_portal_fall_evidence.cjs",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "1a809dd9a150fe5cc4e3ebb78e2489792d4d621805eb82e27dcda9f830595961"
+    },
+    {
+      "path": "tests/fixtures/portal-fall-write-x86.hex",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "f0c894a30b2b3705f4e30fa121a488d2ec4a53e017eee6363f2d65b4e142efb2"
+    },
+    {
+      "path": "tests/fixtures/PortalNativePredictionErrorBodies.h",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "df06535da529d048c01f340e4b32d6e49ff9a2be26002ef321100e651886e6a5"
+    },
+    {
+      "path": "tests/fixtures/PortalNativeLoggingBodies.h",
+      "category": "tests-and-evidence-tool",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "559dbccb4b80290dd62f26a1b1536faf0e88eee8b3063a3bc2b9ec47ca422800"
+    },
+    {
+      "path": "docs/evidence/portal-fall-test29-acceptance.json",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "e91c1c8a3f841318e36cb9f8e70c31a227f487a154b647ea4c9fdd07fd8f92e8"
+    },
+    {
+      "path": "docs/portal-bsp-physical-traversal-and-continuity-technical-summary.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "4b9fb2e056cc7b450da8de4d1a8cacebdb46eb145cd6720bbf5e896008d98d17"
+    },
+    {
+      "path": "docs/portal-continuity-cross-scheme-reference.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "9758de6241011bd7e253173fcd1bf04ab76fced7ebdb86b2eedc7bf82a53d3be"
+    },
+    {
+      "path": "docs/portal-fall-baseline-candidate-test29.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "c63daf14ecdcf34da692f7286ab84e61a1a78b701ba3186fc4d1fde04e196b42"
+    },
+    {
+      "path": "docs/portal-fall-baseline-regression-test28.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "61404919a178da4986b0cd46b52e8d4a4d4bc71d1b4c35d5ad5571f9302745c2"
+    },
+    {
+      "path": "docs/portal-fall-baseline-worktree-audit.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "0e77bcb3f8f0479f160f903122c459da51570230bb2b633066fd27eaf9d94797"
+    },
+    {
+      "path": "docs/portal-floorwall-test13-native-cadence-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "c7be47077794ebaf04d104b2477c79fafbefd341d9610a22e7c7be70b3309ba8"
+    },
+    {
+      "path": "docs/portal-floorwall-test14-native-interpolation-boundary-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "d966b7062f01b285ea39481f0995f5b5f71755fc8a44837fa9e9b178172ecc28"
+    },
+    {
+      "path": "docs/portal-floorwall-test15-native-interpolation-call-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "a8a424fb446195549d4aafc5f421317c28d574a3b508f62d75429045a09dd3da"
+    },
+    {
+      "path": "docs/portal-floorwall-test16-part1-selection-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "d1eddb5aaf3031e629c400891f1a7a2bdbed55d4e7e96ad35e77310ca2568e74"
+    },
+    {
+      "path": "docs/portal-floorwall-test17-native-map-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "238ca7bda1dcd40b55fe349ea5e0534524b128b828a68894fedafb3344e1bed4"
+    },
+    {
+      "path": "docs/portal-floorwall-test18-origin-selection-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "42b5bd83a5f084a7801e7a1f4b59426902b408d7aadd161ee48529cd6727397f"
+    },
+    {
+      "path": "docs/portal-floorwall-test19-origin-reset-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8dc9ba7bb4a7d2e4ddbf893af15d889389e98dcc06878db2e2bd2ec64f0044e4"
+    },
+    {
+      "path": "docs/portal-floorwall-test20-prediction-reset-source-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8fcf3470324e2da412789e276a066bbbd32b2a6417f55b29c06c02fea56995b7"
+    },
+    {
+      "path": "docs/portal-floorwall-test21-player-prediction-error-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "78fa77313031cfaa41cac8063c355373e98c92b5d7f204e713185831ff55afdb"
+    },
+    {
+      "path": "docs/portal-floorwall-test22-native-fall-field-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "eb03e5801e882031dec361e997879f357dd31276711331b21cce8ff2b7376d33"
+    },
+    {
+      "path": "docs/portal-floorwall-test23-diagnostic-overhead-and-binding-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "b9273b9bc15b1d09e752ecd6575a7fa5fbe63f72d674a231fd321f5b1c5bd5c1"
+    },
+    {
+      "path": "docs/portal-floorwall-test24-cache-and-dynamic-name-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "50413ac13c075ae24f00cffc9fad77167577df6fda86312ea725aa24a0d60584"
+    },
+    {
+      "path": "docs/portal-floorwall-test25-fall-update-path-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "7eac484ba0a524edf057fbd51fe6341846333d7437e0b81baca5e380886fa5a5"
+    },
+    {
+      "path": "docs/portal-floorwall-test26-fall-update-asymmetry-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "244d0d74e1e665818a3d3766fa07f57d3be2e8686796ad6d6051ee3cfb88ea6b"
+    },
+    {
+      "path": "docs/portal-floorwall-test27-fall-write-ab-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "ed241a6c7706bfefa978adca17ad2832e075fa4d550afc32a6148cb52c590375"
+    },
+    {
+      "path": "docs/portal-floorwall-test28-baseline-regression-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "b0915054b5a87ba93dec42fbe35be9cd292c3d46d39479956a2fc34955527eb4"
+    },
+    {
+      "path": "docs/portal-floorwall-test29-candidate-acceptance-analysis.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "6e26f5daf1e50d535b87adc79077b8491fbdf4e93bd129ae3a180be9d81238d6"
+    },
+    {
+      "path": "docs/portal-native-cadence-diagnostic-test14.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "3fe47cb648154ba6d550e392f29932285d17d1fb50e4412630d69c64e33b51f4"
+    },
+    {
+      "path": "docs/portal-native-datamap-text-diagnostic-test25.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8b6d6abfdffbc5fb197cd3bcfa00e6d5f678c741146fdfd7b5d2b4be6d04eb7f"
+    },
+    {
+      "path": "docs/portal-native-fall-state-diagnostic-test23.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "c18de680813e7a5700770e2c0da2167802b37d797e00335fb3bc74d6e2be8122"
+    },
+    {
+      "path": "docs/portal-native-fall-state-low-overhead-test24.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8b56af538726bd22d8501f2ce56c5356f3cccbd2bc7d02aeed28736fb6aaa8fa"
+    },
+    {
+      "path": "docs/portal-native-fall-update-path-test26.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "c39728744fafe9e2ba7d6ed66bd40c5421d1501d23268a230bd173bdc93cca8f"
+    },
+    {
+      "path": "docs/portal-native-fall-write-test27.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "60e8ddb03b509ca8a64cd9f3238168cf197fbabfc4d5b212aebe918fe559dcf5"
+    },
+    {
+      "path": "docs/portal-native-interpolation-entry-diagnostic-test15.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "7f5cd17dea1d72c930693c8fa8cb2875c2c7690c6334bf10fd5a8931e9439e3e"
+    },
+    {
+      "path": "docs/portal-native-local-map-diagnostic-test17.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "ea7720b6efb33cce2424b307996618440482247923afddd7e64071cafa33eb02"
+    },
+    {
+      "path": "docs/portal-native-origin-reset-diagnostic-test19.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "6e1e5c02cb750e692d49dadcb817f389685f9f5fe4c23a80a649f32d8133944b"
+    },
+    {
+      "path": "docs/portal-native-origin-selection-diagnostic-test18.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "d57c21f30dc90301a7e32b0e328d729651fd96f3d472f9a4615a2fb9910305c5"
+    },
+    {
+      "path": "docs/portal-native-part1-diagnostic-test16.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "978f4035c5ab18a202ce47c2b761370779a7262dce193b23edf4264255512e6b"
+    },
+    {
+      "path": "docs/portal-native-prediction-error-owner-diagnostic-test21.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "cc510d50821f3d0871110a73bf97447ccfabed134fcb0d91563e205be92c83b0"
+    },
+    {
+      "path": "docs/portal-native-prediction-field-diagnostic-test22.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "bcf8cd8d7c7d0abdca3d65abbc44422edffb2900fbb7232296ab42e0b800cd61"
+    },
+    {
+      "path": "docs/portal-native-resetlatched-caller-diagnostic-test20.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "8bdb5b3cd01522d4def7cf59b6951b721c2781490c3edfce0116704118dd2c7d"
+    },
+    {
+      "path": "docs/portal-signed-fall-continuity-technical-asset.zh-CN.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "c5121ba87eb407595222a66322bb2bef9935cd6db83236689c64e5fe593f8c83"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-09-portal-input-adjustangles-runtime-probe.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "2e81454ae5fe499f28f71b4f6b68085358708db7087b9c3d8a5add7a997628be"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-09-portal-official-view-reorientation.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "824cf7e487cc02735f847322bc9a236fd2b61760c202647971cf263a63d6fc16"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-11-portal-convergent-tail-and-official-roll-curve.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "0be441006bb388e7e37c00e21cb632f6be184c94cb804857eeb90d1f8c7fe325"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-08-16-portal-single-eye-history-owner.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "3357ea5ceb0428925a3e41cbae51a4af06e09b8b8141dcfa497d50a128e58abd"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-16-portal-fall-baseline-acceptance.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "9322ab0ab0bca4f9a92256feb72e6c9cbda3e29edd1a350d4064564676d59c32"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-09-portal-input-adjustangles-runtime-probe-design.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "9a549660e212afb7b8f38180e0f2ffa8da9fa2c4cf64bb100c048e7a3d4cce4d"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-09-portal-official-view-reorientation-design.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "dcab5db54b0e943685d087eb7d734aaf40330a0eae512e604874e098c0ee7415"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-11-portal-convergent-tail-and-official-roll-curve-design.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "b01c9e6c21d8b2bd752fe9220169dfec6f5eaf3e6ceb76a367f6e9c007fb9cb6"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-08-16-portal-single-eye-history-owner-design.md",
+      "category": "source-evidence-documents",
+      "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+      "sha256": "ba3d4a4a18eaba662077ce6f534316adc2f8f59a1139af3a9c28f0f543b0faa1"
+    }
+  ],
+  "notAdopted": [
+    "BSP carving changes",
+    "PortalTransition/Simulator experimental main-loop changes",
+    "InputAngles hook and current input/reorientation wiring",
+    "heavy native diagnostic hook installation"
+  ],
+  "runtimeEquivalenceClaimed": false
+}

@@ -1,0 +1,204 @@
+生成启动时间为 2026/10/18 18:19:02。
+
+节点 1 上的项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)。
+ValidateSolutionConfiguration:
+  正在生成解决方案配置“Debug|x86”。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(2) (默认目标)。
+InitializeBuildStatus:
+  正在创建“Debug\l4d2_base.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“Debug\l4d2_base.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D PORTAL_RENDER_MODE=1 /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /permissive- /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"Debug\\" /Fd"Debug\vc142.pdb" /external:W3 /Gd /TP /wd4819 /analyze- /FC /errorReport:queue /D "_CRT_SECURE_NO_WARNINGS" DllMain.cpp Entry\Entry.cpp Features\ESP\ESP.cpp Features\EnginePrediction\EnginePrediction.cpp Features\NoSpread\NoSpread.cpp Features\TestCVar\TestCVar.cpp Features\TestCVar\TestCommands.cpp Hooks\BaseClient\BaseClient.cpp Hooks\BasePlayer\BasePlayer.cpp Hooks\CL_Main\CL_Main.cpp Hooks\C_Weapon\Weapon_Pistol.cpp Hooks\ClientMode\ClientMode.cpp Hooks\ClientPrediction\ClientPrediction.cpp Hooks\EngineServer\EngineServer.cpp Hooks\EngineTrace\EngineTrace.cpp Hooks\EngineVGui\EngineVGui.cpp Hooks\GameMovement\CCSGameMovement.cpp Hooks\Hooks.cpp Hooks\ModelRenderSystem\ModelRenderSystem.cpp Hooks\ModelRender\ModelRender.cpp Hooks\RenderView\RenderView.cpp Hooks\SequenceTransitioner\SequenceTransitioner.cpp Hooks\ServerPlayer\ServerPlayerRunCommand.cpp Hooks\TerrorGameRules\TerrorGameRules.cpp Hooks\TerrorPlayer\TerrorPlayer.cpp Hooks\WndProc\WndProc.cpp Portal\L4D2_Portal.cpp Portal\PortalBspCommands.cpp Portal\PortalBspPhase1.cpp Portal\PortalCollisionBridge.cpp Portal\PortalEyeContinuity.cpp Portal\PortalFallWrite.cpp Portal\PortalNativeFallProbe.cpp Portal\PortalPlacementFloorSnap.cpp Portal\PortalPlayerTeleport.cpp Portal\PortalRenderCadenceTracker.cpp Portal\PortalRenderFixGeometry.cpp Portal\PortalRenderFixRenderer.cpp Portal\PortalStage1Probe.cpp Portal\PortalTransform.cpp Portal\PortalTransition.cpp Portal\PortalTransitionDecision.cpp Portal\PortalTransitionSimulator.cpp Portal\PortalViewReorientation.cpp Portal\PortalVisualContinuityDiagnostics.cpp Portal\client\weapon_portalgun.cpp Portal\server\prop_portal.cpp SDK\DrawManager\DrawManager.cpp SDK\GameUtil\GameUtil.cpp SDK\KeyValues\KeyValues.cpp SDK\L4D2\Includes\basehandle.cpp SDK\L4D2\Includes\checksum_md5.cpp SDK\L4D2\Includes\convar.cpp SDK\L4D2\Server\ServerDataMap.cpp SDK\SDK.cpp Util\CVar\CVarManager.cpp Util\Interface\Interface.cpp Util\Logger\PortalFileLog.cpp Util\Math\Math.cpp Util\NetVarManager\NetVarManager.cpp Util\Offsets\Offsets.cpp Util\Offsets\PortalBspOffset.cpp Util\Util.cpp Util\VFunc\VFunc.cpp
+  DllMain.cpp
+  Entry.cpp
+  ESP.cpp
+  EnginePrediction.cpp
+  NoSpread.cpp
+  TestCVar.cpp
+  TestCommands.cpp
+  BaseClient.cpp
+  BasePlayer.cpp
+  CL_Main.cpp
+  Weapon_Pistol.cpp
+  ClientMode.cpp
+  ClientPrediction.cpp
+  EngineServer.cpp
+  EngineTrace.cpp
+  EngineVGui.cpp
+  CCSGameMovement.cpp
+  Hooks.cpp
+  ModelRenderSystem.cpp
+  ModelRender.cpp
+  正在生成代码...
+  正在编译...
+  RenderView.cpp
+  SequenceTransitioner.cpp
+  ServerPlayerRunCommand.cpp
+  TerrorGameRules.cpp
+  TerrorPlayer.cpp
+  WndProc.cpp
+  L4D2_Portal.cpp
+  PortalBspCommands.cpp
+  PortalBspPhase1.cpp
+  PortalCollisionBridge.cpp
+  PortalEyeContinuity.cpp
+  PortalFallWrite.cpp
+  PortalNativeFallProbe.cpp
+  PortalPlacementFloorSnap.cpp
+  PortalPlayerTeleport.cpp
+  PortalRenderCadenceTracker.cpp
+  PortalRenderFixGeometry.cpp
+  PortalRenderFixRenderer.cpp
+  PortalStage1Probe.cpp
+  PortalTransform.cpp
+  正在生成代码...
+  正在编译...
+  PortalTransition.cpp
+  PortalTransitionDecision.cpp
+  PortalTransitionSimulator.cpp
+  PortalViewReorientation.cpp
+  PortalVisualContinuityDiagnostics.cpp
+  weapon_portalgun.cpp
+  prop_portal.cpp
+  DrawManager.cpp
+  GameUtil.cpp
+  KeyValues.cpp
+  basehandle.cpp
+  checksum_md5.cpp
+  convar.cpp
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(275,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(309,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(343,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(387,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(421,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+  ServerDataMap.cpp
+  SDK.cpp
+  CVarManager.cpp
+  Interface.cpp
+  PortalFileLog.cpp
+  Math.cpp
+  NetVarManager.cpp
+  正在生成代码...
+  正在编译...
+  Offsets.cpp
+  PortalBspOffset.cpp
+  Util.cpp
+  VFunc.cpp
+  正在生成代码...
+  所有输出均为最新。
+Link:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX86\x86\link.exe /ERRORREPORT:QUEUE /OUT:"G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.dll" /INCREMENTAL /ILK:"Debug\L4D2_Portal.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.lib" /MACHINE:X86 /DLL Debug\DllMain.obj
+  Debug\Entry.obj
+  Debug\EnginePrediction.obj
+  Debug\ESP.obj
+  Debug\NoSpread.obj
+  Debug\Vars.obj
+  Debug\BaseClient.obj
+  Debug\BasePlayer.obj
+  Debug\ClientMode.obj
+  Debug\ClientPrediction.obj
+  Debug\ServerPlayerRunCommand.obj
+  Debug\CL_Main.obj
+  Debug\Weapon_Pistol.obj
+  Debug\EngineServer.obj
+  Debug\EngineTrace.obj
+  Debug\RenderView.obj
+  Debug\EngineVGui.obj
+  Debug\CCSGameMovement.obj
+  Debug\Hooks.obj
+  Debug\ModelRenderSystem.obj
+  Debug\ModelRender.obj
+  Debug\SequenceTransitioner.obj
+  Debug\TerrorGameRules.obj
+  Debug\TerrorPlayer.obj
+  Debug\WndProc.obj
+  Debug\weapon_portalgun.obj
+  Debug\L4D2_Portal.obj
+  Debug\PortalBspData.obj
+  Debug\PortalBspQuery.obj
+  Debug\PortalBspCollisionCarver.obj
+  Debug\PortalBspPhase1.obj
+  Debug\PortalBspCommands.obj
+  Debug\PortalPlacementFloorSnap.obj
+  Debug\PortalCollisionBridge.obj
+  Debug\PortalStage1Probe.obj
+  Debug\PortalPlayerTeleport.obj
+  Debug\PortalEyeContinuity.obj
+  Debug\PortalFallWrite.obj
+  Debug\PortalNativeFallProbe.obj
+  Debug\PortalViewReorientation.obj
+  Debug\PortalRenderCadenceTracker.obj
+  Debug\PortalTransition.obj
+  Debug\PortalTransitionDecision.obj
+  Debug\PortalTransitionSimulator.obj
+  Debug\PortalVisualContinuityDiagnostics.obj
+  Debug\PortalVisualContinuityTracker.obj
+  Debug\PortalTransform.obj
+  Debug\PortalNearViewRenderPolicy.obj
+  Debug\PortalRenderFixGeometry.obj
+  Debug\PortalRenderFixMeshWriter.obj
+  Debug\PortalRenderFixRenderer.obj
+  Debug\prop_portal.obj
+  Debug\DrawManager.obj
+  Debug\GameUtil.obj
+  Debug\KeyValues.obj
+  Debug\basehandle.obj
+  Debug\checksum_md5.obj
+  Debug\convar.obj
+  Debug\ServerDataMap.obj
+  Debug\SDK.obj
+  Debug\buffer.obj
+  Debug\hde32.obj
+  Debug\hde64.obj
+  Debug\hook.obj
+  Debug\trampoline.obj
+  Debug\Interface.obj
+  Debug\PortalFileLog.obj
+  Debug\Math.obj
+  Debug\NetVarManager.obj
+  Debug\Offsets.obj
+  Debug\PortalBspOffset.obj
+  Debug\Pattern.obj
+  Debug\Util.obj
+  Debug\VFunc.obj
+  Debug\CVarManager.obj
+  Debug\TestCVar.obj
+  Debug\TestCommands.obj
+LINK : fatal error LNK1101: MSPDB140.DLL 的版本不正确；请重新检查此产品的安装 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标)的操作 - 失败。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(3) (默认目标)。
+InitializeBuildStatus:
+  正在创建“Debug\Launcher.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“Debug\Launcher.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  所有输出均为最新。
+Link:
+  所有输出均为最新。
+  Launcher.vcxproj -> G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.exe
+FinalizeBuildStatus:
+  正在删除文件“Debug\Launcher.tlog\unsuccessfulbuild”。
+  正在对“Debug\Launcher.tlog\Launcher.lastbuildstate”执行 Touch 任务。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(默认目标)的操作。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)的操作 - 失败。
+
+生成失败。
+
+“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标) (1) ->
+“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标) (2) ->
+(ClCompile 目标) -> 
+  G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(275,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+  G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(309,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+  G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(343,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+  G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(387,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+  G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Includes\convar.cpp(421,12): warning C4355: “this”: 用于基成员初始值设定项列表 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+
+
+“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标) (1) ->
+“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标) (2) ->
+(Link 目标) -> 
+  LINK : fatal error LNK1101: MSPDB140.DLL 的版本不正确；请重新检查此产品的安装 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+
+    5 个警告
+    1 个错误
+
+已用时间 00:02:39.23

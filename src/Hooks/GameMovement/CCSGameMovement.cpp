@@ -4,6 +4,7 @@
 #include "../../Portal/L4D2_Portal.h"
 #include "../../Portal/PortalPlayerTeleport.h"
 #include "../../Portal/PortalTransitionDecision.h"
+#include "../../Portal/PortalFallWrite.h"
 #include "../../Util/Logger/Logger.h"
 #include "../../Util/Logger/PortalFileLog.h"
 #include <intrin.h>
@@ -838,6 +839,8 @@ void __fastcall CCSGameMovement::ClientStepMove::Detour(void* ecx, void* edx, Ve
 
 void __fastcall CCSGameMovement::PlayerMove::Detour(void* ecx, void* edx)
 {
+    const auto* fallCommand = ServerPlayerRunCommand::GetActiveCommand();
+    PortalFallWrite::PlayerMoveScope fallScope(ecx, fallCommand ? fallCommand->command_number : 0);
 	const bool log = ShouldLogServerMovement();
 	static uint32_t heartbeat = 0u;
 	++heartbeat;
@@ -1071,6 +1074,7 @@ void CCSGameMovement::Init()
 
 
 	void** serverVTable = *reinterpret_cast<void***>(I::ServerGameMovement);
+    PortalFallWrite::Initialize(serverVTable ? serverVTable[PlayerMove::Index] : nullptr);
 	void* serverCategorizeVTableEntry = serverVTable ? serverVTable[CategorizePosition::Index] : nullptr;
 	void* serverTryPlayerMoveVTableEntry = serverVTable ? serverVTable[TryPlayerMove::Index] : nullptr;
 	void* serverTryPlayerMoveRejected40Entry = serverVTable ? serverVTable[40u] : nullptr;

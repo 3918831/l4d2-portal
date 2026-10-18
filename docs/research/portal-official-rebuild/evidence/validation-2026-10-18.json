@@ -1,0 +1,242 @@
+{
+  "date": "2026-10-18",
+  "sourceCommit": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+  "targetBase": "cd636baeb5baf2568b2ed1d29827ac38a8439d1e",
+  "byteIdenticalAdoptedFiles": 83,
+  "adoptionTests": [
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_fall_write_tests.cmd.log",
+        "bytes": 56,
+        "sha256": "3e4b41adf554b365d91417cb94c17c5ab7843c42d914f8d31efe08cd6a5da420"
+      },
+      "runner": "run_portal_fall_write_tests.cmd"
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_native_cadence_tests.cmd.log",
+        "bytes": 64,
+        "sha256": "d308834b084c61557d8f761c4498f9d8013dc92e94961be0d711c022fe6c002b"
+      },
+      "runner": "run_portal_native_cadence_tests.cmd"
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_native_interpolation_tests.cmd.log",
+        "bytes": 76,
+        "sha256": "19bd59f667fba63283cd944ee4cff8c0facec31f01f5c37efb64fc59e9519728"
+      },
+      "runner": "run_portal_native_interpolation_tests.cmd"
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_eye_continuity_tests.cmd.log",
+        "bytes": 112,
+        "sha256": "ec7c8256c156a2a5c85cf62d14fea2fb97f12451d977128c1306f19e3aefba45"
+      },
+      "runner": "run_portal_eye_continuity_tests.cmd"
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_view_reorientation_tests.cmd.log",
+        "bytes": 124,
+        "sha256": "70f4a00f85e58a59a11159e6e765fd5944a7fe80a1b198031bef432cd615b942"
+      },
+      "runner": "run_portal_view_reorientation_tests.cmd"
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_file_log_policy_tests.cmd.log",
+        "bytes": 65,
+        "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639"
+      },
+      "runner": "run_portal_file_log_policy_tests.cmd"
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_file_log_runtime_tests.cmd.log",
+        "bytes": 109,
+        "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca"
+      },
+      "runner": "run_portal_file_log_runtime_tests.cmd"
+    },
+    {
+      "runner": "run_portal_transition_decision_tests.cmd",
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_transition_decision_tests.cmd.log",
+        "bytes": 127,
+        "sha256": "03dcbf52f3474ff108f9e25dbdd50bd123b90b7a86a5a0d4df451edf95bde43e"
+      }
+    },
+    {
+      "runner": "run_portal_transform_tests.cmd",
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_transform_tests.cmd.log",
+        "bytes": 627,
+        "sha256": "a6b9aefd79ee10faffa40770ba5cc13eae4471d42397d5c3516678d23325c568"
+      }
+    },
+    {
+      "runner": "run_portal_physics_mode_tests.cmd",
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_physics_mode_tests.cmd.log",
+        "bytes": 60,
+        "sha256": "2936b5eb1b86171718c5558b0342ed43d345473b79a73cc8fe518091eba2b4d8"
+      }
+    },
+    {
+      "runner": "run_portal_visual_continuity_tracker_tests.cmd",
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-2026-10-18-run_portal_visual_continuity_tracker_tests.cmd.log",
+        "bytes": 145,
+        "sha256": "04d6b8fe26dfee8e98af161e06d207266a1278f0a3ee4372919275bba4423c77"
+      }
+    }
+  ],
+  "builds": [
+    {
+      "exitCode": 1,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-build-2026-10-18.log",
+        "bytes": 12965,
+        "sha256": "a17d2d070a0e777559244abb20e0b2425ff031e79c45e1df99c3304573e80da9"
+      }
+    },
+    {
+      "exitCode": 1,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-build-v142-2026-10-18.log",
+        "bytes": 6012,
+        "sha256": "94a9fb57f8159ed3a508e669579afdcd6b176ba173a02c36b3fb74309d55ed26"
+      }
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-build-fresh-2026-10-18.log",
+        "bytes": 12682,
+        "sha256": "9465a2130cb4303b053548ce45a14d8449fb9beea6e0b565e3caa26998b9b07d"
+      }
+    },
+    {
+      "exitCode": 0,
+      "log": {
+        "path": "docs/research/portal-official-rebuild/evidence/adoption-solution-fresh-2026-10-18.log",
+        "bytes": 3802,
+        "sha256": "e5a34dc566360557785726e3c49eb2ada0105ab38e258e2deefafc5389f8de90"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "src/DebugC02Fresh/L4D2_Portal.dll",
+      "bytes": 1361408,
+      "sha256": "c1bf3d894f25466220ca24fd246f95a097a6432e62b9a14f4bc235d5423e4a7d"
+    },
+    {
+      "path": "src/Launcher/DebugC02Fresh/L4D2_Portal.exe",
+      "bytes": 58880,
+      "sha256": "a0f64e3034e3dd07b060afec82c77d934d73223f8238509fc67bf9cd27f79615"
+    }
+  ],
+  "c02": {
+    "originalExit": 8,
+    "minimalCorrectionExit": 0,
+    "initialExpandedExit": 8,
+    "nativeContractExit": 0,
+    "strictAllsolidExit": 8,
+    "unknownIdentityExit": 10,
+    "queries": 122,
+    "distinctScenarios": 23,
+    "modelsCreated": 101,
+    "destroyCallsReturned": 101,
+    "leakFreedomProven": false,
+    "liveGameCallerObserved": false,
+    "fractionTolerance": 0.002,
+    "records": [
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-contract.log",
+        "bytes": 7047,
+        "sha256": "bfad82ea2ba54c63055f86e564cb8f1e1b672338417f7d49eddb786ad93e1549"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-expanded.log",
+        "bytes": 4859,
+        "sha256": "07fbe1eb9e7d69111f3f9b845474f6f47755403976fd860337941f219b966fe1"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-green.log",
+        "bytes": 1070,
+        "sha256": "90ed825f0ef5e21307c93d77d5d5701e369daec3c6bcbf31fd4ebb963be89e54"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-identity-rejection.log",
+        "bytes": 196,
+        "sha256": "a77c6983b3fca7d0adcba5361153a5f14f511428cc609994a528430cc2e9c961"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-minimal-identities.json",
+        "bytes": 853,
+        "sha256": "ef2f3df8bc6a03b1a5b3fc07aaabb35f0e2799ceb15979ae02ac3943783fd0c0"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-red.log",
+        "bytes": 1070,
+        "sha256": "67feb8ffa2f3adddc40def13f572378be33f6b8f0ac9e4f339581dcd811efb23"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/c02-2026-10-18-strict-allsolid.log",
+        "bytes": 7046,
+        "sha256": "ad09deb9595f2d939cfec9f08d993aa6c37f767ab2d45eeb8a9f066be83eda98"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/collision_query_probe.cpp",
+        "bytes": 13554,
+        "sha256": "b7eb4c08d58fdc207f90e873f9f822594fa204155f2e6c2c526aeec853fa66a6"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/collision_query_probe-minimal.cpp",
+        "bytes": 6037,
+        "sha256": "2c4c00db7ba13ddfb1180844fc5bd364128dd7d0a83d1ae0bc19c1e6889225ed"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/collision_query_oracle.h",
+        "bytes": 3053,
+        "sha256": "3a5122a4d37d5fd0f410ce9a2750dc0bede28e0f7ace8b25bda964b0bf4fc9ac"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/run-c02-query-probe.ps1",
+        "bytes": 1649,
+        "sha256": "eb93175597bebb443cfc893ac9e420720a4d97316ef16703c33fb86b7f05f470"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/build-c02-query-probe.cmd",
+        "bytes": 692,
+        "sha256": "632ee45e7f157b0b9f2263c0d7b6918381269956e34e00d24aca19b9cd29951a"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/engine-c02-caller-2026-10-18.txt",
+        "bytes": 23169,
+        "sha256": "964e9e35f3ea71a9981bbfec16d75cbbcb7a6f6def07450dd6f3568b7cebb8c8"
+      },
+      {
+        "path": "docs/research/portal-official-rebuild/evidence/vphysics-c02-contract-2026-10-18.txt",
+        "bytes": 74632,
+        "sha256": "1e1b1b6e3adeeed74cb9c3dbfcb2aa39edd3a0e69e557ad9c326546248edae56"
+      }
+    ]
+  },
+  "gameplayRegressionRun": false,
+  "deployed": false
+}

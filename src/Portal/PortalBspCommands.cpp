@@ -3,12 +3,21 @@
 #include "PortalRenderFixRenderer.h"
 #include "PortalTransitionDecision.h"
 #include "PortalPlacementFloorSnap.h"
+#include "PortalFallWrite.h"
 #include "L4D2_Portal.h"
 
 #include "../SDK/L4D2/Includes/convar.h"
 #include "../Util/Logger/Logger.h"
 
 #include <cstdlib>
+
+CON_COMMAND(portal_server_fallfix, "Official signed fall update after portal commit: portal_server_fallfix <0|1>")
+{
+    if (args.ArgC() < 2)
+        PortalFallWrite::Report();
+    else
+        PortalFallWrite::SetEnabled(std::atoi(args.Arg(1)) != 0);
+}
 
 CON_COMMAND(portal_bsp_phase1, "Enable unrestricted Phase 1 BSP carving: portal_bsp_phase1 <0|1>")
 {

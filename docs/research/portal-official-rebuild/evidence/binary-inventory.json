@@ -1,0 +1,854 @@
+[
+  {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\client.dll",
+    "sha256": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+    "bytes": 8305664,
+    "machine": "0x14c",
+    "imageBase": "0x10000000",
+    "sizeOfImage": "0x963000",
+    "timestamp": "0x67465af1",
+    "interfaces": [
+      {
+        "name": "EngineTraceClient003",
+        "rva": "0x564160",
+        "registrationCandidates": []
+      },
+      {
+        "name": "VPhysicsCollision007",
+        "rva": "0x57b20c",
+        "registrationCandidates": []
+      },
+      {
+        "name": "VPhysics031",
+        "rva": "0x57b23c",
+        "registrationCandidates": []
+      },
+      {
+        "name": "GameMovement001",
+        "rva": "0x5bdeb0",
+        "registrationCandidates": [
+          {
+            "registrationRva": "0x5132f0",
+            "factoryRva": "0x276660",
+            "first16": "b8c83c7c10c3cccccccccccccccccccc",
+            "objectRva": "0x7c3cc8",
+            "tableStatus": "object/table requires runtime initialization; no file-backed pointer"
+          }
+        ]
+      }
+    ],
+    "rtti": [
+      {
+        "name": ".?AVIPhysicsCollisionEvent@@",
+        "typeDescriptorRva": "0x6d8630",
+        "candidates": []
+      },
+      {
+        "name": ".?AVIPhysicsCollisionSolver@@",
+        "typeDescriptorRva": "0x6d8658",
+        "candidates": [
+          {
+            "vtableRva": "0x57b24c",
+            "objectOffset": 0,
+            "slots": [
+              "0x47eeb4",
+              "0x47eeb4",
+              "0x47eeb4",
+              "0x47eeb4",
+              "0x47eeb4"
+            ]
+          }
+        ]
+      },
+      {
+        "name": ".?AVCCollisionEvent@@",
+        "typeDescriptorRva": "0x6d8714",
+        "candidates": [
+          {
+            "vtableRva": "0x57b2e0",
+            "objectOffset": 0,
+            "slots": [
+              "0x163080",
+              "0x164010",
+              "0x160800",
+              "0x1640d0",
+              "0x164170",
+              "0x164a40",
+              "0x163090",
+              "0x1630a0",
+              "0x1630b0",
+              "0x1630c0"
+            ]
+          },
+          {
+            "vtableRva": "0x57b2c8",
+            "objectOffset": 4,
+            "slots": [
+              "0x161880",
+              "0x164be0",
+              "0x1630d0",
+              "0x1630f0",
+              "0x163100"
+            ]
+          },
+          {
+            "vtableRva": "0x57b2bc",
+            "objectOffset": 8,
+            "slots": [
+              "0x164a80",
+              "0x164b30"
+            ]
+          }
+        ]
+      },
+      {
+        "name": ".?AVCCSGameMovement@@",
+        "typeDescriptorRva": "0x6e2c28",
+        "candidates": [
+          {
+            "vtableRva": "0x5a222c",
+            "objectOffset": 0,
+            "slots": [
+              "0x2298a0",
+              "0x2296b0",
+              "0xfc7a0",
+              "0xfc7b0",
+              "0xfc7e0",
+              "0xfc110",
+              "0xfc310",
+              "0xfc340",
+              "0xfc370",
+              "0xfca80",
+              "0xfcab0",
+              "0x47eeb4",
+              "0xfc510",
+              "0xfcee0",
+              "0xfcf30",
+              "0xfc250",
+              "0xff3c0",
+              "0x229610",
+              "0x22b160",
+              "0xfc9d0",
+              "0x22af90",
+              "0xff7a0",
+              "0xffb70",
+              "0xfc150",
+              "0xfdcd0",
+              "0x229790",
+              "0x229cb0",
+              "0xfc800",
+              "0x2296f0",
+              "0xfc160",
+              "0x1007b0",
+              "0xfc170",
+              "0xfc260",
+              "0x229d10",
+              "0xfc180",
+              "0x102520",
+              "0xfe300",
+              "0xfc190",
+              "0x102e50",
+              "0xfc1a0",
+              "0xfc1b0",
+              "0x22a2d0",
+              "0x2297b0",
+              "0x229880",
+              "0x229600",
+              "0x2297e0",
+              "0x229800",
+              "0xfc200",
+              "0xfe890",
+              "0xfcb00",
+              "0x1012f0",
+              "0x22a250",
+              "0x229820",
+              "0xfebe0",
+              "0x103e20",
+              "0x22aa00",
+              "0x229ff0",
+              "0x22a510",
+              "0x22a070",
+              "0x22a310",
+              "0xfcf80",
+              "0xff5d0",
+              "0xfe2e0",
+              "0xfea40",
+              "0xfd7a0",
+              "0x102980",
+              "0xfc210",
+              "0xfcc50",
+              "0x2295f0",
+              "0x22b610",
+              "0x229bf0",
+              "0x229a70"
+            ]
+          }
+        ]
+      },
+      {
+        "name": ".?AVCTerrorGameMovement@@",
+        "typeDescriptorRva": "0x6e8480",
+        "candidates": [
+          {
+            "vtableRva": "0x5bdb44",
+            "objectOffset": 0,
+            "slots": [
+              "0x278ba0",
+              "0x278870",
+              "0xfc7a0",
+              "0xfc7b0",
+              "0xfc7e0",
+              "0xfc110",
+              "0xfc310",
+              "0xfc340",
+              "0x2767c0",
+              "0xfca80",
+              "0xfcab0",
+              "0x27a080",
+              "0xfc510",
+              "0xfcee0",
+              "0xfcf30",
+              "0x276760",
+              "0xff3c0",
+              "0x276670",
+              "0x278be0",
+              "0xfc9d0",
+              "0x278670",
+              "0x2769f0",
+              "0x277160",
+              "0x276a00",
+              "0xfdcd0",
+              "0x276e40",
+              "0x229cb0",
+              "0xfc800",
+              "0x27a8b0",
+              "0x276b30",
+              "0x1007b0",
+              "0xfc170",
+              "0xfc260",
+              "0x278190",
+              "0x279040",
+              "0x102520",
+              "0xfe300",
+              "0x27afb0",
+              "0x102e50",
+              "0xfc1a0",
+              "0x276980",
+              "0x278050",
+              "0x2771c0",
+              "0x229880",
+              "0x276750",
+              "0x2769c0",
+              "0x229800",
+              "0x277a50",
+              "0xfe890",
+              "0x277020",
+              "0x276770",
+              "0x277b70",
+              "0x229820",
+              "0x276990",
+              "0x2768c0",
+              "0x22aa00",
+              "0x2767b0",
+              "0x276a50",
+              "0x276a60",
+              "0x22a310",
+              "0x276b80",
+              "0xff5d0",
+              "0x276890",
+              "0x276820",
+              "0xfd7a0",
+              "0x2788c0",
+              "0x276a90",
+              "0xfcc50",
+              "0x276a80",
+              "0x2780f0",
+              "0x276cc0",
+              "0x277870"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\server.dll",
+    "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "bytes": 9130176,
+    "machine": "0x14c",
+    "imageBase": "0x10000000",
+    "sizeOfImage": "0x982000",
+    "timestamp": "0x67465b02",
+    "interfaces": [
+      {
+        "name": "EngineTraceServer003",
+        "rva": "0x60d204",
+        "registrationCandidates": []
+      },
+      {
+        "name": "VPhysicsCollision007",
+        "rva": "0x624984",
+        "registrationCandidates": []
+      },
+      {
+        "name": "VPhysics031",
+        "rva": "0x62499c",
+        "registrationCandidates": []
+      },
+      {
+        "name": "GameMovement001",
+        "rva": "0x68dab0",
+        "registrationCandidates": [
+          {
+            "registrationRva": "0x599590",
+            "factoryRva": "0x2d20e0",
+            "first16": "b8d8ce8410c3cccccccccccccccccccc",
+            "objectRva": "0x84ced8",
+            "tableStatus": "object/table requires runtime initialization; no file-backed pointer"
+          }
+        ]
+      }
+    ],
+    "rtti": [
+      {
+        "name": ".?AVIPhysicsCollisionEvent@@",
+        "typeDescriptorRva": "0x77b058",
+        "candidates": []
+      },
+      {
+        "name": ".?AVIPhysicsCollisionSolver@@",
+        "typeDescriptorRva": "0x77b080",
+        "candidates": [
+          {
+            "vtableRva": "0x6246b8",
+            "objectOffset": 0,
+            "slots": [
+              "0x55db24",
+              "0x55db24",
+              "0x55db24",
+              "0x55db24",
+              "0x55db24"
+            ]
+          }
+        ]
+      },
+      {
+        "name": ".?AVCCollisionEvent@@",
+        "typeDescriptorRva": "0x77b290",
+        "candidates": [
+          {
+            "vtableRva": "0x6249d0",
+            "objectOffset": 0,
+            "slots": [
+              "0x1364a0",
+              "0x135520",
+              "0x1366c0",
+              "0x13bb00",
+              "0x13bba0",
+              "0x13c6b0",
+              "0x13c940",
+              "0x13b680",
+              "0x13bd10",
+              "0x13bda0",
+              "0x13cde0"
+            ]
+          },
+          {
+            "vtableRva": "0x6249b8",
+            "objectOffset": 4,
+            "slots": [
+              "0x137130",
+              "0x13b1c0",
+              "0x13d2c0",
+              "0x13a910",
+              "0x135270"
+            ]
+          },
+          {
+            "vtableRva": "0x6249ac",
+            "objectOffset": 8,
+            "slots": [
+              "0x1352c0",
+              "0x135300"
+            ]
+          }
+        ]
+      },
+      {
+        "name": ".?AVCCSGameMovement@@",
+        "typeDescriptorRva": "0x7a2e74",
+        "candidates": [
+          {
+            "vtableRva": "0x65f49c",
+            "objectOffset": 0,
+            "slots": [
+              "0x238ac0",
+              "0x2389f0",
+              "0xf2fe0",
+              "0xf2ff0",
+              "0xf3020",
+              "0xf2cc0",
+              "0xf2ec0",
+              "0xf2ef0",
+              "0xf2f20",
+              "0xf32c0",
+              "0xf32f0",
+              "0x55db24",
+              "0xf3d00",
+              "0xf3920",
+              "0xf3960",
+              "0xf2e00",
+              "0xf5630",
+              "0x2389a0",
+              "0x239cc0",
+              "0xf3210",
+              "0x239290",
+              "0xf3f10",
+              "0xf5de0",
+              "0xf2d00",
+              "0xf4810",
+              "0x238a30",
+              "0x238af0",
+              "0xf3040",
+              "0x238b40",
+              "0xf2d10",
+              "0xf9680",
+              "0xf2d20",
+              "0xf2e10",
+              "0x23a2d0",
+              "0xf2d30",
+              "0xfb550",
+              "0xf6ef0",
+              "0xf2d40",
+              "0xf7cd0",
+              "0xf2d50",
+              "0xf2d60",
+              "0x238fe0",
+              "0x238a50",
+              "0x238be0",
+              "0x238990",
+              "0x238a80",
+              "0x238aa0",
+              "0xf2db0",
+              "0xf9c60",
+              "0xf3340",
+              "0xf6fb0",
+              "0x239c80",
+              "0x23a1e0",
+              "0xfa0e0",
+              "0xf8e80",
+              "0x23a640",
+              "0x239020",
+              "0x239400",
+              "0x239630",
+              "0x239090",
+              "0xf39a0",
+              "0xf57b0",
+              "0xf4c90",
+              "0xf9ea0",
+              "0xf42e0",
+              "0xf7800",
+              "0xf2dc0",
+              "0xf3590",
+              "0x238980",
+              "0x23acf0",
+              "0x238f20",
+              "0x238da0"
+            ]
+          }
+        ]
+      },
+      {
+        "name": ".?AVIPhysicsPlayerControllerEvent@@",
+        "typeDescriptorRva": "0x7a3238",
+        "candidates": []
+      },
+      {
+        "name": ".?AVCTerrorGameMovement@@",
+        "typeDescriptorRva": "0x7acd74",
+        "candidates": [
+          {
+            "vtableRva": "0x68d66c",
+            "objectOffset": 0,
+            "slots": [
+              "0x2d4b90",
+              "0x2d40d0",
+              "0xf2fe0",
+              "0xf2ff0",
+              "0xf3020",
+              "0xf2cc0",
+              "0xf2ec0",
+              "0xf2ef0",
+              "0x2d2230",
+              "0xf32c0",
+              "0xf32f0",
+              "0x2d72e0",
+              "0xf3d00",
+              "0xf3920",
+              "0xf3960",
+              "0x2d21d0",
+              "0xf5630",
+              "0x2d20f0",
+              "0x2d52d0",
+              "0xf3210",
+              "0x2d3eb0",
+              "0x2d2430",
+              "0x2d2920",
+              "0x2d2440",
+              "0xf4810",
+              "0x2d2740",
+              "0x238af0",
+              "0xf3040",
+              "0x2d8140",
+              "0x2d26e0",
+              "0xf9680",
+              "0xf2d20",
+              "0xf2e10",
+              "0x2d7c00",
+              "0x2d6280",
+              "0xfb550",
+              "0xf6ef0",
+              "0x2d88b0",
+              "0xf7cd0",
+              "0xf2d50",
+              "0x2d5860",
+              "0x2d35e0",
+              "0x2d2d30",
+              "0x238be0",
+              "0x2d21c0",
+              "0x2d2400",
+              "0x238aa0",
+              "0x2d3330",
+              "0xf9c60",
+              "0x2d2290",
+              "0x2d21e0",
+              "0x2d4c90",
+              "0x23a1e0",
+              "0x2d2ca0",
+              "0x2d2b00",
+              "0x23a640",
+              "0x2d2220",
+              "0x2d2480",
+              "0x2d2490",
+              "0x239090",
+              "0x2d3450",
+              "0xf57b0",
+              "0x2d23d0",
+              "0x2d2a50",
+              "0xf42e0",
+              "0x2d4910",
+              "0x2d2550",
+              "0xf3590",
+              "0x2d24b0",
+              "0x2d36a0",
+              "0x2d7970",
+              "0x2d3e40"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+    "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+    "bytes": 4817088,
+    "machine": "0x14c",
+    "imageBase": "0x10000000",
+    "sizeOfImage": "0x73f000",
+    "timestamp": "0x67465aca",
+    "interfaces": [
+      {
+        "name": "VPhysicsCollision007",
+        "rva": "0x38336c",
+        "registrationCandidates": []
+      },
+      {
+        "name": "EngineTraceServer003",
+        "rva": "0x3876a8",
+        "registrationCandidates": [
+          {
+            "registrationRva": "0x340d50",
+            "factoryRva": "0x1774d0",
+            "first16": "b840fa4210c3cccccccccccccccccccc",
+            "objectRva": "0x42fa40",
+            "vtableRva": "0x3873fc",
+            "contiguousCodePointersNotConfirmedSize": [
+              "0x177630",
+              "0x177600",
+              "0x178950",
+              "0x177990",
+              "0x179ff0",
+              "0x179760",
+              "0x177d60",
+              "0x177da0",
+              "0x17a240",
+              "0x178570",
+              "0x177f30",
+              "0x177ed0",
+              "0x177540",
+              "0x177730",
+              "0x17ad90",
+              "0x178980",
+              "0x17af30",
+              "0x177ff0",
+              "0x177760",
+              "0x17ad60",
+              "0x177fb0",
+              "0x177fd0",
+              "0x1774c0",
+              "0x1792d0",
+              "0x1779c0",
+              "0x177af0",
+              "0x177910",
+              "0x177580",
+              "0x1775a0"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "EngineTraceClient003",
+        "rva": "0x3876c0",
+        "registrationCandidates": [
+          {
+            "registrationRva": "0x340d70",
+            "factoryRva": "0x1774e0",
+            "first16": "b85cfa4210c3cccccccccccccccccccc",
+            "objectRva": "0x42fa5c",
+            "vtableRva": "0x387474",
+            "contiguousCodePointersNotConfirmedSize": [
+              "0x177630",
+              "0x177600",
+              "0x178950",
+              "0x177990",
+              "0x179ff0",
+              "0x179760",
+              "0x177d60",
+              "0x177da0",
+              "0x17a240",
+              "0x178570",
+              "0x177f30",
+              "0x177ed0",
+              "0x1774f0",
+              "0x177730",
+              "0x17ad90",
+              "0x178980",
+              "0x17af30",
+              "0x177ff0",
+              "0x177760",
+              "0x17ad60",
+              "0x177fb0",
+              "0x177fd0",
+              "0x1774c0",
+              "0x1792d0",
+              "0x177a40",
+              "0x177ad0",
+              "0x177880",
+              "0x177570",
+              "0x177590"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "VPhysics031",
+        "rva": "0x398678",
+        "registrationCandidates": []
+      }
+    ],
+    "rtti": [
+      {
+        "name": ".?AVCEngineTraceServer@@",
+        "typeDescriptorRva": "0x42fbc4",
+        "candidates": [
+          {
+            "vtableRva": "0x3873fc",
+            "objectOffset": 0,
+            "slots": [
+              "0x177630",
+              "0x177600",
+              "0x178950",
+              "0x177990",
+              "0x179ff0",
+              "0x179760",
+              "0x177d60",
+              "0x177da0",
+              "0x17a240",
+              "0x178570",
+              "0x177f30",
+              "0x177ed0",
+              "0x177540",
+              "0x177730",
+              "0x17ad90",
+              "0x178980",
+              "0x17af30",
+              "0x177ff0",
+              "0x177760",
+              "0x17ad60",
+              "0x177fb0",
+              "0x177fd0",
+              "0x1774c0",
+              "0x1792d0",
+              "0x1779c0",
+              "0x177af0",
+              "0x177910",
+              "0x177580",
+              "0x1775a0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+    "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+    "bytes": 1693376,
+    "machine": "0x14c",
+    "imageBase": "0x10000000",
+    "sizeOfImage": "0x1b5000",
+    "timestamp": "0x6716e697",
+    "interfaces": [
+      {
+        "name": "VPhysics031",
+        "rva": "0x15ea14",
+        "registrationCandidates": [
+          {
+            "registrationRva": "0x14b9a0",
+            "factoryRva": "0x7d7b0",
+            "first16": "b8ccd11710c3cccccccccccccccccccc",
+            "objectRva": "0x17d1cc",
+            "vtableRva": "0x15e9e0",
+            "contiguousCodePointersNotConfirmedSize": [
+              "0x7dcd0",
+              "0x7dcf0",
+              "0x7d7c0",
+              "0x7dd00",
+              "0x7dd30",
+              "0x7dd50",
+              "0x7dc70",
+              "0x7d9d0",
+              "0x7d7e0",
+              "0x7d7f0",
+              "0x7ddc0",
+              "0x7d9f0",
+              "0x7dca0"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "VPhysicsCollision007",
+        "rva": "0x15f214",
+        "registrationCandidates": [
+          {
+            "registrationRva": "0x14bb60",
+            "factoryRva": "0x80fc0",
+            "first16": "b84cd21710c3cccccccccccccccccccc",
+            "objectRva": "0x17d24c",
+            "vtableRva": "0x15f0b8",
+            "contiguousCodePointersNotConfirmedSize": [
+              "0x847c0",
+              "0x83230",
+              "0x81af0",
+              "0x823e0",
+              "0x825e0",
+              "0x813d0",
+              "0x812e0",
+              "0x83830",
+              "0x81be0",
+              "0x82260",
+              "0x83a00",
+              "0x843d0",
+              "0x827c0",
+              "0x83a20",
+              "0x82780",
+              "0x832f0",
+              "0x83df0",
+              "0x81300",
+              "0x81320",
+              "0x843b0",
+              "0x83e30",
+              "0x83ec0",
+              "0x81550",
+              "0x83d10",
+              "0x817d0",
+              "0x81800",
+              "0x81840",
+              "0x81880",
+              "0x81820",
+              "0x84a70",
+              "0x83280",
+              "0x81480",
+              "0x814f0",
+              "0x814e0",
+              "0x81450",
+              "0x81440",
+              "0x81430",
+              "0x81400",
+              "0x813f0",
+              "0x81520",
+              "0x815b0",
+              "0x84430",
+              "0x815c0",
+              "0x81760",
+              "0x81740",
+              "0x81790",
+              "0x83b40",
+              "0x813b0",
+              "0x845c0",
+              "0x818c0",
+              "0x817b0",
+              "0x817c0",
+              "0x846f0",
+              "0x84710",
+              "0x83f50",
+              "0x81de0",
+              "0x818a0",
+              "0x846e0",
+              "0x81530",
+              "0x81640",
+              "0x81690",
+              "0x816c0",
+              "0x81510",
+              "0x814b0",
+              "0x81340",
+              "0x82960",
+              "0x81390",
+              "0x81500"
+            ]
+          }
+        ]
+      }
+    ],
+    "rtti": []
+  },
+  {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.dll",
+    "sha256": "6fba33d2ae4af5ff7de0b0444d861eb14670834a63d216a0f4b2eecfa959db44",
+    "bytes": 1499136,
+    "machine": "0x14c",
+    "imageBase": "0x10000000",
+    "sizeOfImage": "0xba5000",
+    "timestamp": "0x6ac92621",
+    "interfaces": [
+      {
+        "name": "GameMovement001",
+        "rva": "0x1bcafc",
+        "registrationCandidates": []
+      },
+      {
+        "name": "EngineTraceClient003",
+        "rva": "0x1bcb8c",
+        "registrationCandidates": []
+      },
+      {
+        "name": "VPhysicsCollision007",
+        "rva": "0x1bce14",
+        "registrationCandidates": []
+      }
+    ],
+    "rtti": []
+  }
+]

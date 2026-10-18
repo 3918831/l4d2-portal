@@ -1,0 +1,7 @@
+PortalTransformTests.cpp
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\tests\../src/Portal/L4D2_Portal.h(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\SDK\L4D2\Interfaces\RenderView.h(1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+PortalTransform.cpp
+Math.cpp
+正在生成代码...
+PortalTransform tests passed

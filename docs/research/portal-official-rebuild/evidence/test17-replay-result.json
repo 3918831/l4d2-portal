@@ -1,0 +1,16 @@
+{
+  "command": "node TestLog/高速穿越连续性修复/17/analyze-map.cjs --assert",
+  "exitCode": 0,
+  "verdictLine": "{\"verdict\":\"diagnostic-valid\",\"floorEligibleLocalNoChangeReproduced\":true,\"scope\":\"captured replay, not a live game regression test\"}",
+  "log": {
+    "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\TestLog\\高速穿越连续性修复\\17\\portal_l4d2_traversal.log",
+    "bytes": 7376576,
+    "sha256": "03fbb17f0c1c0675310b7d5142677bd42b9be451e5aaffc9b9a05e141cba0b62"
+  },
+  "analyzer": {
+    "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\TestLog\\高速穿越连续性修复\\17\\analyze-map.cjs",
+    "bytes": 7274,
+    "sha256": "dab88aeba520d962ddf7025b4f5a8e8b3d71bf0e0ee00a53121224fc052354ac"
+  },
+  "scope": "Historical captured replay; not a new live game test."
+}

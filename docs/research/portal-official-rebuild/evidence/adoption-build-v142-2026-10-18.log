@@ -1,0 +1,120 @@
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX86\x86\link.exe
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX86\x86\mspdbsrv.exe
+D:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\mspdbsrv.exe
+生成启动时间为 2026/10/18 18:22:42。
+
+节点 1 上的项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)。
+ValidateSolutionConfiguration:
+  正在生成解决方案配置“Debug|x86”。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(2) (默认目标)。
+InitializeBuildStatus:
+  正在对“Debug\l4d2_base.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  所有输出均为最新。
+  所有输出均为最新。
+Link:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX86\x86\link.exe /ERRORREPORT:QUEUE /OUT:"G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.dll" /INCREMENTAL /ILK:"Debug\L4D2_Portal.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.lib" /MACHINE:X86 /DLL Debug\DllMain.obj
+  Debug\Entry.obj
+  Debug\EnginePrediction.obj
+  Debug\ESP.obj
+  Debug\NoSpread.obj
+  Debug\Vars.obj
+  Debug\BaseClient.obj
+  Debug\BasePlayer.obj
+  Debug\ClientMode.obj
+  Debug\ClientPrediction.obj
+  Debug\ServerPlayerRunCommand.obj
+  Debug\CL_Main.obj
+  Debug\Weapon_Pistol.obj
+  Debug\EngineServer.obj
+  Debug\EngineTrace.obj
+  Debug\RenderView.obj
+  Debug\EngineVGui.obj
+  Debug\CCSGameMovement.obj
+  Debug\Hooks.obj
+  Debug\ModelRenderSystem.obj
+  Debug\ModelRender.obj
+  Debug\SequenceTransitioner.obj
+  Debug\TerrorGameRules.obj
+  Debug\TerrorPlayer.obj
+  Debug\WndProc.obj
+  Debug\weapon_portalgun.obj
+  Debug\L4D2_Portal.obj
+  Debug\PortalBspData.obj
+  Debug\PortalBspQuery.obj
+  Debug\PortalBspCollisionCarver.obj
+  Debug\PortalBspPhase1.obj
+  Debug\PortalBspCommands.obj
+  Debug\PortalPlacementFloorSnap.obj
+  Debug\PortalCollisionBridge.obj
+  Debug\PortalStage1Probe.obj
+  Debug\PortalPlayerTeleport.obj
+  Debug\PortalEyeContinuity.obj
+  Debug\PortalFallWrite.obj
+  Debug\PortalNativeFallProbe.obj
+  Debug\PortalViewReorientation.obj
+  Debug\PortalRenderCadenceTracker.obj
+  Debug\PortalTransition.obj
+  Debug\PortalTransitionDecision.obj
+  Debug\PortalTransitionSimulator.obj
+  Debug\PortalVisualContinuityDiagnostics.obj
+  Debug\PortalVisualContinuityTracker.obj
+  Debug\PortalTransform.obj
+  Debug\PortalNearViewRenderPolicy.obj
+  Debug\PortalRenderFixGeometry.obj
+  Debug\PortalRenderFixMeshWriter.obj
+  Debug\PortalRenderFixRenderer.obj
+  Debug\prop_portal.obj
+  Debug\DrawManager.obj
+  Debug\GameUtil.obj
+  Debug\KeyValues.obj
+  Debug\basehandle.obj
+  Debug\checksum_md5.obj
+  Debug\convar.obj
+  Debug\ServerDataMap.obj
+  Debug\SDK.obj
+  Debug\buffer.obj
+  Debug\hde32.obj
+  Debug\hde64.obj
+  Debug\hook.obj
+  Debug\trampoline.obj
+  Debug\Interface.obj
+  Debug\PortalFileLog.obj
+  Debug\Math.obj
+  Debug\NetVarManager.obj
+  Debug\Offsets.obj
+  Debug\PortalBspOffset.obj
+  Debug\Pattern.obj
+  Debug\Util.obj
+  Debug\VFunc.obj
+  Debug\CVarManager.obj
+  Debug\TestCVar.obj
+  Debug\TestCommands.obj
+LINK : fatal error LNK1101: MSPDB140.DLL 的版本不正确；请重新检查此产品的安装 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标)的操作 - 失败。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(3) (默认目标)。
+InitializeBuildStatus:
+  正在创建“Debug\Launcher.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“Debug\Launcher.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  所有输出均为最新。
+Link:
+  所有输出均为最新。
+  Launcher.vcxproj -> G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Debug\L4D2_Portal.exe
+FinalizeBuildStatus:
+  正在删除文件“Debug\Launcher.tlog\unsuccessfulbuild”。
+  正在对“Debug\Launcher.tlog\Launcher.lastbuildstate”执行 Touch 任务。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(默认目标)的操作。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)的操作 - 失败。
+
+生成失败。
+
+“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标) (1) ->
+“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标) (2) ->
+(Link 目标) -> 
+  LINK : fatal error LNK1101: MSPDB140.DLL 的版本不正确；请重新检查此产品的安装 [G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj]
+
+    0 个警告
+    1 个错误
+
+已用时间 00:01:01.75

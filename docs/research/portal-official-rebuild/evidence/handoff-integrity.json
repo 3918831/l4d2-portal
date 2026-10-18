@@ -1,0 +1,12 @@
+{
+  "productSourceFilesChecked": 230,
+  "productSourceUnchanged": true,
+  "changedProductFiles": [],
+  "referenceHashesUnchanged": true,
+  "localLinksChecked": 31,
+  "brokenLinks": [],
+  "baselineRunnerEvidenceValid": true,
+  "deployedDllUnchanged": true,
+  "branch": "codex/portal-official-mechanism",
+  "scope": "Handoff integrity only, not engine ABI or gameplay verification"
+}

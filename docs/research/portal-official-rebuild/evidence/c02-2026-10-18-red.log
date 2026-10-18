@@ -1,0 +1,17 @@
+slot=2 rva=00081af0 expected=00081af0
+slot=14 rva=00082780 expected=00082780
+slot=16 rva=00083df0 expected=00083df0
+slot=34 rva=00081450 expected=00081450
+point-hit fraction=1.000000 expected=0.375000 startsolid=0 guards=1 pass=0
+miss fraction=1.000000 expected=1.000000 startsolid=0 guards=1 pass=1
+yaw90 fraction=1.000000 expected=0.437500 startsolid=0 guards=1 pass=0
+yaw45 fraction=1.000000 expected=0.411612 startsolid=0 guards=1 pass=0
+hull fraction=1.000000 expected=0.359375 startsolid=0 guards=1 pass=0
+inside fraction=1.000000 expected=0.000000 startsolid=0 guards=1 pass=0
+created=100 destroyed=100 pass=0 (call balance; not an allocator leak proof)
+CDynamicFunction: Loading library 'Kernel32.dll' (761C0000)
+CDynamicFunction: Lookup of 'TryEnterCriticalSection' in 'Kernel32.dll': 772B4810
+CDynamicFunction: Loading library 'psapi.dll' (75000000)
+CDynamicFunction: Lookup of 'GetProcessMemoryInfo' in 'psapi.dll': 75001530
+CDynamicFunction: Closing library 'psapi.dll' (75000000)
+CDynamicFunction: Closing library 'Kernel32.dll' (761C0000)

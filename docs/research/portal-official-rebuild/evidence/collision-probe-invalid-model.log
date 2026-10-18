@@ -1,0 +1,11 @@
+slot=2 rva=00081af0 expected=00081af0
+slot=14 rva=00082780 expected=00082780
+slot=16 rva=00083df0 expected=00083df0
+slot=31 rva=00081480 expected=00081480
+SEH=c0000005 stage=TraceBox module=J:\Games\Left 4 Dead 2 v2.2.4.3\bin\vphysics.dll rva=000a4b82 access=0 target=00000001 ecx=00000001
+CDynamicFunction: Loading library 'Kernel32.dll' (758E0000)
+CDynamicFunction: Lookup of 'TryEnterCriticalSection' in 'Kernel32.dll': 77344810
+CDynamicFunction: Loading library 'psapi.dll' (74D90000)
+CDynamicFunction: Lookup of 'GetProcessMemoryInfo' in 'psapi.dll': 74D91530
+CDynamicFunction: Closing library 'psapi.dll' (74D90000)
+CDynamicFunction: Closing library 'Kernel32.dll' (758E0000)

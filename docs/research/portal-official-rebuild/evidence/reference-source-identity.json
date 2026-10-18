@@ -1,0 +1,117 @@
+{
+  "head": "52806f1b0d34733467e1da392184409038e10bb6",
+  "trackedStatus": " M src/game/client/client_portal.vcxproj\n M src/game/client/client_portal.vcxproj.filters\n M src/game/client/client_portal.vcxproj.vpc_crc\n M src/game/client/client_portal.vpc.sentinel\n M src/game/server/portal/PortalSimulation.cpp\n M src/game/server/server_portal.vcxproj\n M src/game/server/server_portal.vcxproj.filters\n M src/game/server/server_portal.vcxproj.vpc_crc\n M src/game/server/server_portal.vpc.sentinel\n M src/game/shared/portal/portal_util_shared.cpp\n M src/lib/public/fgdlib.lib\n M src/lib/public/mathlib.lib\n M src/lib/public/raytrace.lib\n M src/lib/public/tier1.lib\n M src/lib/public/vgui_controls.lib\n M src/mathlib/Release/mathlib.log\n M src/mathlib/Release/mathlib.tlog/CL.read.1.tlog\n D src/mathlib/Release/mathlib.tlog/Lib-link.read.1.tlog\n M src/mathlib/Release/mathlib.tlog/Lib-link.write.1.tlog\n M src/mathlib/Release/mathlib.tlog/cl.command.1.tlog\n M src/mathlib/Release/mathlib.tlog/custombuild.command.1.tlog\n M src/mathlib/Release/mathlib.tlog/custombuild.read.1.tlog\n M src/mathlib/Release/mathlib.tlog/custombuild.write.1.tlog\n M src/mathlib/Release/mathlib.tlog/lib.command.1.tlog\n M src/mathlib/Release/mathlib.tlog/mathlib.lastbuildstate\n M src/mathlib/mathlib.vcxproj\n M src/mathlib/mathlib.vcxproj.filters\n M src/mathlib/mathlib.vcxproj.vpc_crc\n M src/mathlib/mathlib.vpc.sentinel\n M src/raytrace/raytrace.vcxproj\n M src/raytrace/raytrace.vcxproj.filters\n M src/raytrace/raytrace.vcxproj.vpc_crc\n M src/tier1/Release/tier1.log\n M src/tier1/Release/tier1.tlog/CL.read.1.tlog\n D src/tier1/Release/tier1.tlog/Lib-link.read.1.tlog\n M src/tier1/Release/tier1.tlog/Lib-link.write.1.tlog\n M src/tier1/Release/tier1.tlog/cl.command.1.tlog\n M src/tier1/Release/tier1.tlog/cl.write.1.tlog\n M src/tier1/Release/tier1.tlog/custombuild.command.1.tlog\n M src/tier1/Release/tier1.tlog/custombuild.read.1.tlog\n M src/tier1/Release/tier1.tlog/custombuild.write.1.tlog\n M src/tier1/Release/tier1.tlog/lib.command.1.tlog\n M src/tier1/Release/tier1.tlog/tier1.lastbuildstate\n M src/tier1/tier1.vcxproj\n M src/tier1/tier1.vcxproj.filters\n M src/tier1/tier1.vcxproj.vpc_crc\n M src/tier1/tier1.vpc.sentinel\n M src/vgui2/vgui_controls/Release/vgui_controls.log\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/CL.read.1.tlog\n D src/vgui2/vgui_controls/Release/vgui_controls.tlog/Lib-link.read.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/Lib-link.write.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/cl.command.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/custombuild.command.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/custombuild.read.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/custombuild.write.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/lib.command.1.tlog\n M src/vgui2/vgui_controls/Release/vgui_controls.tlog/vgui_controls.lastbuildstate\n M src/vgui2/vgui_controls/vgui_controls.vcxproj\n M src/vgui2/vgui_controls/vgui_controls.vcxproj.filters\n M src/vgui2/vgui_controls/vgui_controls.vcxproj.vpc_crc\n M src/vgui2/vgui_controls/vgui_controls.vpc.sentinel\n",
+  "files": [
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\README.md",
+      "bytes": 671,
+      "sha256": "44db9cff502466025a0b46f2b81531fd977af17b7ffc7b092afec942694011c2"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\server_portal.vcxproj",
+      "bytes": 92604,
+      "sha256": "ef9c48363985746a706007d769d68e5aca79dc4f7024a69b5d1a4dd33bfb9570"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\client_portal.vcxproj",
+      "bytes": 94260,
+      "sha256": "1cca2babad003dba6e8fde235e6a2b4f124cf62d8df02a9403be171dbb92c458"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\portal\\prop_portal.cpp",
+      "bytes": 76875,
+      "sha256": "505358a131ef771010db1529737f3530d5f7118e1f3963d5c19ccc38251008e6"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\portal\\portal_player.cpp",
+      "bytes": 66132,
+      "sha256": "5f7840e42b3674a2770f968e155386bbb23e7c66b3060156ce79203e6d630575"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\portal\\portal_physics_collisionevent.cpp",
+      "bytes": 16419,
+      "sha256": "62373194ffec7f68dcc8ac4549118fcd2c289bb3c3245460ee54860caf738609"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\portal\\physicsshadowclone.cpp",
+      "bytes": 31410,
+      "sha256": "790dcc35fc59dfb4d524d1d48443202a8f91b6e8f13905bb5568faee34087f53"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\physics.cpp",
+      "bytes": 88862,
+      "sha256": "d6d03180312396a9e34b88ee8789dc5e77022e82aa8aaafae1627e30bbd29df1"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\server\\player.cpp",
+      "bytes": 262507,
+      "sha256": "cf33bcfe1590b80ba0888e20152db59346a9c42599e7189b106e247765008db0"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\PortalSimulation.cpp",
+      "bytes": 139894,
+      "sha256": "4b25e54e508c4eaf9a572e60253c7e5aaf0330cfadc85b4d07b304b23d7e48a5"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\StaticCollisionPolyhedronCache.cpp",
+      "bytes": 18564,
+      "sha256": "392d49a6473bddeaed0a66674ed0b81348ea3b263911defda46bd51431650f71"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\portal_gamemovement.cpp",
+      "bytes": 23466,
+      "sha256": "93e543919d98c0d69afcbefb1afb613a5fbfdfc89c2d4577016d4d1910fd2dc9"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\portal_util_shared.cpp",
+      "bytes": 66498,
+      "sha256": "d47337a890f68e228d102ea496a197571b2032d65bf5898b6856e41bef1b0606"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\portal_player_shared.cpp",
+      "bytes": 27667,
+      "sha256": "e8e493c7d1bfd6dce30d0348bd387c4da95932f3d97ec7d4ff12e9358a359ced"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\portal\\c_portal_player.cpp",
+      "bytes": 47557,
+      "sha256": "dd3f23a0c0ae5a34967e49830306cde81763fa7cd4f3bdd9343276cc090b2dd3"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\portal\\c_prop_portal.cpp",
+      "bytes": 29273,
+      "sha256": "8436d38c19c29a21bb862c54c38a68e134f0584f27d0bccb4832f53fe9e820a8"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\portal\\C_PortalGhostRenderable.cpp",
+      "bytes": 10050,
+      "sha256": "ea2eaeaf0420084dc654c0fddbe2437b46b685c708d7341a02bf74ff0eabcccf"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\portal\\PortalRender.cpp",
+      "bytes": 43833,
+      "sha256": "22c48400f8afb58fbc9d2cce26d97af3396846f143c3b00ce43a3b808c091aa0"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\portal\\portalrenderable_flatbasic.cpp",
+      "bytes": 50578,
+      "sha256": "7cf5200711c1e18f309ce67e9a8d4e83a55054311cc8d35efb92b282cca702d0"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\client\\portal\\portal_render_targets.cpp",
+      "bytes": 7699,
+      "sha256": "4b5efd7b8d6bc192b28a38c9cf7561318f8459d8330f6989adc5b6c435c0eec5"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\public\\vphysics_interface.h",
+      "bytes": 52152,
+      "sha256": "6ff3a5d5f942cb45e271cb11cb274582a436729e345ad1483b03d4929daa6900"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\public\\cmodel.h",
+      "bytes": 2990,
+      "sha256": "c59b2e0ae4ff1f202b7b1253d71c4f089e03c91dd5005896dba1493c179833fb"
+    }
+  ],
+  "note": "Working-file hashes are authoritative; upstream HEAD alone is not the research source identity."
+}

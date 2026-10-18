@@ -1,0 +1,36 @@
+{
+  "exitCode": 8,
+  "status": "failed",
+  "created": 100,
+  "destroyed": 100,
+  "meaning": "Call balance only. All expected hit cases returned fraction=1; no validated collision query.",
+  "traceCandidate": {
+    "slot": 34,
+    "rva": "0x81450",
+    "signature": "thiscall(api, Ray const&, model, origin const&, angles const&, trace*)"
+  },
+  "modelAbiNotProven": true,
+  "probe": {
+    "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\collision_probe.exe",
+    "bytes": 130048,
+    "sha256": "93831acac840ff649e11f653f278b78769221044f7f02ce9b4be03a89fa854d1"
+  },
+  "target": {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+    "bytes": 1693376,
+    "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf"
+  },
+  "earlierFailures": [
+    {
+      "slot": 33,
+      "reason": "Incorrect 8-argument vector signature for a 7-argument ray/mask function",
+      "exitCode": 9
+    },
+    {
+      "slot": 31,
+      "reason": "5-argument wrapper reaches a different model representation; access violation",
+      "exitCode": 9
+    }
+  ],
+  "next": "Follow the actual engine caller and CPhysCollide model representation before another invocation. No slot sweep."
+}

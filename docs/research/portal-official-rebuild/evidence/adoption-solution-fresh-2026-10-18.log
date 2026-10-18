@@ -1,0 +1,43 @@
+生成启动时间为 2026/10/18 18:32:15。
+
+节点 1 上的项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)。
+ValidateSolutionConfiguration:
+  正在生成解决方案配置“Debug|x86”。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(2) (默认目标)。
+InitializeBuildStatus:
+  正在创建“DebugC02Fresh\l4d2_base.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“DebugC02Fresh\l4d2_base.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  所有输出均为最新。
+  所有输出均为最新。
+Link:
+  所有输出均为最新。
+  l4d2_base.vcxproj -> G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\DebugC02Fresh\L4D2_Portal.dll
+FinalizeBuildStatus:
+  正在删除文件“DebugC02Fresh\l4d2_base.tlog\unsuccessfulbuild”。
+  正在对“DebugC02Fresh\l4d2_base.tlog\l4d2_base.lastbuildstate”执行 Touch 任务。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.vcxproj”(默认目标)的操作。
+项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(1)正在节点 1 上生成“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(3) (默认目标)。
+PrepareForBuild:
+  正在创建目录“DebugC02Fresh\”。
+  正在创建目录“DebugC02Fresh\Launcher.tlog\”。
+InitializeBuildStatus:
+  正在创建“DebugC02Fresh\Launcher.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+  正在对“DebugC02Fresh\Launcher.tlog\unsuccessfulbuild”执行 Touch 任务。
+ClCompile:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX64\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /permissive- /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"DebugC02Fresh\\" /Fd"DebugC02Fresh\vc142.pdb" /external:W3 /Gd /TP /wd4819 /analyze- /FC /errorReport:queue /D "_CRT_SECURE_NO_WARNINGS" Launcher.cpp
+  Launcher.cpp
+Link:
+  D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.29.30133\bin\HostX64\x86\link.exe /ERRORREPORT:QUEUE /OUT:"DebugC02Fresh\L4D2_Portal.exe" /INCREMENTAL /ILK:"DebugC02Fresh\L4D2_Portal.ilk" /NOLOGO shlwapi.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"DebugC02Fresh\L4D2_Portal.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"DebugC02Fresh\L4D2_Portal.lib" /MACHINE:X86 DebugC02Fresh\Launcher.obj
+  Launcher.vcxproj -> G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\DebugC02Fresh\L4D2_Portal.exe
+FinalizeBuildStatus:
+  正在删除文件“DebugC02Fresh\Launcher.tlog\unsuccessfulbuild”。
+  正在对“DebugC02Fresh\Launcher.tlog\Launcher.lastbuildstate”执行 Touch 任务。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\Launcher\Launcher.vcxproj”(默认目标)的操作。
+已完成生成项目“G:\Code_Project\Visual Studio 2022 Project\3918831\Github\l4d2-internal-base\src\l4d2_base.sln”(默认目标)的操作。
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:01.58

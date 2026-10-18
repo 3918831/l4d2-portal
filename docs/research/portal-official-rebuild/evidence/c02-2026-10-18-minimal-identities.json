@@ -1,0 +1,22 @@
+[
+  {
+    "path": "docs/research/portal-official-rebuild/evidence/collision_probe.cpp",
+    "sha256": "0d0c91170c2e375f59e1f5e74b652b5a2db8938ebb5168e32f41475a3b2c376e",
+    "bytes": 5978
+  },
+  {
+    "path": "docs/research/portal-official-rebuild/evidence/collision_query_probe.cpp",
+    "sha256": "2c4c00db7ba13ddfb1180844fc5bd364128dd7d0a83d1ae0bc19c1e6889225ed",
+    "bytes": 6037
+  },
+  {
+    "path": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\collision_probe.exe",
+    "sha256": "2d04dca00ac854f37828de3e176039f4abf423e4035be099932bce4fded52871",
+    "bytes": 130048
+  },
+  {
+    "path": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\collision_query_probe.exe",
+    "sha256": "a88631b1f3f84903d24320c648810fd895c7375c849d7b0030e1efb2d8238bf0",
+    "bytes": 130048
+  }
+]

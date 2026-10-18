@@ -1,0 +1,142 @@
+[
+  {
+    "runner": "run_engine_trace_bsp_probe_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_engine_trace_bsp_probe_tests.log"
+  },
+  {
+    "runner": "run_portal_bsp_binding_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_bsp_binding_tests.log"
+  },
+  {
+    "runner": "run_portal_bsp_data_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_bsp_data_tests.log"
+  },
+  {
+    "runner": "run_portal_bsp_mutation_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_bsp_mutation_tests.log"
+  },
+  {
+    "runner": "run_portal_bsp_query_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_bsp_query_tests.log"
+  },
+  {
+    "runner": "run_portal_bsp_types_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_bsp_types_tests.log"
+  },
+  {
+    "runner": "run_portal_eye_continuity_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_eye_continuity_tests.log"
+  },
+  {
+    "runner": "run_portal_eye_leaf_handoff_diagnostics_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_eye_leaf_handoff_diagnostics_tests.log"
+  },
+  {
+    "runner": "run_portal_file_log_policy_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_file_log_policy_tests.log"
+  },
+  {
+    "runner": "run_portal_file_log_runtime_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_file_log_runtime_tests.log"
+  },
+  {
+    "runner": "run_portal_input_adjustangles_registration_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_input_adjustangles_registration_tests.log"
+  },
+  {
+    "runner": "run_portal_native_cadence_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_native_cadence_tests.log"
+  },
+  {
+    "runner": "run_portal_native_interpolation_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_native_interpolation_tests.log"
+  },
+  {
+    "runner": "run_portal_near_view_render_policy_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_near_view_render_policy_tests.log"
+  },
+  {
+    "runner": "run_portal_physics_mode_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_physics_mode_tests.log"
+  },
+  {
+    "runner": "run_portal_placement_floor_snap_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_placement_floor_snap_tests.log"
+  },
+  {
+    "runner": "run_portal_render_cadence_tracker_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_render_cadence_tracker_tests.log"
+  },
+  {
+    "runner": "run_portal_render_fix_geometry_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_render_fix_geometry_tests.log"
+  },
+  {
+    "runner": "run_portal_render_fix_mesh_writer_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_render_fix_mesh_writer_tests.log"
+  },
+  {
+    "runner": "run_portal_transform_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_transform_tests.log"
+  },
+  {
+    "runner": "run_portal_transition_decision_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_transition_decision_tests.log"
+  },
+  {
+    "runner": "run_portal_view_reorientation_metadata_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_view_reorientation_metadata_tests.log"
+  },
+  {
+    "runner": "run_portal_view_reorientation_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_view_reorientation_tests.log"
+  },
+  {
+    "runner": "run_portal_visual_commitseed_registration_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_visual_commitseed_registration_tests.log"
+  },
+  {
+    "runner": "run_portal_visual_continuity_tracker_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_visual_continuity_tracker_tests.log"
+  },
+  {
+    "runner": "run_portal_visual_crossleafhandoff_registration_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_visual_crossleafhandoff_registration_tests.log"
+  },
+  {
+    "runner": "run_portal_visual_singleeyehistory_registration_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers\\sdd\\2026-10-10-portal-official-mechanism-rebuild.zh-CN\\run_portal_visual_singleeyehistory_registration_tests.log"
+  },
+  {
+    "runner": "run_engine_trace_diagnostics_tests.cmd",
+    "exitCode": 0,
+    "log": ".superpowers/sdd/2026-10-10-portal-official-mechanism-rebuild.zh-CN/run_engine_trace_diagnostics_tests.log"
+  }
+]

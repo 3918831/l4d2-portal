@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-11",
+  "branch": "codex/portal-official-mechanism",
+  "head": "cd636baeb5baf2568b2ed1d29827ac38a8439d1e",
+  "backup": {
+    "branch": "codex/bsp-portal-traversal",
+    "head": "cd636baeb5baf2568b2ed1d29827ac38a8439d1e",
+    "files": 32206,
+    "uncompressedBytes": 7791246849,
+    "zipBytes": 3710666007,
+    "verification": "all archived entries SHA-256 matched; bundle verified"
+  },
+  "backupLocation": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\backups\\portal-official-mechanism-2026-10-11",
+  "gameFiles": [
+    {
+      "path": "left4dead2/bin/client.dll",
+      "sha256": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+      "bytes": 8305664
+    },
+    {
+      "path": "left4dead2/bin/server.dll",
+      "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+      "bytes": 9130176
+    },
+    {
+      "path": "bin/engine.dll",
+      "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+      "bytes": 4817088
+    },
+    {
+      "path": "bin/vphysics.dll",
+      "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+      "bytes": 1693376
+    },
+    {
+      "path": "L4D2_Portal.dll",
+      "sha256": "6fba33d2ae4af5ff7de0b0444d861eb14670834a63d216a0f4b2eecfa959db44",
+      "bytes": 1499136
+    },
+    {
+      "path": "left4dead2.exe",
+      "sha256": "c1007187e05ed681173b1c44c043980edf72dfcb2183ad90ec8e6d874d1b14e3",
+      "bytes": 365056
+    }
+  ],
+  "buildOutputs": [
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\Debug\\L4D2_Portal.dll",
+      "bytes": 1499136,
+      "sha256": "6fba33d2ae4af5ff7de0b0444d861eb14670834a63d216a0f4b2eecfa959db44"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\Debug\\L4D2_Portal.exe",
+      "bytes": 58880,
+      "sha256": "36b62d2024395978b7ecdb17185d9959c2b2b3f7e8b5690d8a0c6b374ec9eac6"
+    }
+  ],
+  "assets": [
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\models\\blackops\\portal.mdl",
+      "present": false
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\models\\blackops\\portal_og.mdl",
+      "present": false
+    }
+  ],
+  "map": "Not reliably recorded by historical capture; no live map loaded in this stage.",
+  "gameDeploymentChanged": false
+}

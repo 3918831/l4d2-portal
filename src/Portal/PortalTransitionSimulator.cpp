@@ -11,6 +11,8 @@
 #include "../Util/Logger/Logger.h"
 #include "../Util/Logger/PortalFileLog.h"
 #include "PortalPlayerTeleport.h"
+#include "PortalFallWrite.h"
+#include "PortalNativeFallProbe.h"
 #include "PortalBspCollisionCarver.h"
 #include "PortalTransitionDecision.h"
 #pragma warning(push)
@@ -85,6 +87,8 @@ namespace
 
 void CPortalTransitionSimulator::Reset()
 {
+    PortalFallWrite::Reset("simulator-reset");
+    PortalNativeFallProbe::Reset();
     G::G_L4D2Portal.m_PortalTransition.RestoreControlledMoveType(GetLocalPlayer(), "simulator-reset");
     m_context = {};
     m_nextReadinessLogTime = 0.0f;

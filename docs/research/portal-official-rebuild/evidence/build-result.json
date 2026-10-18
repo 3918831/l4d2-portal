@@ -1,0 +1,5 @@
+{
+  "command": "MSBuild Debug x86 /m:1 /nr:false",
+  "exitCode": 0,
+  "firstAttempt": "parallel /m:2 stalled after DLL output; interrupted without a completion claim"
+}

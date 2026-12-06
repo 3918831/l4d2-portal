@@ -1,6 +1,6 @@
 # 源码指导的 Portal 重构 Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use `superpowers:executing-plans` to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking. 沿用直接执行方式；仅在用户选择多代理执行时使用 `superpowers:subagent-driven-development`。本轮只更新文档，以下代码任务尚未执行。
+> **For agentic workers:** REQUIRED SUB-SKILL: Use `superpowers:executing-plans` to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking. 沿用直接执行方式；仅在用户选择多代理执行时使用 `superpowers:subagent-driven-development`。任务 0 已完成；任务 1—8 尚未执行，下一步为源码/现有实现/证据映射。
 
 **Goal:** 保留 L4D2 普通运动特征，在原 BSP 不变的条件下，完成官方式本地玩家穿越、两端碰撞、自身身体与武器呈现、完整门生命周期。
 
@@ -24,7 +24,7 @@
 - 实现工作在新分支开展；保全当前已提交、未提交和必要的未跟踪资产，允许大幅重构 Portal 相关代码与接口。
 - 工具链沿用 C++17、Visual Studio 2022、v142、Windows SDK 10.0.26100.0，主验证配置为 Debug x86。
 
-本轮不修改产品源码、不构建/部署、不启动游戏、不恢复旧采集、不创建/切换分支，也不提交或清理已有资产。下一轮代码工作从任务 0 开始；已确认技术细节由实施者推进，只有必需范围、运动特征或体验取舍改变才另行讨论。
+2026-12-06 首轮只修订文档。随后用户授权保存/推送官方机制分支检查点并新建实施分支，任务 0 已完成；提交前单元检查与独立 Debug x86 构建通过，没有产品源码修改、部署、游戏启动或旧采集恢复。下一步从任务 1 开始。已确认技术细节由实施者推进，只有必需范围、运动特征或体验取舍改变才另行讨论。
 
 ## Review Focus
 
@@ -48,7 +48,7 @@
 | 本地参考 | `Reference Code/left4dead2_src` 为独立 checkout，干净，HEAD `c6e36f88f0ce10ee115451060d56d3efe0b46c82` | 父仓库忽略 `Reference Code/`；新工作树不会自动携带参考目录 |
 | 参考缺口 | `src/lib` 子模块 `3bd99127aac44bdfc7ad235840b7a8f47c285880` 未初始化；无 VPhysics/IVP 后端实现树 | 本轮不补下载或承诺完整源码构建；使用接口和调用者解释边界 |
 
-现有未提交内容包括 C02 分组/消费者/准备诊断、C03 movement 关联、C04 代理观测、相关测试与证据。`TestLog/`、参考目录和部分构建产物被忽略，不计入上述 Git 数量；必要的原始证据和旧候选产物也须独立保全。下次建议分支名为 `codex/portal-source-guided-rebuild`，当前尚未创建。
+上述为文档修订前的历史工作区快照。其后已将 C02 分组/消费者/准备诊断、C03 movement 关联、C04 代理观测及相关测试/证据保存为检查点 `c10f9a0` 并推送，已创建和切换到 `codex/portal-source-guided-rebuild`。`TestLog/`、参考目录和部分构建产物被忽略，不计入上述 Git 数量；必要日志和旧产物已另行备份。当前状态见[任务 0 基线记录](../../research/portal-official-rebuild/source-guided-baseline.zh-CN.md)。
 
 ### 1.2 旧流程暂停，证据保留
 
@@ -104,11 +104,11 @@
 
 **Interfaces:** 输入为当前完整工作区；输出为可恢复资产清单、来源身份和新分支工作基线，供所有后续任务引用。
 
-- [ ] 重查 `git status --short --untracked-files=all`、`git branch -vv`、`git worktree list --porcelain` 与暂存区；逐类区分源码/证据、外部参考和可再生产物，记录当前 HEAD。
-- [ ] 为已跟踪差异、必要未跟踪文件、原始日志及旧候选产物建立可校验恢复副本并记录路径/哈希；保留原文件。不得 blanket-stage、清理、reset 或用 stash 默默遗漏资产。
-- [ ] 核对参考树提交和本地改动；对旧 `portal-sdk-2013` 的实际使用文件记录哈希。记录目标 DLL SHA 与已有 REA 证据的对应关系，只有身份匹配的证据直接复用。
-- [ ] 确认建议分支名未占用后，在当前工作区执行 `git switch -c codex/portal-source-guided-rebuild`，保留现有未提交内容。若确需独立 worktree，先按项目 worktree 规则保全并转移必要差异/资产，不能只从 HEAD 创建后宣称继承完整成果。
-- [ ] 比较分支前后文件清单和哈希，确认旧两分支指针与资产保留，记录哪些内容仍未提交。工作区差异不是分支快照，恢复副本不能省略。
+- [x] 重查 `git status --short --untracked-files=all`、`git branch -vv`、`git worktree list --porcelain` 与暂存区；逐类区分源码/证据、外部参考和可再生产物，记录当前 HEAD。
+- [x] 为已跟踪差异、必要未跟踪文件、原始日志及旧候选产物建立可校验恢复副本并记录路径/哈希；保留原文件。不得 blanket-stage、清理、reset 或用 stash 默默遗漏资产。
+- [x] 核对参考树提交和本地改动；对旧 `portal-sdk-2013` 的实际使用文件记录哈希。记录目标 DLL SHA 与已有 REA 证据的对应关系，只有身份匹配的证据直接复用。
+- [x] 确认建议分支名未占用后，先按用户后续授权提交/推送完整检查点 `c10f9a0`，再于当前工作区执行 `git switch -c codex/portal-source-guided-rebuild c10f9a0`。未新建 worktree，没有遗漏未提交实现或必要证据。
+- [x] 比较分支前后文件清单和哈希，确认旧两分支指针与资产保留；新分支建立时 Git 工作区干净。原本忽略的参考、日志和产物留在原地，另有恢复包。
 
 **通过条件：** 新分支身份明确、当前完整成果可恢复、必要参考可访问；没有丢失未提交代码/证据，没有把参考源码或生成产物批量混入提交。
 
@@ -281,4 +281,4 @@ git diff --check
 
 新行为需加入能够失败再通过的具体用例；现有 probe 测试不自动证明新产品实现。涉及 native 的验证记录模块 SHA、适配版本与场景；涉及主观体验的验证记录候选和配置。旧二进制/输出先保全，构建不等于部署。
 
-**本轮完成边界：** 源码使用原则已写入工程级 README/AGENTS，旧计划及采集入口已标记暂停，新计划和工作区核对已形成。任务 0—8 均未执行，不提升 M2/C04 或产品验收状态。
+**当前完成边界：** 源码原则、旧流程暂停与新计划已落实；任务 0 的保全、旧分支提交/推送和新分支建立已完成，见基线记录。任务 1—8 尚未执行，SDK 未修正，不提升 M2/C04 或产品验收状态。

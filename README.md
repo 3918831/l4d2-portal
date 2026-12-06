@@ -2,7 +2,7 @@
 
 ## Portal 重构：当前方向与源码使用原则（2026-12-06）
 
-**分支状态：** `codex/portal-official-mechanism` 保存为[官方机制研究与诊断阶段检查点](docs/research/portal-official-rebuild/2026-12-06-branch-checkpoint.zh-CN.md)。当前已有只读探针、离线查询、连续性资产和配套证据；官方新穿越路径尚未完成，C02 原生准备失败与 C04 玩家代理门槛仍未闭合。旧游戏采集队列暂停，后续源码指导的实现转到 `codex/portal-source-guided-rebuild`。
+**分支状态：** 当前开发分支为 `codex/portal-source-guided-rebuild`，已从推送完成的 `codex/portal-official-mechanism` 检查点 `c10f9a0` 建立；[基线与任务 0 完成记录](docs/research/portal-official-rebuild/source-guided-baseline.zh-CN.md)已准备。旧分支保存为[官方机制研究与诊断阶段检查点](docs/research/portal-official-rebuild/2026-12-06-branch-checkpoint.zh-CN.md)。官方新穿越路径尚未完成，C02 原生准备失败与 C04 玩家代理门槛仍未闭合；旧游戏采集继续暂停，下一步从新计划任务 1 的源码/证据映射开始。
 
 首版目标继续遵循[范围与验收约定](docs/superpowers/specs/2026-10-10-portal-official-mechanism-scope.zh-CN.md)：保留 L4D2 普通运动，在原 BSP 不变的条件下实现本地玩家的官方式穿越、两端静态/动态阻挡、身体与武器呈现及完整生命周期。R01—R12 不缩减，HDR、手电和投掷物仍是非阻塞观察项。
 
@@ -28,7 +28,7 @@ SDK 审计与必要修正是新实现的前置任务。先列 Portal 路径实�
 
 本次固定新参考提交为 `c6e36f88f0ce10ee115451060d56d3efe0b46c82`，来自 [dreadcraftteam/left4dead2_src](https://github.com/dreadcraftteam/left4dead2_src)。它是高价值实现快照，尚不能认证为 Valve 官方发布、当前零售版精确源码或完整可构建工程。`src/lib` 子模块未初始化，VPhysics/IVP 后端实现缺失，部分 Portal 接口与 L4D 宿主存在代际差异；缺失部分需明确边界，不能猜补。详见[源码核实报告](docs/research/portal-official-rebuild/2026-12-06-l4d2-source-assessment.zh-CN.md)。
 
-`codex/portal-official-mechanism` 及 `codex/bsp-portal-traversal` 作为既有资产基线保留。2026-12-06 用户已授权保存并推送官方机制分支检查点，随后在当前工作区新建 `codex/portal-source-guided-rebuild`。检查点纳入经核对的代码、测试、文档和研究证据；参考目录、原始游戏日志和本地候选二进制单独保留，详见分支状态说明与新计划任务 0。
+`codex/portal-official-mechanism` 及 `codex/bsp-portal-traversal` 的旧分支指针保持不变。官方机制检查点已推送，新分支已在当前工作区创建并切换；参考目录、原始游戏日志和本地候选二进制均保留。任务 0 已完成，SDK 修正仍是后续实现的前置任务，详见基线记录与新计划。
 
 ## 项目概述
 

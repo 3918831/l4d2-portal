@@ -2,6 +2,43 @@
 
 This file provides guidance to Codex (Codex.ai/code) when working with code in this repository.
 
+## Project-wide source-guided policy (2026-12-06)
+
+This section governs Portal work together with the research policy below. Read the [current implementation plan](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md) and the unchanged behavioral [scope](docs/superpowers/specs/2026-10-10-portal-official-mechanism-scope.zh-CN.md) before continuing. R01–R12 remain required; O01–O03 remain non-blocking. The [original plan](docs/superpowers/plans/2026-10-10-portal-official-mechanism-rebuild.zh-CN.md) is retained as execution history, not the current task queue.
+
+### Source-first investigation
+
+- For any L4D2-internals-dependent design, implementation, SDK change, debugging, review, test design, performance investigation or version maintenance, proactively consult `Reference Code/left4dead2_src` and the reusable evidence maps first. Do not wait for the user to request it or for reverse engineering to stall. Read the relevant paths, not the entire source tree on every task.
+- Use that tree as the primary implementation reference for the L4D2 host. Cross-check its Portal code with `Reference Code/portal-sdk-2013` for Portal mechanisms and migration differences. The older tree remains useful; neither tree is automatically identical to shipped Portal or L4D2.
+- Establish the actual VPC target, conditional compilation (`TERROR`, `CSTRIKE_DLL`, `CLIENT_DLL`, `GAME_DLL`, `PORTAL`), inheritance and callers before treating a source path as active. Keep disabled code and same-named legacy copies separate from the active path.
+- Use source to recover algorithms, call chains, ownership, parameter semantics and update contracts. Reuse matching verified binary evidence. Use REA only for remaining target-build addresses, ABI/vtables/layouts, wrappers/hidden parameters and material behavior correspondence; do not independently reverse every source fact again.
+- Source types and interface strings do not establish retail ABI. Verify native boundaries before using them in the game. Pure value algorithms and source-supported design drafts may proceed offline without waiting for every old capability gate; an unresolved native dependency still blocks the product path that consumes it.
+- Track source facts, target-binary facts, runtime observations, design inferences and subjective feedback separately. Resolve disagreements through version/branch/caller evidence rather than silently preferring one source or reducing requirements.
+- Maintain concise reusable mechanism/interface maps with source paths, snapshot identity, existing evidence, decisions and remaining gaps. Consult and update these maps during later work; avoid redundant broad scans, generic reports and repeated game captures without a discriminating question.
+
+### SDK prerequisite and evidence limits
+
+- Audit the SDK dependencies of the chosen Portal path, then correct confirmed mismatches before dependent implementation. Classify each item as confirmed error, unresolved version difference, or verified adapter to retain. Do not wholesale replace SDK headers or rewrite unrelated utilities merely to resemble the reference tree.
+- In particular, reconcile the stale `IEngineTrace::GetBrushInfo` return declaration with the already-verified bool adapter; investigate `GetBrushesInAABB` separately before claiming its reference signature matches retail. Preserve existing verified native slot adapters unless new evidence invalidates them.
+- The assessed reference snapshot is `c6e36f88f0ce10ee115451060d56d3efe0b46c82`; record any later change and its impact. Provenance, missing `src/lib` payload, absent VPhysics/IVP backend implementations and Portal/L4D interface differences are documented in the [source assessment](docs/research/portal-official-rebuild/2026-12-06-l4d2-source-assessment.zh-CN.md). Do not describe it as Valve-certified, retail-identical or build-verified.
+- Source availability does not pass runtime gates. Keep C04 player proxy, filtering, contact refresh and lifecycle independent; successful custom-model creation/destruction is not C04 evidence. Preserve ordinary prediction correction and the verified signed-fall/eye-continuity assets.
+
+### Paused queue and next branch
+
+- As agreed on 2026-12-06, pause the old pending game-capture/verification queue, including C02 preparation diagnostics and outstanding C03/C04 capture instructions. Preserve all existing logs, REA evidence, probes, tests, failures and gate statuses. Historical documents saying “next capture” or “next step” do not override this pause.
+- Resume only the relevant checks after source mapping, SDK audit and evidence reassessment identify an unresolved dependency and a concrete candidate with expected observations. This pause does not block useful source research, offline replay or SDK validation. It does not erase the C02 preparation failure or permit bypassing poisoned/restart safeguards if that construction path is reused.
+- The initial documentation-only round made no source changes. The user subsequently authorized committing/pushing the `codex/portal-official-mechanism` checkpoint and creating `codex/portal-source-guided-rebuild` in the current checkout. Read the [checkpoint status](docs/research/portal-official-rebuild/2026-12-06-branch-checkpoint.zh-CN.md) before continuing. Preserve both older branch pointers and all necessary local evidence; do not assume Git contains ignored references, raw game logs or candidate binaries. Do not clean, reset, blanket-stage or silently omit untracked evidence. Checkpoint verification does not resume the paused game-capture queue or authorize deploying a new build.
+
+## Project-wide research policy (2026-10-24)
+
+The 2026-12-06 source-guided policy above updates the investigation order, task queue and branch starting point; the following tooling and evidence requirements remain in force.
+
+- For L4D2 shipped-binary, ABI, vtable, call-chain or layout questions that require reverse engineering, use the installed **REA** tools and the `reverse-engineer-anything` skill. Reuse existing verified evidence and supported REA entry points. Do not write a new disassembler, binary parser, custom analysis service or replacement REA tooling for these tasks. If a required REA capability is unavailable, report the concrete blocker and use supported recovery; do not silently replace it with custom analysis code.
+- This policy concerns reverse-engineering tooling. Implementing the mod, bounded native validation probes, log analysis and regression tests remains part of the approved development work. Such tests must consume verified interfaces, not guess native signatures.
+- Preserve the official-mechanism baseline on `codex/portal-official-mechanism`, `codex/bsp-portal-traversal` and existing uncommitted assets; use the new-branch procedure above for the next source changes. Original BSP mutation is not an implementation dependency of the official path.
+- Distinguish offline evidence, game read-only observation, and actual movement replacement. Keep C04 player-proxy/filter/lifecycle validation independent; balanced custom-model create/destroy calls do not close C04.
+- Game test instructions must be explicit, separated into start/actions/stop, with every console command ending in `;`. Request testing only after the candidate and expected observations are concrete.
+
 ## Project Overview
 
 This is a DLL injection-based game mod for Left 4 Dead 2 that implements a Portal gun feature along with various game modifications (ESP, EnginePrediction, NoSpread). The DLL injects into the L4D2 process and uses function hooking to modify game behavior.
@@ -248,7 +285,7 @@ Portal/
 
 **Render Target Management**: Portals require careful render target management to avoid texture corruption. Portal rendering happens in `ModelRender` hooks.
 
-**Client-Side Only**: The mod operates entirely client-side. Server communication happens through existing game protocols (no custom network code).
+**Local Client/Server Scope**: The Portal rebuild targets the local survivor in a single-player local listen server. Client prediction/rendering and local server movement/physics are separate integration domains; the current scope does not add remote-server support or custom multiplayer synchronization.
 
 ### Feature Modules
 

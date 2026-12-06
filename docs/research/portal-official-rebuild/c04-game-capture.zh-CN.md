@@ -1,13 +1,14 @@
-# C04 第一轮游戏采集
+# C04 第二轮采集：反馈与无代理基线
 
-目的：确认原生玩家物理代理与过滤链。**这轮不测穿门，不放门，关闭 BSP 挖空。** 使用本地单人游戏，约 5–10 分钟。
+2026-10-21，官方机制分支。第一轮原因见[分析](c04-round1-analysis.zh-CN.md)。本轮验证命令反馈、controller 状态与开关运行值；不放门、不测穿门、不寻找可推动道具。BSP 挖空必须关闭。
 
-## 准备
+本轮已完成：三次采集正常保存，结果见[第二轮分析](c04-round2-analysis.zh-CN.md)。以下保留为已执行步骤，无需重复；下一次测试待 movement 关联或生命周期探针准备好后另行说明。
 
-1. 完全退出 L4D2。先把游戏根目录原来的 `L4D2_Portal.dll` 和 `L4D2_Portal.exe` 复制到自己的备份目录。官方机制分支不会覆盖 BSP 分支；测试候选尚未自动部署。
-2. 测试包位于仓库 `.superpowers/artifacts/c04-readonly-2026-10-18/`，其 `manifest.json` 记录 SHA-256。将其中同名 DLL 和 EXE 复制到游戏根目录 `J:\Games\Left 4 Dead 2 v2.2.4.3`。不要把两个版本注入同一进程。
-3. 从**游戏根目录**运行 `L4D2_Portal.exe`，先停在主菜单完成注入，再加载熟悉的本地地图（例如控制台 `map c2m1_highway`）。启动器按工作目录寻找游戏和 DLL，不能从测试包目录直接启动。
-4. 地图加载后执行：
+## 启动与准备
+
+1. 完全退出原游戏进程，使用本轮候选。部署身份见仓库 `.superpowers/artifacts/c04-baseline-2026-10-21/manifest.json` 和 `deployment-latest.json`；不能在旧进程内重复注入。用户已明确不需要备份旧 DLL。
+2. 从游戏根目录 `J:\Games\Left 4 Dead 2 v2.2.4.3` 运行 `L4D2_Portal.exe`，主菜单注入完成后进入熟悉的本地单人地图。保持原 HDR 临时规避设置。
+3. 输入：
 
 ```text
 sv_cheats 1
@@ -16,35 +17,45 @@ director_stop
 portal_bsp_phase1 0
 portal_bsp_status
 portal_physics_probe status
+portal_physics_probe stop
 ```
 
-确认状态中的 BSP `enabled=false`、`carvingActive=false`。`status` 应显示 `active=0`。保持原先的 HDR 临时规避设置即可；本轮不验证光照。
+预期 BSP 为 `enabled=false carvingActive=false`；探针 status 在控制台可见，显示 `active=0 pending=0`；未采集时 stop 明确显示 `idle: no active capture or pending data`。
 
-## 三轮短采集
+## 两轮短采集
 
-每轮用 `portal_physics_probe start` 开始，看到 `started ... readonly=true` 后关闭控制台。每轮最多 15 秒会自动保存，也可执行 `portal_physics_probe stop` 提前结束。每次生成独立文件。
-
-1. **地面/跳跃**：站在平地开始，前后走几步，跳跃并自然落地两次，停住。关注是否出现基线没有的抖动或明显卡顿。
-2. **蹲伏/墙面**：开始后切换站立与蹲伏，贴墙走，贴墙跳一次。用于观察站立/蹲伏代理切换及原墙阻挡。
-3. **物理道具**：在可推动的物理道具旁开始，走近并顶住它，侧向移动，再退开。道具必须确实能被推动；普通静态装饰模型可能不触发相关 solver。找不到时先跳过并说明，不必为测试创建新实体。
-
-如果 `start` 显示 `refused`，不要反复尝试或改偏移；执行下面的 flush 并提供日志。读取绑定不足、某类回调未触发、配额丢样都是本轮要调查的有效结果。
-
-## 反馈材料与结束
+每轮输入 `portal_physics_probe start`，应依次看到：
 
 ```text
+[PortalPhysicsProbe] starting: validating readonly probe bindings.
+[PortalPhysicsProbe] start ... controllerState=absent ... bindingValid=1 sv_turbophysics=... sv_turbophysics_shadow=...
+[PortalPhysicsProbe] started epoch=... duration=15s readonly=true path=...
+```
+
+`controllerState=absent` 是允许记录的结果，不应导致拒绝；实际显示 `present` 也正常。两个开关按当前实际值报告，读取失败显示 `unknown`。不要为了匹配示例而修改开关。
+
+1. **地面/跳跃，手动停止**：看到 started 后关闭控制台，走几步、跳跃落地，再执行 stop，尽量约 5–10 秒内完成。应显示 `saved=...jsonl events=... reason=console`，随后 status 为 `active=0 pending=0`，`baselineSamples` 至少为 1。若已超过 15 秒，先自动保存为 timeout、stop 显示 idle 也正常。
+2. **蹲伏/贴墙，自动停止**：再次 start，关闭控制台，切换站立/蹲伏、贴墙走并跳一次，活动约 20 秒。原墙应保持阻挡，未新增明显卡顿或抖动。再执行下列命令，应已有独立文件 `saved=... reason=timeout`，status 为 `active=0 pending=0`，stop 显示 idle。
+
+```text
+portal_physics_probe status
 portal_physics_probe stop
 portal_log_flush
 ```
 
-提供游戏根目录新生成的 `portal_physics_probe_*.jsonl` 和 `portal_l4d2_traversal.log`，说明每个文件对应哪轮、地图、道具及体感异常。无需录像；若出现崩溃，保留已有日志和能找到的 crash dump，说明当时动作。
+如果一直开着控制台，请先关闭控制台让普通帧继续推进，再观察超时结果。
 
-本轮探针安装后随进程驻留；停采不会卸载 DLL。测试结束完全退出游戏，需返回 BSP 版本时再恢复备份并重启。
+## 异常与反馈
 
-日志由我分析即可；也可从仓库根运行：
+- start 显示 refused：停止重复尝试或改开关，执行 `portal_log_flush` 并提供日志。拒绝信息应明确可见。
+- 出现 write failed：缓冲保留，允许再次 stop 重试保存；status 的 `pending=1` 表示未保存成功。无需人为制造磁盘写入失败。
+- 仍完全无反馈：提供 flush 打印的构建 ID、模块路径和日志，先确认实际加载产物。
+- 出现明显抖动、卡顿或崩溃：说明动作，保留日志及可获得的 dump。
 
-```powershell
-C:\Python314\python.exe tools/analyze_portal_physics_probe.py 'J:\Games\Left 4 Dead 2 v2.2.4.3\portal_physics_probe_具体文件.jsonl' --output '.superpowers/c04-summary.json'
-```
+提供游戏根目录本次新增的两份 `portal_physics_probe_*.jsonl` 和 `portal_l4d2_traversal.log`，说明地图、命令是否有回复及体感异常。无需录像。结束后完全退出游戏；stop 只停采，不卸载 DLL。
 
-退出码 0 仅表示文件完整且必要观测类别齐全；3 表示缺样/读数不足/观测类别未出现；2 表示文件或身份不合格。三者都不等同于“官方穿越已通过”。真实地图语义、出口阻挡、完整模型寿命及穿门连续性尚待后续验证。
+## 数据解释边界
+
+schema 2 新增 baseline（kind 9）：启动时、普通帧检测到字段变化时及每 250 ms 记录。读取有效位独立于原值，区分有效空指针与读取失败。这里只观察采样点，不能证明采集前或两次普通帧之间的完整创建/销毁过程。
+
+解析器 `tools/analyze_portal_physics_probe.py` 兼容 schema 1。退出码 0 仅表示数据和指定回调覆盖满足检查；3 表示读取/丢样/覆盖仍有缺口。**有效无代理基线也可能因缺少 controller/solver 回调而返回 3，须继续分析，不能改成通过。** 退出码 2 表示格式、身份或记录矛盾。任何结果都不等于官方穿越通过。

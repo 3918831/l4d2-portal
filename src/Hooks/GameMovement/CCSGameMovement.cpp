@@ -1,4 +1,6 @@
 #include "CCSGameMovement.h"
+#include "../../Portal/PortalMovementProbe.h"
+#include <intrin.h>
 #include "../ClientPrediction/ClientPrediction.h"
 #include "../ServerPlayer/ServerPlayerRunCommand.h"
 #include "../../Portal/L4D2_Portal.h"
@@ -702,7 +704,7 @@ void LogCategorizeSnapshot(const char* domain, const char* point, uint32_t heart
 
 }
 
-static void HandleTracePlayerBBox(const char* domain, CCSGameMovement::TracePlayerBBox::FN original, void* ecx, void* edx, const Vector& start, const Vector& end, unsigned int fMask, int collisionGroup, trace_t* pm)
+static void HandleTracePlayerBBox(const char* domain, void* caller, CCSGameMovement::TracePlayerBBox::FN original, void* ecx, void* edx, const Vector& start, const Vector& end, unsigned int fMask, int collisionGroup, trace_t* pm)
 {
 	// 打印调试信息
 	//U::LogDebug("[GameMovement] TracePlayerBBox called!\n");
@@ -713,7 +715,14 @@ static void HandleTracePlayerBBox(const char* domain, CCSGameMovement::TracePlay
 
 	const bool shouldInspectMoveData = G::G_L4D2Portal.m_PortalTransitionSimulator.IsInCollisionBridgePhase();
 
-	original(ecx, edx, start, end, fMask, collisionGroup, pm);
+	{
+        const auto probeDomain = std::strcmp(domain,"client")==0 ? PortalMovementProbe::Domain::Client : PortalMovementProbe::Domain::Server;
+        PortalMovementProbe::Scope scope(probeDomain,PortalMovementProbe::Kind::PlayerBBox,ecx,caller);
+        scope.Read(0,&start,12,0); scope.Read(3,&end,12,1);
+        scope.Value(6,fMask); scope.Value(7,collisionGroup);
+        original(ecx, edx, start, end, fMask, collisionGroup, pm);
+        scope.Trace(pm);
+    }
 	if (domain && std::strcmp(domain, "client") == 0)
 	{
 		RecordPredictionCommitMovementTrace(
@@ -752,17 +761,17 @@ static void HandleTracePlayerBBox(const char* domain, CCSGameMovement::TracePlay
 
 void __fastcall CCSGameMovement::TracePlayerBBox::Detour(void* ecx, void* edx, const Vector& start, const Vector& end, unsigned int fMask, int collisionGroup, trace_t* pm)
 {
-	HandleTracePlayerBBox("server-signature", Func.Original<FN>(), ecx, edx, start, end, fMask, collisionGroup, pm);
+	HandleTracePlayerBBox("server-signature", _ReturnAddress(), Func.Original<FN>(), ecx, edx, start, end, fMask, collisionGroup, pm);
 }
 
 void __fastcall CCSGameMovement::ServerTracePlayerBBox::Detour(void* ecx, void* edx, const Vector& start, const Vector& end, unsigned int fMask, int collisionGroup, trace_t* pm)
 {
-	HandleTracePlayerBBox("server", ServerTable.Original<FN>(Index), ecx, edx, start, end, fMask, collisionGroup, pm);
+	HandleTracePlayerBBox("server", _ReturnAddress(), ServerTable.Original<FN>(Index), ecx, edx, start, end, fMask, collisionGroup, pm);
 }
 
 void __fastcall CCSGameMovement::ClientTracePlayerBBox::Detour(void* ecx, void* edx, const Vector& start, const Vector& end, unsigned int fMask, int collisionGroup, trace_t* pm)
 {
-	HandleTracePlayerBBox("client", ClientTable.Original<FN>(Index), ecx, edx, start, end, fMask, collisionGroup, pm);
+	HandleTracePlayerBBox("client", _ReturnAddress(), ClientTable.Original<FN>(Index), ecx, edx, start, end, fMask, collisionGroup, pm);
 }
 
 int __fastcall CCSGameMovement::TryPlayerMove::Detour(void* ecx, void* edx, Vector* pFirstDest, trace_t* pFirstTrace)
@@ -773,7 +782,12 @@ int __fastcall CCSGameMovement::TryPlayerMove::Detour(void* ecx, void* edx, Vect
 	CMoveData* move = (log || ShouldLogMovementHeartbeat(heartbeat)) ? TryGetMoveDataFromGameMovement(ecx) : nullptr;
 	LogTryPlayerMoveEnter("server", heartbeat, ecx, pFirstDest, pFirstTrace, move, log);
 
-	const int result = ServerTable.Original<FN>(Index)(ecx, edx, pFirstDest, pFirstTrace);
+	int result;
+    {
+        PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server,PortalMovementProbe::Kind::TryPlayerMove,ecx,_ReturnAddress());
+        result = ServerTable.Original<FN>(Index)(ecx, edx, pFirstDest, pFirstTrace);
+        scope.Result(result);
+    }
 
 	if (log)
 	{
@@ -792,7 +806,10 @@ void __fastcall CCSGameMovement::StepMove::Detour(void* ecx, void* edx, Vector& 
 	CMoveData* move = (log || ShouldLogMovementHeartbeat(heartbeat)) ? TryGetMoveDataFromGameMovement(ecx) : nullptr;
 	LogStepMoveEnter("server", heartbeat, ecx, vecDestination, trace, move, log);
 
-	ServerTable.Original<FN>(Index)(ecx, edx, vecDestination, trace);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server, PortalMovementProbe::Kind::StepMove, ecx, _ReturnAddress());
+		ServerTable.Original<FN>(Index)(ecx, edx, vecDestination, trace);
+	}
 
 	if (log)
 	{
@@ -864,7 +881,10 @@ void __fastcall CCSGameMovement::PlayerMove::Detour(void* ecx, void* edx)
 		: QAngle();
 	LogMovementStageSnapshot("server", "PlayerMove", "Enter", heartbeat, ecx, log);
 	LogFocusedHookProbe("server", "PlayerMove", "Enter", heartbeat, ecx);
-	ServerTable.Original<FN>(Index)(ecx, edx);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server, PortalMovementProbe::Kind::PlayerMove, ecx, _ReturnAddress());
+		ServerTable.Original<FN>(Index)(ecx, edx);
+	}
 	constexpr bool controlledMoveApplied = false;
 	if (commandEndMatched)
 	{
@@ -927,7 +947,10 @@ void __fastcall CCSGameMovement::WalkMove::Detour(void* ecx, void* edx)
 	++heartbeat;
 	LogMovementStageSnapshot("server", "WalkMove", "Enter", heartbeat, ecx, log);
 	LogFocusedHookProbe("server", "WalkMove", "Enter", heartbeat, ecx);
-	ServerTable.Original<FN>(Index)(ecx, edx);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server, PortalMovementProbe::Kind::WalkMove, ecx, _ReturnAddress());
+		ServerTable.Original<FN>(Index)(ecx, edx);
+	}
 	LogFocusedHookProbe("server", "WalkMove", "Exit", heartbeat, ecx);
     LogMovementStageSnapshot("server", "WalkMove", "Exit", heartbeat, ecx, log);
 }
@@ -939,7 +962,10 @@ void __fastcall CCSGameMovement::FullWalkMove::Detour(void* ecx, void* edx)
 	++heartbeat;
 	LogMovementStageSnapshot("server", "FullWalkMove", "Enter", heartbeat, ecx, log);
 	LogFocusedHookProbe("server", "FullWalkMove", "Enter", heartbeat, ecx);
-	ServerTable.Original<FN>(Index)(ecx, edx);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server, PortalMovementProbe::Kind::FullWalkMove, ecx, _ReturnAddress());
+		ServerTable.Original<FN>(Index)(ecx, edx);
+	}
 	LogFocusedHookProbe("server", "FullWalkMove", "Exit", heartbeat, ecx);
 	LogMovementStageSnapshot("server", "FullWalkMove", "Exit", heartbeat, ecx, log);
 }
@@ -953,7 +979,10 @@ void __fastcall CCSGameMovement::CategorizePosition::Detour(void* ecx, void* edx
 
 	const FN original = Func.Original<FN>();
 	if (original)
-		original(ecx, edx);
+    {
+        PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server,PortalMovementProbe::Kind::Categorize,ecx,_ReturnAddress());
+        original(ecx, edx);
+    }
 	else
 		U::LogError("[PortalBridge][PositionProbe][server-signature][CategorizePosition] original function is null.\n");
 
@@ -967,7 +996,10 @@ void __fastcall CCSGameMovement::ClientPlayerMove::Detour(void* ecx, void* edx)
 	++heartbeat;
 	LogMovementStageSnapshot("client", "PlayerMove", "Enter", heartbeat, ecx, log);
 	LogFocusedHookProbe("client", "PlayerMove", "Enter", heartbeat, ecx);
-	ClientTable.Original<FN>(Index)(ecx, edx);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::PlayerMove, ecx, _ReturnAddress());
+		ClientTable.Original<FN>(Index)(ecx, edx);
+	}
 	LogFocusedHookProbe("client", "PlayerMove", "Exit", heartbeat, ecx);
 	LogMovementStageSnapshot("client", "PlayerMove", "Exit", heartbeat, ecx, log);
 }
@@ -990,7 +1022,10 @@ void __fastcall CCSGameMovement::ClientProcessMovement::Detour(
 		move);
 	if (diagnosticActive)
 		LogPredictionCommitHullOccupancy(player, move);
-	ClientTable.Original<FN>(Index)(ecx, edx, player, move);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::ProcessMovement, ecx, _ReturnAddress(), nullptr, player, move);
+		ClientTable.Original<FN>(Index)(ecx, edx, player, move);
+	}
 	if (diagnosticActive)
 	{
 		LogPredictionCommitMovementSummary(
@@ -1014,7 +1049,10 @@ void __fastcall CCSGameMovement::ClientWalkMove::Detour(void* ecx, void* edx)
 	++heartbeat;
 	LogMovementStageSnapshot("client", "WalkMove", "Enter", heartbeat, ecx, log);
 	LogFocusedHookProbe("client", "WalkMove", "Enter", heartbeat, ecx);
-	ClientTable.Original<FN>(Index)(ecx, edx);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::WalkMove, ecx, _ReturnAddress());
+		ClientTable.Original<FN>(Index)(ecx, edx);
+	}
 	LogFocusedHookProbe("client", "WalkMove", "Exit", heartbeat, ecx);
     LogMovementStageSnapshot("client", "WalkMove", "Exit", heartbeat, ecx, log);
 }
@@ -1026,7 +1064,10 @@ void __fastcall CCSGameMovement::ClientFullWalkMove::Detour(void* ecx, void* edx
 	++heartbeat;
 	LogMovementStageSnapshot("client", "FullWalkMove", "Enter", heartbeat, ecx, log);
 	LogFocusedHookProbe("client", "FullWalkMove", "Enter", heartbeat, ecx);
-	ClientTable.Original<FN>(Index)(ecx, edx);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::FullWalkMove, ecx, _ReturnAddress());
+		ClientTable.Original<FN>(Index)(ecx, edx);
+	}
 	LogFocusedHookProbe("client", "FullWalkMove", "Exit", heartbeat, ecx);
 	LogMovementStageSnapshot("client", "FullWalkMove", "Exit", heartbeat, ecx, log);
 }

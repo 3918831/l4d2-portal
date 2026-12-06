@@ -1,0 +1,24 @@
+{
+  "schema": "c02-outer-rea-status-1",
+  "server": {
+    "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "function": "0x100f57b0",
+    "functionRecovery": "No procedure exists",
+    "instructionEvidence": "rea-server.json",
+    "coverage": "known post-query region through both returns; exact REA instructions, not complete decompilation",
+    "closed": true
+  },
+  "client": {
+    "sha256": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+    "function": "0x100ff5d0",
+    "functionRecovery": "Ghidra startup exceeded 900000 ms deadline",
+    "instructionAttempt": "0x100ff69f; no returned Evidence, wait terminated",
+    "newInstructionEvidence": false,
+    "closeRequested": true
+  },
+  "limits": [
+    "client historical disassembly remains a hypothesis, not new REA confirmation",
+    "no original binary modified, no new binary decoder or external tool installation",
+    "mask provider and surrounding virtual-call internals are outside measured instruction coverage"
+  ]
+}

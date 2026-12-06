@@ -1,0 +1,2388 @@
+{
+  "research_date": "2026-09-07",
+  "source_path": "TestLog\\Demo分析\\c2m1.dem",
+  "sha256": "a4321e702a93ab5caa6da58f30967305c2cee8011e0eab62cbf7023ba7680612",
+  "file_size": 2907104,
+  "header": {
+    "stamp": "HL2DEMO",
+    "demo_protocol": 4,
+    "network_protocol": 2100,
+    "server": "localhost:27015",
+    "client": "Gamejishiyu",
+    "map": "c2m1_highway",
+    "game": "left4dead2",
+    "playback_time": 75.0666732788086,
+    "playback_ticks": 2252,
+    "playback_frames": 2251,
+    "signon_length": 337821
+  },
+  "method": "Ad hoc read-only Python byte/bit inspection; not a released parser; network payload framing is distinct from entity/sound payload decoding.",
+  "reference_commit": "UncraftedName/UntitledParser@c7bd376e68cbf693071a652847eccb1d9d76eca7",
+  "coverage": {
+    "outer_records": 4779,
+    "outer_byte_coverage_including_header": 1.0,
+    "packet_streams_framed": 2255,
+    "packet_streams_total": 2255,
+    "entity_payload_values_decoded": false,
+    "sound_payload_values_decoded": false,
+    "usercmd_tail_semantics_verified": false,
+    "replay_in_engine_verified": false
+  },
+  "record_counts": {
+    "signon": 4,
+    "packet": 2251,
+    "synctick": 1,
+    "consolecmd": 270,
+    "usercmd": 2250,
+    "datatables": 1,
+    "stop": 1,
+    "stringtables": 1
+  },
+  "layout": {
+    "header_size": 1072,
+    "cmdinfo_slots": 4,
+    "cmdinfo_size_per_slot": 76,
+    "stop_offset": 2907099,
+    "stop_size": 5,
+    "stop_has_slot_byte": false,
+    "synctick_offset": 338893,
+    "first_game_packet_offset": 1915672,
+    "missing_packet_demo_ticks": [
+      6,
+      1925,
+      1991
+    ]
+  },
+  "server_info": [
+    {
+      "network_protocol": 2100,
+      "server_count": 1,
+      "is_hltv": false,
+      "is_dedicated": false,
+      "restrict_workshop": false,
+      "client_crc": 711934787,
+      "stringtable_crc": 385079310,
+      "classes": 278,
+      "map_crc": 2017734994,
+      "player_field": 0,
+      "max_clients": 18,
+      "tick_interval": 0.03333333507180214,
+      "platform": "w",
+      "game": "left4dead2",
+      "map": "c2m1_highway",
+      "sky": "sky_l4d_c2m1_hdr",
+      "host": "Gamejishiyu",
+      "mission": "L4D2C2",
+      "mutation": "coop"
+    }
+  ],
+  "server_print": "\nLeft 4 Dead 2\nMap: c2m1_highway\nPlayers: 1 (0 bots) / 4 humans\nBuild: 9477\nServer Number: 1\n\n",
+  "stringtables": [
+    {
+      "name": "downloadables",
+      "entries": 91,
+      "userdata_bytes": 1612
+    },
+    {
+      "name": "modelprecache",
+      "entries": 615,
+      "userdata_bytes": 615
+    },
+    {
+      "name": "genericprecache",
+      "entries": 1,
+      "userdata_bytes": 1
+    },
+    {
+      "name": "soundprecache",
+      "entries": 19094,
+      "userdata_bytes": 19094
+    },
+    {
+      "name": "decalprecache",
+      "entries": 111,
+      "userdata_bytes": 111
+    },
+    {
+      "name": "instancebaseline",
+      "entries": 37,
+      "userdata_bytes": 10553
+    },
+    {
+      "name": "lightstyles",
+      "entries": 64,
+      "userdata_bytes": 348
+    },
+    {
+      "name": "userinfo",
+      "entries": 32,
+      "userdata_bytes": 144
+    },
+    {
+      "name": "server_query_info",
+      "entries": 1,
+      "userdata_bytes": 4
+    },
+    {
+      "name": "ParticleEffectNames",
+      "entries": 529,
+      "userdata_bytes": 0
+    },
+    {
+      "name": "EffectDispatch",
+      "entries": 21,
+      "userdata_bytes": 0
+    },
+    {
+      "name": "VguiScreen",
+      "entries": 0,
+      "userdata_bytes": 0
+    },
+    {
+      "name": "Materials",
+      "entries": 4,
+      "userdata_bytes": 0
+    },
+    {
+      "name": "InfoPanel",
+      "entries": 2,
+      "userdata_bytes": 88
+    },
+    {
+      "name": "Scenes",
+      "entries": 15775,
+      "userdata_bytes": 0
+    },
+    {
+      "name": "MeleeWeapons",
+      "entries": 6,
+      "userdata_bytes": 0
+    },
+    {
+      "name": "GameRulesCreation",
+      "entries": 1,
+      "userdata_bytes": 17
+    }
+  ],
+  "userinfo_snapshot": {
+    "slot_count": 32,
+    "nonempty_entries": [
+      {
+        "slot": 0,
+        "name": "Gamejishiyu",
+        "userdata_bytes": 144
+      }
+    ],
+    "note": "Empty slots are not players; numeric userinfo fields not reported because byte order/layout requires independent verification."
+  },
+  "datatables": {
+    "sendtables": 407,
+    "sendprops": 5426,
+    "serverclasses": 278
+  },
+  "network_message_counts": {
+    "16": 1,
+    "8": 1,
+    "4": 2253,
+    "12": 17,
+    "7": 3,
+    "0": 791,
+    "10": 1,
+    "14": 1,
+    "30": 1,
+    "18": 1,
+    "26": 2251,
+    "23": 7,
+    "6": 5,
+    "28": 10,
+    "17": 46,
+    "27": 89,
+    "25": 53
+  },
+  "entity_updates": {
+    "message_count": 2251,
+    "full_updates": [
+      {
+        "tick": 0,
+        "offset": 1915672,
+        "max_entries": 1116,
+        "is_delta": false,
+        "delta_from": null,
+        "updated": 258
+      }
+    ],
+    "delta_count": 2250,
+    "note": "Headers decoded only; one full update does not certify an arbitrary independently playable cut point."
+  },
+  "event_dictionary_count": 385,
+  "event_counts": {
+    "player_left_start_area": 1,
+    "explain_survivor_glows_disabled": 1,
+    "explain_item_glows_disabled": 1,
+    "entity_visible": 30,
+    "weapon_spawn_visible": 16,
+    "explain_disturbance": 3,
+    "player_entered_checkpoint": 1
+  },
+  "events": [
+    {
+      "tick": 112,
+      "id": 141,
+      "offset": 1987687,
+      "bit": 391,
+      "name": "player_left_start_area",
+      "values": {
+        "userid": 2,
+        "playercount": 1
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 112,
+      "id": 315,
+      "offset": 1987687,
+      "bit": 441,
+      "name": "explain_survivor_glows_disabled",
+      "values": {
+        "userid": 2
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 112,
+      "id": 316,
+      "offset": 1987687,
+      "bit": 483,
+      "name": "explain_item_glows_disabled",
+      "values": {
+        "userid": 2
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 416,
+      "id": 184,
+      "offset": 2118258,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 229,
+        "classname": "prop_physics",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 536,
+      "id": 185,
+      "offset": 2169832,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 241,
+        "weaponname": "melee",
+        "subtype": "baseball_bat"
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 551,
+      "id": 185,
+      "offset": 2176294,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 763,
+        "weaponname": "shotgun_chrome",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 551,
+      "id": 185,
+      "offset": 2176294,
+      "bit": 202,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 242,
+        "weaponname": "melee",
+        "subtype": "electric_guitar"
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 761,
+      "id": 185,
+      "offset": 2266433,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 234,
+        "weaponname": "pain_pills",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 896,
+      "id": 184,
+      "offset": 2324410,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 211,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 911,
+      "id": 184,
+      "offset": 2330909,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 209,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 926,
+      "id": 185,
+      "offset": 2337384,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 205,
+        "weaponname": "hunting_rifle",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 971,
+      "id": 202,
+      "offset": 2356756,
+      "bit": 0,
+      "name": "explain_disturbance",
+      "values": {
+        "userid": 2,
+        "subject": 219
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 986,
+      "id": 184,
+      "offset": 2363197,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 32,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1016,
+      "id": 184,
+      "offset": 2376247,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 30,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1016,
+      "id": 184,
+      "offset": 2376247,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 33,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1016,
+      "id": 184,
+      "offset": 2376247,
+      "bit": 468,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 34,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1031,
+      "id": 184,
+      "offset": 2382812,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 487,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1031,
+      "id": 184,
+      "offset": 2382812,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 36,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1046,
+      "id": 185,
+      "offset": 2389334,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 243,
+        "weaponname": "pain_pills",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1046,
+      "id": 184,
+      "offset": 2389334,
+      "bit": 170,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 221,
+        "classname": "prop_physics",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1076,
+      "id": 184,
+      "offset": 2402399,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 293,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1076,
+      "id": 184,
+      "offset": 2402399,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 210,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1106,
+      "id": 184,
+      "offset": 2415421,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 54,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1106,
+      "id": 184,
+      "offset": 2415421,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 50,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1136,
+      "id": 185,
+      "offset": 2428116,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 216,
+        "weaponname": "pipe_bomb",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1136,
+      "id": 184,
+      "offset": 2428116,
+      "bit": 162,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 68,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1136,
+      "id": 184,
+      "offset": 2428116,
+      "bit": 396,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 62,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1136,
+      "id": 184,
+      "offset": 2428116,
+      "bit": 630,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 60,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1151,
+      "id": 184,
+      "offset": 2434591,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 44,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1151,
+      "id": 184,
+      "offset": 2434591,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 40,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1151,
+      "id": 184,
+      "offset": 2434591,
+      "bit": 468,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 38,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1166,
+      "id": 202,
+      "offset": 2441196,
+      "bit": 0,
+      "name": "explain_disturbance",
+      "values": {
+        "userid": 2,
+        "subject": 230
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1256,
+      "id": 184,
+      "offset": 2480026,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 52,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1286,
+      "id": 184,
+      "offset": 2492999,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 46,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1316,
+      "id": 184,
+      "offset": 2505919,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 57,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1316,
+      "id": 184,
+      "offset": 2505919,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 42,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1331,
+      "id": 184,
+      "offset": 2512466,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 48,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1346,
+      "id": 184,
+      "offset": 2518935,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 253,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1361,
+      "id": 184,
+      "offset": 2525522,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 252,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1361,
+      "id": 184,
+      "offset": 2525522,
+      "bit": 234,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 251,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1556,
+      "id": 185,
+      "offset": 2609368,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 340,
+        "weaponname": "pipe_bomb",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1631,
+      "id": 185,
+      "offset": 2641810,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 228,
+        "weaponname": "ammo",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1706,
+      "id": 184,
+      "offset": 2674197,
+      "bit": 0,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 799,
+        "classname": "prop_door_rotating",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 1977,
+      "id": 202,
+      "offset": 2789317,
+      "bit": 0,
+      "name": "explain_disturbance",
+      "values": {
+        "userid": 2,
+        "subject": 71
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2202,
+      "id": 185,
+      "offset": 2885926,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 301,
+        "weaponname": "ammo",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2202,
+      "id": 185,
+      "offset": 2885926,
+      "bit": 122,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 794,
+        "weaponname": "pistol_magnum",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2202,
+      "id": 185,
+      "offset": 2885926,
+      "bit": 316,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 570,
+        "weaponname": "smg",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2202,
+      "id": 185,
+      "offset": 2885926,
+      "bit": 430,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 571,
+        "weaponname": "pumpshotgun",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2202,
+      "id": 185,
+      "offset": 2885926,
+      "bit": 608,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 574,
+        "weaponname": "first_aid_kit",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2202,
+      "id": 185,
+      "offset": 2885926,
+      "bit": 802,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 575,
+        "weaponname": "first_aid_kit",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2206,
+      "id": 142,
+      "offset": 2887798,
+      "bit": 0,
+      "name": "player_entered_checkpoint",
+      "values": {
+        "userid": 2,
+        "entityid": 0,
+        "door": 576,
+        "area": 89583,
+        "doorname": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2217,
+      "id": 185,
+      "offset": 2892518,
+      "bit": 0,
+      "name": "weapon_spawn_visible",
+      "values": {
+        "userid": 2,
+        "subject": 572,
+        "weaponname": "first_aid_kit",
+        "subtype": ""
+      },
+      "unparsed_bits": 0
+    },
+    {
+      "tick": 2217,
+      "id": 184,
+      "offset": 2892518,
+      "bit": 194,
+      "name": "entity_visible",
+      "values": {
+        "userid": 2,
+        "subject": 576,
+        "classname": "prop_door_rotating_checkpoint",
+        "entityname": ""
+      },
+      "unparsed_bits": 0
+    }
+  ],
+  "console_commands": [
+    {
+      "tick": 0,
+      "offset": 1915131,
+      "command": "room_type \"0\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915155,
+      "command": "dsp_db_min \"95\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915181,
+      "command": "dsp_vol_2ch \"1\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915207,
+      "command": "dsp_spatial \"40\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915234,
+      "command": "dsp_automatic \"60\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915263,
+      "command": "dsp_vol_5ch \"0.5\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915291,
+      "command": "dsp_player \"0\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915316,
+      "command": "dsp_room \"1\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915339,
+      "command": "dsp_speaker \"50\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915366,
+      "command": "dsp_dist_max \"1440\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915396,
+      "command": "dsp_dist_min \"0\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915423,
+      "command": "dsp_db_mixdrop \"0.1\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915454,
+      "command": "dsp_slow_cpu \"0\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915481,
+      "command": "dsp_mix_max \"0.6\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915509,
+      "command": "dsp_facingaway \"0\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915538,
+      "command": "dsp_vol_4ch \"0.5\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915566,
+      "command": "dsp_water \"14\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915591,
+      "command": "snd_profile \"0\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915617,
+      "command": "dsp_mix_min \"0.3\""
+    },
+    {
+      "tick": 0,
+      "offset": 1915645,
+      "command": "dsp_volume \"0.8\""
+    },
+    {
+      "tick": 4,
+      "offset": 1925064,
+      "command": "toggle host_timescale 0.2 0.4"
+    },
+    {
+      "tick": 5,
+      "offset": 1925507,
+      "command": "toggle host_timescale 0.2 0.4"
+    },
+    {
+      "tick": 8,
+      "offset": 1926343,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 32,
+      "offset": 1936375,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 32,
+      "offset": 1936394,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 33,
+      "offset": 1936859,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 35,
+      "offset": 1937733,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 60,
+      "offset": 1948485,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 61,
+      "offset": 1948915,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 103,
+      "offset": 1984245,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 105,
+      "offset": 1985086,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 124,
+      "offset": 1993288,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 124,
+      "offset": 1993307,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 125,
+      "offset": 1993743,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 129,
+      "offset": 1995400,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 132,
+      "offset": 1996665,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 133,
+      "offset": 1997115,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 138,
+      "offset": 1999245,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 139,
+      "offset": 1999682,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 157,
+      "offset": 2007236,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 158,
+      "offset": 2007702,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 160,
+      "offset": 2008554,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 162,
+      "offset": 2009421,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 181,
+      "offset": 2017551,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 181,
+      "offset": 2017574,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 200,
+      "offset": 2025663,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 200,
+      "offset": 2025687,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 208,
+      "offset": 2029196,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 209,
+      "offset": 2029635,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 224,
+      "offset": 2036061,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 224,
+      "offset": 2036085,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 229,
+      "offset": 2038276,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 233,
+      "offset": 2040003,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 239,
+      "offset": 2042507,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 240,
+      "offset": 2042953,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 245,
+      "offset": 2045099,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 247,
+      "offset": 2045977,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 247,
+      "offset": 2046000,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 254,
+      "offset": 2049062,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 256,
+      "offset": 2049908,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 277,
+      "offset": 2058941,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 278,
+      "offset": 2059383,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 278,
+      "offset": 2059407,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 278,
+      "offset": 2059430,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 283,
+      "offset": 2061513,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 299,
+      "offset": 2068400,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 301,
+      "offset": 2069242,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 329,
+      "offset": 2081208,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 329,
+      "offset": 2081231,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 365,
+      "offset": 2096655,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 365,
+      "offset": 2096678,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 368,
+      "offset": 2098064,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 369,
+      "offset": 2098508,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 380,
+      "offset": 2103196,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 381,
+      "offset": 2103633,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 400,
+      "offset": 2111815,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 401,
+      "offset": 2112248,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 402,
+      "offset": 2112676,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 407,
+      "offset": 2114815,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 408,
+      "offset": 2115257,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 417,
+      "offset": 2119077,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 448,
+      "offset": 2132294,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 461,
+      "offset": 2137835,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 461,
+      "offset": 2137859,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 476,
+      "offset": 2144390,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 488,
+      "offset": 2149588,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 489,
+      "offset": 2150027,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 505,
+      "offset": 2156896,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 506,
+      "offset": 2157336,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 507,
+      "offset": 2157779,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 559,
+      "offset": 2180159,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 571,
+      "offset": 2185305,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 572,
+      "offset": 2185768,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 582,
+      "offset": 2190051,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 582,
+      "offset": 2190074,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 585,
+      "offset": 2191345,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 585,
+      "offset": 2191369,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 594,
+      "offset": 2195227,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 595,
+      "offset": 2195670,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 599,
+      "offset": 2197465,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 616,
+      "offset": 2204694,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 621,
+      "offset": 2206811,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 627,
+      "offset": 2209442,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 632,
+      "offset": 2211596,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 639,
+      "offset": 2214639,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 640,
+      "offset": 2215088,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 642,
+      "offset": 2215964,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 656,
+      "offset": 2221877,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 658,
+      "offset": 2222753,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 665,
+      "offset": 2225680,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 666,
+      "offset": 2226144,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 667,
+      "offset": 2226595,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 673,
+      "offset": 2229143,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 682,
+      "offset": 2233000,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 695,
+      "offset": 2238576,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 714,
+      "offset": 2246549,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 715,
+      "offset": 2247012,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 717,
+      "offset": 2247876,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 719,
+      "offset": 2248751,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 745,
+      "offset": 2259905,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 746,
+      "offset": 2260339,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 767,
+      "offset": 2269397,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 768,
+      "offset": 2269831,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 805,
+      "offset": 2285724,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 805,
+      "offset": 2285747,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 832,
+      "offset": 2297341,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 835,
+      "offset": 2298598,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 858,
+      "offset": 2308492,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 860,
+      "offset": 2309338,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 885,
+      "offset": 2320074,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 887,
+      "offset": 2320919,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 898,
+      "offset": 2325737,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 898,
+      "offset": 2325760,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 957,
+      "offset": 2351060,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 957,
+      "offset": 2351084,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 960,
+      "offset": 2352378,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 974,
+      "offset": 2358416,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 975,
+      "offset": 2358848,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 984,
+      "offset": 2362703,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 985,
+      "offset": 2363132,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1001,
+      "offset": 2370143,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1001,
+      "offset": 2370166,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1007,
+      "offset": 2372733,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1007,
+      "offset": 2372756,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1025,
+      "offset": 2380631,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1026,
+      "offset": 2381061,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1078,
+      "offset": 2403712,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1078,
+      "offset": 2403735,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1091,
+      "offset": 2409398,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1092,
+      "offset": 2409835,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1109,
+      "offset": 2417212,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 1110,
+      "offset": 2417656,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1115,
+      "offset": 2419715,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 1140,
+      "offset": 2430269,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 1141,
+      "offset": 2430737,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 1145,
+      "offset": 2432399,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1162,
+      "offset": 2439839,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1162,
+      "offset": 2439862,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1181,
+      "offset": 2448060,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1183,
+      "offset": 2448909,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1191,
+      "offset": 2452320,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 1196,
+      "offset": 2454470,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 1202,
+      "offset": 2457116,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1202,
+      "offset": 2457139,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1217,
+      "offset": 2463558,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1218,
+      "offset": 2464017,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1225,
+      "offset": 2467075,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1225,
+      "offset": 2467098,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1242,
+      "offset": 2474435,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 1265,
+      "offset": 2484329,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 1272,
+      "offset": 2487286,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 1280,
+      "offset": 2490709,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 1284,
+      "offset": 2492496,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1285,
+      "offset": 2492935,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1292,
+      "offset": 2495970,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 1296,
+      "offset": 2497692,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1297,
+      "offset": 2498136,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1319,
+      "offset": 2507642,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1320,
+      "offset": 2508090,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1338,
+      "offset": 2515870,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1338,
+      "offset": 2515893,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1352,
+      "offset": 2521918,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 1355,
+      "offset": 2523218,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1355,
+      "offset": 2523242,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1367,
+      "offset": 2528553,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1367,
+      "offset": 2528576,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1370,
+      "offset": 2529866,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 1380,
+      "offset": 2534146,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1381,
+      "offset": 2534613,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1476,
+      "offset": 2575268,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1477,
+      "offset": 2575716,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1493,
+      "offset": 2582610,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1493,
+      "offset": 2582634,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1511,
+      "offset": 2590360,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1511,
+      "offset": 2590383,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1527,
+      "offset": 2597310,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1527,
+      "offset": 2597333,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1547,
+      "offset": 2605788,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1547,
+      "offset": 2605812,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1561,
+      "offset": 2611864,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1562,
+      "offset": 2612298,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1565,
+      "offset": 2613644,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1565,
+      "offset": 2613667,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1576,
+      "offset": 2618387,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 1583,
+      "offset": 2621465,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1584,
+      "offset": 2621905,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1601,
+      "offset": 2629187,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1601,
+      "offset": 2629210,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1606,
+      "offset": 2631496,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1607,
+      "offset": 2631934,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1642,
+      "offset": 2646930,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1643,
+      "offset": 2647366,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1647,
+      "offset": 2649094,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 1681,
+      "offset": 2663788,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1683,
+      "offset": 2664701,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1711,
+      "offset": 2676753,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1711,
+      "offset": 2676776,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1738,
+      "offset": 2688434,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1738,
+      "offset": 2688457,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1746,
+      "offset": 2691881,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1747,
+      "offset": 2692329,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1750,
+      "offset": 2693688,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1751,
+      "offset": 2694130,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1755,
+      "offset": 2695852,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1756,
+      "offset": 2696288,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1765,
+      "offset": 2700126,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 1822,
+      "offset": 2724808,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 1823,
+      "offset": 2725245,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1844,
+      "offset": 2734279,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 1844,
+      "offset": 2734302,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 1861,
+      "offset": 2741597,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 1864,
+      "offset": 2742875,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 1864,
+      "offset": 2742898,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 1924,
+      "offset": 2767894,
+      "command": "toggle host_timescale 1.0 3.0"
+    },
+    {
+      "tick": 1989,
+      "offset": 2794713,
+      "command": "toggle host_timescale 0.2 0.4"
+    },
+    {
+      "tick": 1990,
+      "offset": 2795603,
+      "command": "toggle host_timescale 0.2 0.4"
+    },
+    {
+      "tick": 2002,
+      "offset": 2800223,
+      "command": "+jump 65"
+    },
+    {
+      "tick": 2003,
+      "offset": 2800705,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2003,
+      "offset": 2800728,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 2026,
+      "offset": 2810630,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2027,
+      "offset": 2811062,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 2030,
+      "offset": 2812356,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 2054,
+      "offset": 2822674,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 2055,
+      "offset": 2823105,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2073,
+      "offset": 2830863,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2076,
+      "offset": 2832110,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 2099,
+      "offset": 2842000,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 2101,
+      "offset": 2842849,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2115,
+      "offset": 2848907,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 2118,
+      "offset": 2850200,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 2119,
+      "offset": 2850634,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2126,
+      "offset": 2853627,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 2142,
+      "offset": 2860529,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 2145,
+      "offset": 2861785,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2152,
+      "offset": 2864772,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 2155,
+      "offset": 2866074,
+      "command": "+moveright 14"
+    },
+    {
+      "tick": 2155,
+      "offset": 2866098,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2164,
+      "offset": 2869995,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2165,
+      "offset": 2870427,
+      "command": "-moveright 14"
+    },
+    {
+      "tick": 2169,
+      "offset": 2872150,
+      "command": "+duck 79"
+    },
+    {
+      "tick": 2210,
+      "offset": 2889890,
+      "command": "-jump 65"
+    },
+    {
+      "tick": 2211,
+      "offset": 2890325,
+      "command": "-duck 79"
+    },
+    {
+      "tick": 2211,
+      "offset": 2890344,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2215,
+      "offset": 2892025,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2222,
+      "offset": 2895128,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2225,
+      "offset": 2896378,
+      "command": "+moveleft 11"
+    },
+    {
+      "tick": 2227,
+      "offset": 2897229,
+      "command": "-moveleft 11"
+    },
+    {
+      "tick": 2228,
+      "offset": 2897666,
+      "command": "+forward 33"
+    },
+    {
+      "tick": 2229,
+      "offset": 2898099,
+      "command": "-forward 33"
+    },
+    {
+      "tick": 2237,
+      "offset": 2901310,
+      "command": "setpause"
+    }
+  ],
+  "network_cvar_changes": [
+    {
+      "tick": 5,
+      "name": "host_timescale",
+      "value": "0.2"
+    },
+    {
+      "tick": 7,
+      "name": "host_timescale",
+      "value": "0.4"
+    },
+    {
+      "tick": 1926,
+      "name": "host_timescale",
+      "value": "1"
+    },
+    {
+      "tick": 1989,
+      "name": "host_timescale",
+      "value": "0.2"
+    },
+    {
+      "tick": 1992,
+      "name": "host_timescale",
+      "value": "0.4"
+    }
+  ],
+  "camera": {
+    "sample_count": 2251,
+    "first": {
+      "tick": 0,
+      "origin": [
+        10655.3876953125,
+        8028.2607421875,
+        -539.0156860351562
+      ],
+      "angles": [
+        8.579999923706055,
+        -176.28103637695312,
+        0.0
+      ]
+    },
+    "last": {
+      "tick": 2252,
+      "origin": [
+        -880.4555053710938,
+        -2482.65185546875,
+        -1083.96875
+      ],
+      "angles": [
+        14.519636154174805,
+        135.56907653808594,
+        0.0
+      ]
+    },
+    "origin_bounds": [
+      [
+        -1299.2899169921875,
+        10655.3876953125
+      ],
+      [
+        -2482.65185546875,
+        8122.57861328125
+      ],
+      [
+        -1808.4056396484375,
+        -423.24859619140625
+      ]
+    ],
+    "note": "Recorded camera/view origin, not certified authoritative player collision origin."
+  },
+  "usercmd_probe": {
+    "records": 2250,
+    "common_fields_read": true,
+    "remaining_bits_each": 3,
+    "nonzero_remaining_bits_records": 1643,
+    "note": "Presence bits and original tail must be preserved; zero-base versus delta-base semantics remain unverified."
+  }
+}

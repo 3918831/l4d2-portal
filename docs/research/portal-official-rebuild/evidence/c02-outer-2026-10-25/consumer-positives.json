@@ -1,0 +1,1746 @@
+{
+  "schema": "c02-consumer-positives-1",
+  "digest": "8d25b63e88707f09a0687f516f143347013b74b34a3b43761ead130e6fac2620",
+  "passed": true,
+  "counts": {
+    "unbound-preserves-original": 157,
+    "counterfactual-force-gate": 8,
+    "hold-position-mismatch": 8,
+    "withdraw-keeps-clear": 8,
+    "outer-restores-real-metadata": 114,
+    "hole-outside": 8,
+    "asymmetric-remote": 24,
+    "blocked-center-remote": 4,
+    "native-overlap-position": 4,
+    "outer-keeps-native-overlap": 4,
+    "outer-zero-contents-needs-proxy-identity": 1,
+    "ground-positive": 1
+  },
+  "checks": [
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 0
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 0
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 1
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 1
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 2
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 2
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 3
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 3
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 4
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 4
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 5
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 5
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 6
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 6
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 7
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 7
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 8
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 8
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 9
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 9
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 10
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 10
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 11
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 11
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 11
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 12
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 12
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 13
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 14
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 15
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 15
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 15
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 16
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 17
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 17
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 17
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 18
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 19
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 19
+    },
+    {
+      "check": "blocked-center-remote",
+      "passed": true,
+      "query": 19,
+      "scene": "wall-blocked"
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 19
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 20
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 20
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 21
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 21
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 22
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 22
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 23
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 23
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 24
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 24
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 25
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 25
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 26
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 26
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 27
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 27
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 28
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 28
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 29
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 29
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 30
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 30
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 30
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 31
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 31
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 32
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 32
+    },
+    {
+      "check": "native-overlap-position",
+      "passed": true,
+      "query": 32
+    },
+    {
+      "check": "outer-keeps-native-overlap",
+      "passed": true,
+      "query": 32
+    },
+    {
+      "check": "outer-zero-contents-needs-proxy-identity",
+      "passed": true,
+      "query": 32
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 33
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 34
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 34
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 34
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 35
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 35
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 35
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 36
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 36
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 36
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 37
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 37
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 37
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 38
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 38
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 39
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 39
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 40
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 40
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 41
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 41
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 42
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 42
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 43
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 43
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 44
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 44
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 45
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 45
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 46
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 46
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 47
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 47
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 48
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 48
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 49
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 49
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 49
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 50
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 50
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 51
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 52
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 53
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 53
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 53
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 54
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 55
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 55
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 55
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 56
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 57
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 57
+    },
+    {
+      "check": "blocked-center-remote",
+      "passed": true,
+      "query": 57,
+      "scene": "floor-blocked"
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 57
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 58
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 58
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 59
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 59
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 60
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 60
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 61
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 61
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 62
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 62
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 63
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 63
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 64
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 64
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 65
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 65
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 66
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 66
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 67
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 67
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 68
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 68
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 68
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 69
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 69
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 70
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 70
+    },
+    {
+      "check": "native-overlap-position",
+      "passed": true,
+      "query": 70
+    },
+    {
+      "check": "outer-keeps-native-overlap",
+      "passed": true,
+      "query": 70
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 71
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 72
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 72
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 72
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 73
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 73
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 73
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 74
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 74
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 74
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 75
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 75
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 75
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 76
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 76
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 77
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 77
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 78
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 78
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 79
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 79
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 80
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 80
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 81
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 81
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 82
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 82
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 83
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 83
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 84
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 84
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 85
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 85
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 86
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 86
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 87
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 87
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 87
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 88
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 88
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 89
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 90
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 91
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 91
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 91
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 92
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 93
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 93
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 93
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 94
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 95
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 95
+    },
+    {
+      "check": "blocked-center-remote",
+      "passed": true,
+      "query": 95,
+      "scene": "ceiling-blocked"
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 95
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 96
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 96
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 97
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 97
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 98
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 98
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 99
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 99
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 100
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 100
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 101
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 101
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 102
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 102
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 103
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 103
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 104
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 104
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 105
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 105
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 106
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 106
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 106
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 107
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 107
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 108
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 108
+    },
+    {
+      "check": "native-overlap-position",
+      "passed": true,
+      "query": 108
+    },
+    {
+      "check": "outer-keeps-native-overlap",
+      "passed": true,
+      "query": 108
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 109
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 110
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 110
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 110
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 111
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 111
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 111
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 112
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 112
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 112
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 113
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 113
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 113
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 114
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 114
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 115
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 115
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 116
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 116
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 117
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 117
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 118
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 118
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 119
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 119
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 120
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 120
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 121
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 121
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 122
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 122
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 123
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 123
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 124
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 124
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 125
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 125
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 125
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 126
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 126
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 127
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 128
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 129
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 129
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 129
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 130
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 131
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 131
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 131
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 132
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 133
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 133
+    },
+    {
+      "check": "blocked-center-remote",
+      "passed": true,
+      "query": 133,
+      "scene": "oblique-blocked"
+    },
+    {
+      "check": "counterfactual-force-gate",
+      "passed": true,
+      "query": 133
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 134
+    },
+    {
+      "check": "hold-position-mismatch",
+      "passed": true,
+      "query": 134
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 135
+    },
+    {
+      "check": "withdraw-keeps-clear",
+      "passed": true,
+      "query": 135
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 136
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 136
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 137
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 137
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 138
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 138
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 139
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 139
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 140
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 140
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 141
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 141
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 142
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 142
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 143
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 143
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 144
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 144
+    },
+    {
+      "check": "hole-outside",
+      "passed": true,
+      "query": 144
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 145
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 145
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 146
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 146
+    },
+    {
+      "check": "native-overlap-position",
+      "passed": true,
+      "query": 146
+    },
+    {
+      "check": "outer-keeps-native-overlap",
+      "passed": true,
+      "query": 146
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 147
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 148
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 148
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 148
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 149
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 149
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 149
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 150
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 150
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 150
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 151
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 151
+    },
+    {
+      "check": "asymmetric-remote",
+      "passed": true,
+      "query": 151
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 152
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 152
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 153
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 154
+    },
+    {
+      "check": "outer-restores-real-metadata",
+      "passed": true,
+      "query": 154
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 155
+    },
+    {
+      "check": "unbound-preserves-original",
+      "passed": true,
+      "query": 156
+    },
+    {
+      "check": "ground-positive",
+      "passed": true,
+      "query": 154,
+      "fullFraction": 0.484375,
+      "quadrantFraction": 0.484375,
+      "normal": [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    }
+  ],
+  "nativeQueries": 1099,
+  "models": 63,
+  "replacementApproved": false,
+  "limits": [
+    "native geometry fixtures, not a live game capture or actual player movement",
+    "surface/entity fixture identities are symbolic, not measured engine metadata",
+    "TraceEntity result and C04 proxy ownership/filtering remain unimplemented",
+    "counterfactual-force-gate uses an explicitly constructed clear original"
+  ]
+}

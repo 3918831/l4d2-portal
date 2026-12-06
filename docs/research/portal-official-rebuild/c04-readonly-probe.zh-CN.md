@@ -1,6 +1,10 @@
 # C04：玩家代理与碰撞过滤只读探针
 
-2026-10-18，基线 `70f5f92`，官方机制分支。**已完成静态接入定位与采集候选；尚无游戏运行证据，不代表碰撞接管通过。** 参考源码给职责，下面的 ABI、槽位和偏移来自本机目标 DLL，不能外推其他版本。
+2026-10-18 建立，2026-10-21 更新，官方机制分支。**第二轮已取得有效空代理基线、1299 次玩家 PostThink 与 655 次全局原生查询；尚未取得玩家代理/solver 链或玩家 movement hull 的完整关联，不代表碰撞接管通过。** 参考源码给职责，下面的 ABI、槽位和偏移来自本机目标 DLL，不能外推其他版本。
+
+第一轮发现控制台反馈被日志策略屏蔽、空闲 stop 没有确认、controller 读值为零使 start 拒绝。目标二进制进一步定位到 `sv_turbophysics_shadow` 对 CTerrorPlayer 代理初始化的控制，编译默认值为零。见[第一轮分析及调整](c04-round1-analysis.zh-CN.md)。第二轮 176 个样本均成功读取空 controller，实际开关为 `sv_turbophysics=1 / sv_turbophysics_shadow=0`。
+
+2026-10-21 第二轮已修正命令反馈和空闲 stop，允许通过身份校验的有效空 controller 基线，并记录两个开关的实际读取值。三次游戏采集分别以 timeout、timeout、console 正常保存；超时后的 idle 是空闲确认。见[第二轮分析](c04-round2-analysis.zh-CN.md)、[采集步骤](c04-game-capture.zh-CN.md)及[实施计划](../../superpowers/plans/2026-10-21-c04-baseline-repair.zh-CN.md)。
 
 ## 已核实的链路
 
@@ -25,13 +29,29 @@ local origin `388`、velocity `2d8`，缓存 abs origin `2cc`、abs velocity `26
 
 ## 采集边界与验证
 
-- `portal_physics_probe start|stop|status`；默认关闭。开始要求 BSP Phase1 已关闭、实际本地玩家/controller/env/solver 身份相符。
+- `portal_physics_probe start|stop|status`；默认关闭。开始要求 BSP Phase1 已关闭、实际本地玩家/env/solver 身份相符。controller 成功读到 NULL 可采集；非空时必须成功读取并匹配其虚表。读取失败或身份不符仍拒绝。
 - 首次安装验证两个磁盘模块的完整 SHA-256、PE32 timestamp/size，以及九个加载入口的重定位掩码字节。未知版本拒绝；创建失败只删除自己的未启用 hook。
 - 激活失败尝试禁用自己的目标，但保留 trampoline，避免释放正在调用的代码；要求重启。正常停止只停采。首次安装后 DLL 固定驻留至游戏退出，不提供热卸载。
-- 每轮 15 秒，九类各最多 2048 条；回调不写文件、不格式化文本、不追加原生查询，记录在固定数组中。竞争与配额丢样单列。停止后在普通帧/控制台阶段落盘，失败保留缓冲，可再次 `stop` 重试。
+- 每轮 15 秒，保留九个透传 hook，新增普通帧 baseline 后共十类事件、每类最多 2048 条；回调不写文件、不格式化文本、不追加原生查询，记录在固定数组中。竞争与配额丢样单列。停止后在普通帧/控制台阶段落盘，失败保留缓冲，可再次 `stop` 重试。空闲 stop 明确返回 idle。
 - 只记录在同一 capture 内开始和完成的调用。跨 capture 的调用丢弃；父调用带 epoch 隔离。调用完成顺序可能不同于进入顺序，`seq/parent/begin/end/thread` 用于还原关系。`cmd=0` 是没有当前 RunCommand 作用域，不能用最后一条命令补齐。
-- 断图前停止并清身份；玩家指针或绑定变化停止。地址相关性不等于 handle/serial 级所有权证明：本轮没有对象创建事件，不能推断地址复用或完整生命周期。
+- 断图前停止并清身份；玩家指针变化或玩家/env/solver/controller 身份校验失败时停止。有效 controller 的出现、消失与替换只在普通帧采样中记录，并按 epoch 发布当前绑定。地址相关性不等于 handle/serial 级所有权证明：本轮没有新增创建/销毁 hook，不能推断两帧之间的地址复用或完整生命周期。
 - 坐标读取失败由 valid 位说明，不能把零值当观测结果。读异常只限探针自身 memcpy；原函数异常不会被吞掉。
+- 启动及普通帧字段变化时、至少每 250 ms 记录 baseline；开关读取失败显示 unknown，不冒充零，也不修改开关以获得回调。控制台 status 同时给出活动状态、待保存状态和采样数量。
+
+### schema 2 基线约定
+
+kind 9 为 baseline，actor 必须等于本轮玩家。`valid` 的 bit 0–15 分别说明 `d[0..15]` 是否读取成功：
+
+| 字段索引 | 原始值 |
+| --- | --- |
+| 0–2 | player vtable、controller 指针、controller vtable |
+| 3–8 | environment 指针/vtable、helper、solver 指针/vtable、solver 首函数 |
+| 9–11 | stand、crouch、active physics object 指针 |
+| 12–15 | sv_turbophysics parent/value、sv_turbophysics_shadow parent/value |
+
+`result` 为 controller 状态：0 读取失败、1 有效空指针、2 存在且虚表匹配、3 身份不符。`d[16]` 为绑定是否满足启动条件，`d[17]` 为采样来源（0 启动、1 普通帧）。解析器按有效位和原始值复核状态与绑定，避免把无代理误判成读取成功或碰撞机制通过。开关值按有符号 32 位整数解释。
+
+第二轮便携策略、日志策略/运行时及 15 项 Python 解析测试通过；Debug x86/v142 独立目录 `DebugC04Round2` 构建通过（0 错误，5 条既有 convar.cpp C4355 警告）。一次独立审查无待修项。第二轮游戏日志共 2130 条事件，三份完整且无报告丢样；解析退出码仍为 3，保留五类代理回调及 solver 的覆盖缺口。下文的九项解析测试及旧验证清单属于第一轮候选记录。
 
 便携测试覆盖采集开关、边界、事件配额、旧 epoch 拒绝；x86 调用夹具验证六个栈参数、原 int 返回值和恰好一次调用。解析器负例覆盖截断、空记录、版本不符、计数矛盾、丢样、读取失败与输入变化。这些是测试夹具，不是游戏日志。Debug x86/v142 构建通过，使用与上一阶段相同的 x64 host 和 `DebugC02Fresh` 独立输出目录。
 
@@ -41,7 +61,7 @@ local origin `388`、velocity `2d8`，缓存 abs origin `2cc`、abs velocity `26
 
 原生查询实验复验：23 类场景、122 次查询、101 次创建/释放调用，native contract exit 0；严格 allsolid 模式仍 exit 8。内部向外 sweep 的 `allsolid=1` 反例继续保留，未扩大容差或改输出。
 
-本轮新增的是**真实自然调用的可观测入口**：原始 model/callback、Ray、surfaceProps/flags、返回标志及释放事件都有采集位置。尚未拿到真实地图日志，不能将以下项目勾成完成：
+第二轮已捕获 655 次游戏内自然 slot36 查询，全部返回到 `engine+0x17918c`。但均为 `cmd=0,parent=0` 的射线或小盒查询，不能关联到玩家完整 hull；没有重叠或释放样本。以下项目仍未完成：
 
 1. 地图 brush/static prop/displacement 对应哪一种查询，材质字段是否有意义。
 2. native 重叠结果经过引擎组合查询后，movement stuck/ground 如何使用；仅观察 slot36 不能证明最终 movement trace 相等。
@@ -51,6 +71,6 @@ local origin `388`、velocity `2d8`，缓存 abs origin `2cc`、abs velocity `26
 
 ## 下一步
 
-先执行[游戏采集步骤](c04-game-capture.zh-CN.md)。核对普通移动/落地/蹲伏时 target → controller → shadow 的次序、位置修正来源，以及 solver 中玩家与阻挡对象的匹配。然后补齐 C03 movement 查询上下文、C02 原生与最终 trace 对照和对象生命周期。
+依据[第二轮分析](c04-round2-analysis.zh-CN.md)，先补齐 C03 本地玩家在 server movement/client prediction 中的查询上下文及 C02 原生/最终 trace 对照；C04 继续查初始化/销毁和开关生效时机，再设计代理启用及过滤实验。无需重复第二轮或寻找可推动道具。普通帧采样只记录所见状态，完整创建/销毁链仍未闭合。
 
 只有上述观测闭合后，才设计一个可恢复的单参与者实验，验证“原墙过滤 + 局部替代几何 + 接触刷新”能同时维持 movement 和物理代理一致；当前不进入这一写入实验，也不把官方方案的最终可行性提前宣布为确定。

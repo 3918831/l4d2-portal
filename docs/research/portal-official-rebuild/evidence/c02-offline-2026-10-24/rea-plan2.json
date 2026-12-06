@@ -1,0 +1,78 @@
+[
+  {
+    "label": "01-open",
+    "tool": "open_binary",
+    "args": {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+      "provider_id": "ghidra"
+    }
+  },
+  {
+    "label": "analyze-0x10179760",
+    "allowError": true,
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x10179760"
+    }
+  },
+  {
+    "label": "analyze-0x1017a240",
+    "allowError": true,
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x1017a240"
+    }
+  },
+  {
+    "label": "analyze-0x1014f9b0",
+    "allowError": true,
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x1014f9b0"
+    }
+  },
+  {
+    "label": "analyze-0x10150410",
+    "allowError": true,
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x10150410"
+    }
+  },
+  {
+    "label": "analyze-0x1014d5f0",
+    "allowError": true,
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x1014d5f0"
+    }
+  },
+  {
+    "label": "analyze-0x1014d8e0",
+    "allowError": true,
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x1014d8e0"
+    }
+  },
+  {
+    "label": "90-export",
+    "tool": "export_evidence_bundle",
+    "args": {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-seeded2\\evidence.json"
+    }
+  },
+  {
+    "label": "91-close",
+    "tool": "close_binary",
+    "args": {
+      "snapshot_path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-seeded2\\snapshot.json"
+    }
+  },
+  {
+    "label": "92-session",
+    "tool": "binary_session",
+    "args": {}
+  }
+]
+

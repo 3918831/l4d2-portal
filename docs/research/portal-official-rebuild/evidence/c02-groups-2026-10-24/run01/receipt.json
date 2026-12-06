@@ -1,0 +1,100 @@
+{
+  "schema": "c02-groups-receipt-1",
+  "run": "run01",
+  "utc": "2026-10-24T14:37:17.5414264Z",
+  "modules": [
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+      "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+      "executed": false
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+      "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+      "executed": true
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\tier0.dll",
+      "sha256": "b8455bc87953bccbcb83e84e6226412f73f4b570a00ae7d6a9eec0b1162dbae6",
+      "executed": true
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vstdlib.dll",
+      "sha256": "c61c2bcf4f3d66187d5950ffb188221442799c6cc6a677c0f7e0ab71de759904",
+      "executed": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\sdd\\2026-10-24-c02-official-groups.zh-CN\\run01\\collision_group_probe.exe",
+      "sha256": "2aa793334e45754a133a1b632dc8ecc1995b8bae186fa0539f070c301f84acbf"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\sdd\\2026-10-24-c02-official-groups.zh-CN\\run01\\group_inputs.h",
+      "sha256": "c8fd42ed79581412e5150a3cb7d03a556fe0e28f924c8217b744135be467be4f"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-groups-2026-10-24\\run01\\group-input.json",
+      "sha256": "2736c39ec8dbecbc4d652508676383c53b3f8ce7b04ae4e2fe83d87b32fd4fec"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\collision_group_probe.cpp",
+      "sha256": "9d4572fbc1a733175396aafcf8270c67aac18ee2cab5e2b22c341eb8cc1f45ef"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\build-c02-group-probe.cmd",
+      "sha256": "b29ba7d5e0766fdcffe18f4bb624e067c04ef70e2510f2889341554b2b258769"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\run-c02-group-probe.ps1",
+      "sha256": "76508c8223672fd1ad80b9cf44acebec70d452bfb9bc942bb68157e78ce36ea0"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\tools\\portal_group_geometry.py",
+      "sha256": "420b7569534fd34b2a6be5a97506fa82e3ab45d4e8e348e79d429d4c282cfae1"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\tools\\portal_group_experiment.py",
+      "sha256": "daee88debc3f47f5001e7e82d3f99c366454248f89beede3ddffbd935446fd63"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\tools\\portal_trace_contract.py",
+      "sha256": "0efdbfc4cc407e653a46e24a97c5bedb0b0471c50bc08a879d34847dd7c51ec4"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\tools\\analyze_portal_query_comparison.py",
+      "sha256": "13c16a4f5c1bb0cdc7e043fa91f803d443cbaf66bae1efb7ad3422cf8c0db2a3"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\Portal\\PortalQueryComparisonPolicy.h",
+      "sha256": "b4200f00ffe1a811254505be6feef4d39861693a9ed705ebae6290f0d13ff476"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\Portal\\PortalBspQuery.h",
+      "sha256": "be733c92b511590af1462eee18fe32e75043827bfb3bf8d8298ba0b112394787"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\PortalSimulation.cpp",
+      "sha256": "4b25e54e508c4eaf9a572e60253c7e5aaf0330cfadc85b4d07b304b23d7e48a5"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\portal_util_shared.cpp",
+      "sha256": "d47337a890f68e228d102ea496a197571b2032d65bf5898b6856e41bef1b0606"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\Reference Code\\portal-sdk-2013\\src\\game\\shared\\portal\\portal_gamemovement.cpp",
+      "sha256": "93e543919d98c0d69afcbefb1afb613a5fbfdfc89c2d4577016d4d1910fd2dc9"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-groups-2026-10-24\\run01\\native.jsonl",
+      "sha256": "d7744079e32f127fdbc08ea281fb958e6b538df4c3b429dd4613c71a6d0c8b60"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-groups-2026-10-24\\run01\\result.json",
+      "sha256": "f3e867bd3ff907666203131f7d7d99d7f36486aac87f4e705f8a7915d9485ded"
+    }
+  ],
+  "nativeExit": 0,
+  "evaluationExit": 3,
+  "gameAttached": false
+}

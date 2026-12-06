@@ -1,0 +1,25 @@
+{
+  "schema": "c02-preparation-deployment-1",
+  "utc": "2026-10-25T13:54:55.1040648Z",
+  "branch": "codex/portal-official-mechanism",
+  "build": "pe-6ADE08CC",
+  "gameStoppedBeforeCopy": true,
+  "gameStarted": false,
+  "files": [
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.dll",
+      "sha256": "7882ed717b6c29cf0a3dfe8ddaa6a7516d624a52cad54c33b1be06f798c92cee",
+      "verified": true
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.pdb",
+      "sha256": "60ab0c4d58780fe1f425df3669ad8c1ca09ecd152e35115e07be4691a194c21c",
+      "verified": true
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.exe",
+      "sha256": "2685fbaae77ff7d518bfae8583fb85579ca8dae9192c8154f98288f0e3ce6596",
+      "verified": true
+    }
+  ]
+}

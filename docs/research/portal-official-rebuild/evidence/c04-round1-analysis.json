@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-18",
+  "sourceCommit": "bd6ae1b264807c3c0f820678dc6620caa3bdd53c",
+  "log": {
+    "path": "TestLog\\官方原理复刻测试\\C04\\1\\portal_l4d2_traversal.log",
+    "bytes": 589776,
+    "lines": 1589,
+    "sha256": "642aa4e1525b646eec2860f3ee3a9dcb466a3de7c94b6b5848f39a48f5837009",
+    "probeRecords": [
+      {
+        "line": 288,
+        "text": "[Portal of L4D2] [PortalPhysicsProbe] active=0 installed=0 pending=0 usage=portal_physics_probe <start|stop|status>."
+      },
+      {
+        "line": 396,
+        "text": "[Portal of L4D2] [PortalPhysicsProbe] refused: binding unavailable server=2A560000 physics=0D980000 player=0A176030 playerTable=2ABF73B4 controller=00000000 controllerTable=00000000 env=055658C0 envTable=0DADFA30 helper=048F6828 solver=2AD5CFEC."
+      },
+      {
+        "line": 780,
+        "text": "[Portal of L4D2] [PortalPhysicsProbe] refused: binding unavailable server=2A560000 physics=0D980000 player=0A176030 playerTable=2ABF73B4 controller=00000000 controllerTable=00000000 env=055658C0 envTable=0DADFA30 helper=048F6828 solver=2AD5CFEC."
+      }
+    ],
+    "startedCount": 0,
+    "carvingActiveTrueCount": 0,
+    "buildRecords": [
+      {
+        "line": 3,
+        "text": "[PortalFileLog] build id=pe-6AD4B3BA moduleBase=34D60000 modulePath=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.dll ioMode=persistent-buffered bufferBytes=8388608 flush=explicit."
+      }
+    ],
+    "bspOffRecords": [
+      {
+        "line": 283,
+        "text": "[Portal of L4D2] [PortalBsp][Mutation] event=disable reason=console-disable status=Success access=Success failedBrush=-1 targetCount=0 writesCompleted=0 rollbacksCompleted=0 phase1Enabled=false carvingActive=false generation=4."
+      },
+      {
+        "line": 285,
+        "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-phase1 enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+      },
+      {
+        "line": 286,
+        "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-status enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+      }
+    ]
+  },
+  "deployedDll": {
+    "path": "J:/Games/Left 4 Dead 2 v2.2.4.3/L4D2_Portal.dll",
+    "sha256": "882be049f1e07a17a43b195c2dc842ccebfb1149775d2732b0a0ee64015227ae"
+  },
+  "server": {
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\server.dll",
+    "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "imageBase": "0x10000000",
+    "vtables": {
+      "CBasePlayer": {
+        "vtableRva": "0x62d9c4",
+        "slot464Rva": "0x170fb0",
+        "slot165Rva": "0x16aa60"
+      },
+      "CCSPlayer": {
+        "vtableRva": "0x661d24",
+        "slot464Rva": "0x241180",
+        "slot165Rva": "0x16aa60"
+      },
+      "CTerrorPlayer": {
+        "vtableRva": "0x6973b4",
+        "slot464Rva": "0x2ffe50",
+        "slot165Rva": "0x16aa60"
+      }
+    },
+    "shadowCvar": {
+      "objectRva": "0x84de50",
+      "parentPointerRva": "0x84de6c",
+      "registrationRva": "0x599a50",
+      "nameRva": "0x68f014",
+      "name": "sv_turbophysics_shadow",
+      "helpRva": "0x68f02c",
+      "help": "players have physics shadows even when sv_turbophysics is 1",
+      "defaultStringRva": "0x5c6138",
+      "compiledDefault": "0",
+      "runtimeValue": null
+    },
+    "gate": {
+      "functionRva": "0x2ffe50",
+      "condition": "compare dword [parent+0x30] with 0",
+      "nonzero": "tail call CCSPlayer slot464 0x241180, then CBasePlayer 0x170fb0",
+      "zero": "virtual slot165 0x16aa60; destroys shadow and clears controller at player+0x1dd8"
+    },
+    "functionNames": "inferred from vtable inheritance, implementation and reference sources; not target PDB symbols"
+  },
+  "consoleFeedbackRepro": {
+    "command": ".superpowers/sdd/c04-round1-analysis/run_console_feedback_repro.cmd",
+    "productionHeader": "src/Util/Logger/PortalFileLog.h",
+    "observed": [
+      "record0 file=1 console=0",
+      "record1 file=1 console=0",
+      "record2 file=1 console=0",
+      "hidden_command_feedback=3 expected=0"
+    ],
+    "exitCode": 1
+  },
+  "limitations": [
+    "Runtime shadow CVar value was not recorded.",
+    "Controller Pointer() returns zero for both a null value and a failed read.",
+    "No active capture was published; this is not controller/solver/query callback coverage.",
+    "No product source change, build or deployment in this analysis turn."
+  ]
+}

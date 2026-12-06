@@ -1,0 +1,58 @@
+[
+  {
+    "name": "engine.dll",
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+    "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+    "timestamp": "0x67465aca",
+    "imageSize": "0x73f000",
+    "target": "0x179760",
+    "first16": "538bdc83ec0883e4f083c404558b6b04",
+    "mask": "ffffffffffffffffffffffffffffffff",
+    "bindings": [
+      [
+        3699708,
+        5,
+        1546080
+      ],
+      [
+        3699828,
+        5,
+        1546080
+      ]
+    ]
+  },
+  {
+    "name": "server.dll",
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\server.dll",
+    "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "timestamp": "0x67465b02",
+    "imageSize": "0x982000",
+    "target": "0x2d40d0",
+    "first16": "558bec56578b7d088bf1c78608080000",
+    "mask": "ffffffffffffffffffffffffffffffff",
+    "bindings": [
+      [
+        6870636,
+        1,
+        2965712
+      ]
+    ]
+  },
+  {
+    "name": "client.dll",
+    "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\client.dll",
+    "sha256": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+    "timestamp": "0x67465af1",
+    "imageSize": "0x963000",
+    "target": "0x278870",
+    "first16": "558bec56578b7d088bf1c78680070000",
+    "mask": "ffffffffffffffffffffffffffffffff",
+    "bindings": [
+      [
+        6019908,
+        1,
+        2590832
+      ]
+    ]
+  }
+]

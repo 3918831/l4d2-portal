@@ -1,0 +1,49 @@
+{
+  "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+  "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+  "imageBase": "0x10000000",
+  "slots": {
+    "2": {
+      "va": "0x1015f0c0",
+      "offset": 1434816,
+      "bytes": "f01a0810",
+      "target": "0x10081af0"
+    },
+    "8": {
+      "va": "0x1015f0d8",
+      "offset": 1434840,
+      "bytes": "e01b0810",
+      "target": "0x10081be0"
+    },
+    "14": {
+      "va": "0x1015f0f0",
+      "offset": 1434864,
+      "bytes": "80270810",
+      "target": "0x10082780"
+    },
+    "16": {
+      "va": "0x1015f0f8",
+      "offset": 1434872,
+      "bytes": "f03d0810",
+      "target": "0x10083df0"
+    },
+    "37": {
+      "va": "0x1015f14c",
+      "offset": 1434956,
+      "bytes": "00140810",
+      "target": "0x10081400"
+    }
+  },
+  "inchToMeter": {
+    "va": "0x1017d190",
+    "offset": 1554832,
+    "bytes": "a913d03c",
+    "float32": 0.02539999969303608
+  },
+  "polyhedronReturn": {
+    "va": "0x10081ddc",
+    "offset": 528860,
+    "bytes": "c20400"
+  },
+  "executed": false
+}

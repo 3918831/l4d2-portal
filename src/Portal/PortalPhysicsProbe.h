@@ -5,4 +5,7 @@ namespace PortalPhysicsProbe
     void Command(const char* action);
     void Frame();
     void LevelShutdown();
+    bool Busy();
+    bool PrepareReadOnlyHooks();
+    bool ValidateModule(const char* name, const char* sha, unsigned timestamp, unsigned size);
 }

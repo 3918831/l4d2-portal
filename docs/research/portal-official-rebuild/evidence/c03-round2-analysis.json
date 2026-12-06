@@ -1,0 +1,3417 @@
+{
+  "inputDirectory": "TestLog/官方原理复刻测试/C03/2",
+  "parserSha256": "8060e9bbffa7815eb26c4d9dc442e9b772a4d6253eb6a711a9ee717e86bcd582",
+  "inputs": [
+    {
+      "file": "portal_l4d2_traversal.log",
+      "bytes": 795720,
+      "sha256": "f6ed9552008ed085943f766d7407c3a6a5b9f069786170fff39e8210a6994967"
+    },
+    {
+      "file": "portal_movement_probe_20261023_132829_23300_1.jsonl",
+      "bytes": 9637118,
+      "sha256": "769fd4d21ca7b144885621a320b185e7e00796e6e5bfaf2292e339941bb9a2b9"
+    },
+    {
+      "file": "portal_movement_probe_20261023_132931_23300_2.jsonl",
+      "bytes": 8063399,
+      "sha256": "122e7b1c5a06ee0792ebe0f3d01f93eb433d037129d5c0896bb4d6f15afdb8b4"
+    }
+  ],
+  "userFeedback": {
+    "bothManuallySaved": true,
+    "noticeableStutter": false,
+    "noticeableJitter": false,
+    "otherObservedAnomalies": false
+  },
+  "timeline": [
+    {
+      "line": 3,
+      "text": "[PortalFileLog] build id=pe-6ADB5763 moduleBase=78310000 modulePath=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.dll ioMode=persistent-buffered bufferBytes=8388608 flush=explicit."
+    },
+    {
+      "line": 771,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-phase1 enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 772,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-status enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 775,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=0 pending=0 events=0 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 957,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 958,
+      "text": "[Portal of L4D2] [PortalNativeFallStateProbe] domain=server entity=4CAAB630 epoch=6 attempt=1 getterValidated=true getter=0x50B3A4A0 map=0x50FEDA98 descriptorStride=60 fallBound=true fallOffset=0x1AA8 localDescriptor=0x50FC0A1C fallDescriptor=0x50FC36DC velocityBound=true groundBound=true flagsBound=true moveTypeBound=true tickBaseBound=false failure(stage=bound issue=none map=0x50FC2A2C descriptor=0x50FC36DC index=12 owner='CPlayerLocalData' field=m_flFallVelocity type=1 count=1 flags=0x2 offset=0x64 size=4 embedded=0x0 textIssue=none textAddress=0x0 inspected=0) readReject(reason=none address=0x0 size=0) cost(timingValid=true totalMs=1.978100 imageMs=0.015300 walkMs=1.962800 reads=6024 queries=23 regionHits=6002 rejected=0 logExcluded=true) textRead(policy=readable-bounded-64 externalBlocks=189 firstExternal=0x360F3C0) structureRead=server-image source=runtime-native-save-datamap cache=identity-success-and-failure legacyDataMapChanged=false fieldWrites=false behaviorMutation=false."
+    },
+    {
+      "line": 959,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started schema=2 epoch=1 duration=30s capacity=65536 readonly=true listQuery=installed oldButtons=enabled groundOffsets=244/13C traceServer=59DFFA40 traceClient=59DFFA5C serverPlayer=4CAAB630 clientPlayer=47028030 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_132829_23300_1.jsonl."
+    },
+    {
+      "line": 1155,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_132829_23300_1.jsonl events=16432 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 1195,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=1 pending=0 events=16432 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 1511,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 1512,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started schema=2 epoch=2 duration=30s capacity=65536 readonly=true listQuery=installed oldButtons=enabled groundOffsets=244/13C traceServer=59DFFA40 traceClient=59DFFA5C serverPlayer=4CAAB630 clientPlayer=47028030 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_132931_23300_2.jsonl."
+    },
+    {
+      "line": 1645,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_132931_23300_2.jsonl events=13550 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 1664,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=1 pending=0 events=13550 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    }
+  ],
+  "captures": [
+    {
+      "file": "portal_movement_probe_20261023_132829_23300_1.jsonl",
+      "header": {
+        "schema": "c03-movement-2",
+        "epoch": 1,
+        "build": "pe-6ADB5763",
+        "frequency": 10000000,
+        "reason": "console",
+        "serverPlayer": 1286256176,
+        "clientPlayer": 1191346224,
+        "serverMovement": 1359531736,
+        "clientMovement": 1368997064,
+        "engine": 1503461376,
+        "server": 1350828032,
+        "client": 1360855040,
+        "capacity": 65536,
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2"
+        ],
+        "groundOffsets": [
+          580,
+          316
+        ],
+        "unverifiedStages": [
+          "client-categorize",
+          "client-try",
+          "client-step",
+          "check-stuck-label"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "events": 16432,
+        "dropped": 0,
+        "contention": 0,
+        "incomplete": 0,
+        "unscopedQueries": 43568
+      },
+      "recordCount": 16432,
+      "sampleSpanSeconds": 19.2503419,
+      "dataQuality": "complete",
+      "issues": [],
+      "parserExitCode": 0,
+      "missingCoverage": [],
+      "stateGaps": [],
+      "counts": {
+        "server": {
+          "command": 581,
+          "process-movement": 581,
+          "player-move": 581,
+          "categorize": 581,
+          "full-walk-move": 581,
+          "walk-move": 524,
+          "list-ray": 2879,
+          "engine-ray": 759,
+          "player-bbox": 1175,
+          "try-player-move": 57
+        },
+        "client": {
+          "command": 581,
+          "setup-move": 581,
+          "process-movement": 581,
+          "player-move": 581,
+          "full-walk-move": 581,
+          "walk-move": 524,
+          "list-ray": 2879,
+          "finish-move": 581,
+          "engine-ray": 69,
+          "player-bbox": 1175
+        }
+      },
+      "sharedCommands": 581,
+      "threads": {
+        "30004": 16432
+      },
+      "bboxCoverage": {
+        "server": {
+          "total": 1175,
+          "covered": 1175,
+          "missing": 0,
+          "multiple": 0,
+          "direct": 0,
+          "list": 1175,
+          "listWithFallback": 0
+        },
+        "client": {
+          "total": 1175,
+          "covered": 1175,
+          "missing": 0,
+          "multiple": 0,
+          "direct": 0,
+          "list": 1175,
+          "listWithFallback": 0
+        }
+      },
+      "auxiliaryQueries": [
+        {
+          "domain": "client",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "client+0x12894",
+          "count": 39
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "client+0x64e61",
+          "count": 30
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x101011",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x1010e8",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x1011ba",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x10128f",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0xff507",
+          "count": 1536
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x102b4",
+          "count": 122
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 3
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x3ee56",
+          "count": 229
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x4a048d",
+          "count": 107
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "server+0x2a7cf9",
+          "count": 248
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 30
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "server+0xf5835",
+          "count": 20
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf5191",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf5268",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf533a",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf540f",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf5777",
+          "count": 1536
+        }
+      ],
+      "callers": [
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x12894",
+          "count": 39
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x64e61",
+          "count": 30
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x101011",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x1010e8",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x1011ba",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x10128f",
+          "count": 42
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0xff454",
+          "count": 1175
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0xff507",
+          "count": 1536
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10021b",
+          "count": 322
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10025c",
+          "count": 322
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x1030b1",
+          "count": 76
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x103152",
+          "count": 57
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x104545",
+          "count": 377
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10467b",
+          "count": 21
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x102b4",
+          "count": 122
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x2a7cf9",
+          "count": 248
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 33
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3ee56",
+          "count": 229
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x4a048d",
+          "count": 107
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0xf5835",
+          "count": 20
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf5191",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf5268",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf533a",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf540f",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf56c4",
+          "count": 1175
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf5777",
+          "count": 1536
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf661b",
+          "count": 322
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf665c",
+          "count": 322
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7f31",
+          "count": 76
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7fd2",
+          "count": 57
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbb15",
+          "count": 377
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbc4b",
+          "count": 21
+        }
+      ],
+      "domains": {
+        "server": {
+          "rootCount": 581,
+          "commandRange": [
+            2724,
+            3304
+          ],
+          "executionsPerCommand": {
+            "1": 581
+          },
+          "hasBeenPredicted": {
+            "0": 581
+          },
+          "bboxTrace84ExactMatches": 1175,
+          "listPointers": {
+            "0x3f2a404": 2879
+          },
+          "queryActors": {
+            "0x59dffa40": 2879
+          },
+          "groundTransitions": {
+            "('0x4a3c000', '0x4a3c000')": 524,
+            "('0x4a3c000', '0xffffffff')": 3,
+            "('0xffffffff', '0xffffffff')": 51,
+            "('0xffffffff', '0x4a3c000')": 3
+          },
+          "groundBecameInvalid": 3,
+          "groundBecameValid": 3,
+          "afterOriginBounds": {
+            "min": [
+              -531.8258056640625,
+              -1504.99462890625,
+              -119.96875
+            ],
+            "max": [
+              54.6005859375,
+              -872.8280639648438,
+              -63.02875900268555
+            ]
+          },
+          "afterVelocityBounds": {
+            "min": [
+              -219.99754333496094,
+              -219.95359802246094,
+              -230.2000274658203
+            ],
+            "max": [
+              217.46908569335938,
+              211.19749450683594,
+              223.13327026367188
+            ]
+          },
+          "queryProfiles": [
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf5777",
+              "count": 1536,
+              "hits": 785,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 1536
+              },
+              "extents": {
+                "(16.0, 16.0, 33.5)": 530,
+                "(16.0, 16.0, 35.5)": 967,
+                "(16.0, 16.0, 25.5)": 39
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 569,
+                "walk-move": 967
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0xf5835",
+              "count": 20,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 20
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 17,
+                "(16.0, 16.0, 27.5)": 3
+              },
+              "zeroDelta": 20,
+              "parentKinds": {
+                "player-move": 20
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x102b4",
+              "count": 122,
+              "hits": 14,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200608b": 122
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 122
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 122
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xfbb15",
+              "count": 377,
+              "hits": 303,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 377
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 377
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf56c4",
+              "count": 1175,
+              "hits": 644,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 398,
+                "0x2014a0b": 777
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 1008,
+                "(16.0, 16.0, 27.5)": 167
+              },
+              "zeroDelta": 57,
+              "parentKinds": {
+                "player-bbox": 1175
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf661b",
+              "count": 322,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 322
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 322
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf665c",
+              "count": 322,
+              "hits": 322,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 322
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 322
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xfbc4b",
+              "count": 21,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 21
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 21
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x3d3f1",
+              "count": 33,
+              "hits": 3,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 30,
+                "0x201420b": 3
+              },
+              "extents": {
+                "(16.0, 16.0, 27.5)": 3,
+                "(16.0, 16.0, 35.5)": 30
+              },
+              "zeroDelta": 6,
+              "parentKinds": {
+                "full-walk-move": 3,
+                "command": 3,
+                "player-move": 27
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf7f31",
+              "count": 76,
+              "hits": 19,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 76
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "try-player-move": 76
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf7fd2",
+              "count": 57,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 57
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "try-player-move": 57
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x2a7cf9",
+              "count": 248,
+              "hits": 59,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 248
+              },
+              "extents": {
+                "(16.0, 16.0, 27.5)": 235,
+                "(16.0, 16.0, 35.5)": 13
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 248
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x3ee56",
+              "count": 229,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2420b": 229
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 229
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 229
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf5191",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf5268",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf533a",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf540f",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x4a048d",
+              "count": 107,
+              "hits": 107,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2420b": 107
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 107
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 107
+              }
+            }
+          ],
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 294,
+                  "line": 295,
+                  "kind": "command",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 295,
+                  "line": 296,
+                  "kind": "process-movement",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 296,
+                  "line": 297,
+                  "kind": "player-move",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 298,
+                  "line": 299,
+                  "kind": "player-bbox",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 299,
+                  "line": 300,
+                  "kind": "list-ray",
+                  "cmd": 2743,
+                  "tick": 2773
+                }
+              ],
+              "trace": {
+                "start": [
+                  -253.0542755126953,
+                  -985.8985595703125,
+                  -119.96875
+                ],
+                "end": [
+                  -251.28004455566406,
+                  -986.8216552734375,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fraction": 1.0,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 0,
+                "entity": 0,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ]
+            }
+          ]
+        },
+        "client": {
+          "rootCount": 581,
+          "commandRange": [
+            2724,
+            3304
+          ],
+          "executionsPerCommand": {
+            "1": 581
+          },
+          "hasBeenPredicted": {
+            "0": 581
+          },
+          "bboxTrace84ExactMatches": 1175,
+          "listPointers": {
+            "0x68e2404": 2879
+          },
+          "queryActors": {
+            "0x59dffa5c": 2879
+          },
+          "groundTransitions": {
+            "('0x23c000', '0x23c000')": 524,
+            "('0x23c000', '0xffffffff')": 3,
+            "('0xffffffff', '0xffffffff')": 51,
+            "('0xffffffff', '0x23c000')": 3
+          },
+          "groundBecameInvalid": 3,
+          "groundBecameValid": 3,
+          "afterOriginBounds": {
+            "min": [
+              -531.8258056640625,
+              -1504.99462890625,
+              -119.96875
+            ],
+            "max": [
+              54.6005859375,
+              -872.8280639648438,
+              -63.02875900268555
+            ]
+          },
+          "afterVelocityBounds": {
+            "min": [
+              -219.99754333496094,
+              -219.95359802246094,
+              -230.2000274658203
+            ],
+            "max": [
+              217.46908569335938,
+              211.19749450683594,
+              223.13327026367188
+            ]
+          },
+          "queryProfiles": [
+            {
+              "kind": "list-ray",
+              "caller": "client+0xff507",
+              "count": 1536,
+              "hits": 785,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 1536
+              },
+              "extents": {
+                "(16.0, 16.0, 33.5)": 530,
+                "(16.0, 16.0, 35.5)": 967,
+                "(16.0, 16.0, 25.5)": 39
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 569,
+                "walk-move": 967
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "client+0x12894",
+              "count": 39,
+              "hits": 5,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200608b": 39
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 39
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 39
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x104545",
+              "count": 377,
+              "hits": 303,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 377
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 377
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0xff454",
+              "count": 1175,
+              "hits": 644,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 398,
+                "0x2014a0b": 777
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 1008,
+                "(16.0, 16.0, 27.5)": 167
+              },
+              "zeroDelta": 57,
+              "parentKinds": {
+                "player-bbox": 1175
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x10021b",
+              "count": 322,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 322
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 322
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x10025c",
+              "count": 322,
+              "hits": 322,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 322
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 322
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x10467b",
+              "count": 21,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 21
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 21
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "client+0x64e61",
+              "count": 30,
+              "hits": 3,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 30
+              },
+              "extents": {
+                "(16.0, 16.0, 27.5)": 3,
+                "(16.0, 16.0, 35.5)": 27
+              },
+              "zeroDelta": 6,
+              "parentKinds": {
+                "full-walk-move": 3,
+                "player-move": 27
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x1030b1",
+              "count": 76,
+              "hits": 19,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 76
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 76
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x103152",
+              "count": 57,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 57
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 57
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x101011",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x1010e8",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x1011ba",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x10128f",
+              "count": 42,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 42
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 39,
+                "(8.0, 8.0, 35.5)": 3
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 42
+              }
+            }
+          ],
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 308,
+                  "line": 309,
+                  "kind": "command",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 310,
+                  "line": 311,
+                  "kind": "process-movement",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 311,
+                  "line": 312,
+                  "kind": "player-move",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 312,
+                  "line": 313,
+                  "kind": "player-bbox",
+                  "cmd": 2743,
+                  "tick": 2773
+                },
+                {
+                  "seq": 313,
+                  "line": 314,
+                  "kind": "list-ray",
+                  "cmd": 2743,
+                  "tick": 2773
+                }
+              ],
+              "trace": {
+                "start": [
+                  -253.0542755126953,
+                  -985.8985595703125,
+                  -119.96875
+                ],
+                "end": [
+                  -251.28004455566406,
+                  -986.8216552734375,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fraction": 1.0,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 0,
+                "entity": 0,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ]
+            }
+          ]
+        }
+      },
+      "fallbackEvents": [],
+      "officialMechanismValidated": false,
+      "pairComparison": {
+        "movementPairs": 581,
+        "movementMaxDeltas": {
+          "beforeOrigin": 0.0,
+          "beforeVelocity": 0.0,
+          "afterOrigin": 0.0,
+          "afterVelocity": 0.0
+        },
+        "movementDifferentCommands": [],
+        "stateDifferentCounts": {
+          "buttonsBefore": 10,
+          "buttonsAfter": 10,
+          "oldButtonsAfter": 10,
+          "oldButtonsBefore": 10
+        },
+        "rootButtonDifferences": [
+          {
+            "cmd": 2859,
+            "tick": 2889,
+            "serverSeq": 3721,
+            "clientSeq": 3741,
+            "rootButtons": [
+              "0x410",
+              "0x412"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x410",
+              "0x412"
+            ],
+            "oldButtonsBefore": [
+              "0x412",
+              "0x412"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 2860,
+            "tick": 2890,
+            "serverSeq": 3753,
+            "clientSeq": 3773,
+            "rootButtons": [
+              "0x410",
+              "0x412"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x410",
+              "0x412"
+            ],
+            "oldButtonsBefore": [
+              "0x414",
+              "0x416"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 2861,
+            "tick": 2891,
+            "serverSeq": 3786,
+            "clientSeq": 3805,
+            "rootButtons": [
+              "0x410",
+              "0x412"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x410",
+              "0x412"
+            ],
+            "oldButtonsBefore": [
+              "0x414",
+              "0x416"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3039,
+            "tick": 3069,
+            "serverSeq": 10268,
+            "clientSeq": 10289,
+            "rootButtons": [
+              "0x208",
+              "0x20a"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x208",
+              "0x20a"
+            ],
+            "oldButtonsBefore": [
+              "0x20a",
+              "0x20a"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3040,
+            "tick": 3070,
+            "serverSeq": 10306,
+            "clientSeq": 10328,
+            "rootButtons": [
+              "0x208",
+              "0x20a"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x208",
+              "0x20a"
+            ],
+            "oldButtonsBefore": [
+              "0x20c",
+              "0x20e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3041,
+            "tick": 3071,
+            "serverSeq": 10346,
+            "clientSeq": 10368,
+            "rootButtons": [
+              "0x208",
+              "0x20a"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x208",
+              "0x20a"
+            ],
+            "oldButtonsBefore": [
+              "0x20c",
+              "0x20e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3042,
+            "tick": 3072,
+            "serverSeq": 10385,
+            "clientSeq": 10411,
+            "rootButtons": [
+              "0x208",
+              "0x20a"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x208",
+              "0x20a"
+            ],
+            "oldButtonsBefore": [
+              "0x20c",
+              "0x20e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3068,
+            "tick": 3098,
+            "serverSeq": 11504,
+            "clientSeq": 11523,
+            "rootButtons": [
+              "0x400",
+              "0x402"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x400",
+              "0x402"
+            ],
+            "oldButtonsBefore": [
+              "0x402",
+              "0x402"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3069,
+            "tick": 3099,
+            "serverSeq": 11538,
+            "clientSeq": 11558,
+            "rootButtons": [
+              "0x400",
+              "0x402"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x400",
+              "0x402"
+            ],
+            "oldButtonsBefore": [
+              "0x404",
+              "0x406"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 3070,
+            "tick": 3100,
+            "serverSeq": 11573,
+            "clientSeq": 11593,
+            "rootButtons": [
+              "0x400",
+              "0x402"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x400",
+              "0x402"
+            ],
+            "oldButtonsBefore": [
+              "0x404",
+              "0x406"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          }
+        ],
+        "otherRootPayloadDifferentCommands": [],
+        "rawGroundHandleDifferentCounts": {
+          "before": 527,
+          "after": 527
+        },
+        "groundedStateDifferentCommands": [],
+        "bbox": {
+          "pairs": 1175,
+          "countDifferentCommands": [],
+          "inputDifferentPairs": [],
+          "outputDifferentPairs": []
+        },
+        "listRay": {
+          "pairs": 2879,
+          "countDifferentCommands": [],
+          "inputDifferentPairs": [],
+          "outputDifferentPairs": []
+        },
+        "comparisonScope": "Single execution per cmd/tick, equal-count queries paired in invocation order; geometry/mask/trace compared, domain pointers/padding excluded. Query role equivalence not universally proven."
+      }
+    },
+    {
+      "file": "portal_movement_probe_20261023_132931_23300_2.jsonl",
+      "header": {
+        "schema": "c03-movement-2",
+        "epoch": 2,
+        "build": "pe-6ADB5763",
+        "frequency": 10000000,
+        "reason": "console",
+        "serverPlayer": 1286256176,
+        "clientPlayer": 1191346224,
+        "serverMovement": 1359531736,
+        "clientMovement": 1368997064,
+        "engine": 1503461376,
+        "server": 1350828032,
+        "client": 1360855040,
+        "capacity": 65536,
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2"
+        ],
+        "groundOffsets": [
+          580,
+          316
+        ],
+        "unverifiedStages": [
+          "client-categorize",
+          "client-try",
+          "client-step",
+          "check-stuck-label"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "events": 13550,
+        "dropped": 0,
+        "contention": 0,
+        "incomplete": 0,
+        "unscopedQueries": 38212
+      },
+      "recordCount": 13550,
+      "sampleSpanSeconds": 14.5710831,
+      "dataQuality": "complete",
+      "issues": [],
+      "parserExitCode": 0,
+      "missingCoverage": [],
+      "stateGaps": [],
+      "counts": {
+        "server": {
+          "command": 438,
+          "process-movement": 438,
+          "player-move": 438,
+          "categorize": 438,
+          "full-walk-move": 438,
+          "walk-move": 354,
+          "list-ray": 2546,
+          "engine-ray": 764,
+          "player-bbox": 1007,
+          "try-player-move": 84
+        },
+        "client": {
+          "command": 438,
+          "setup-move": 438,
+          "process-movement": 438,
+          "player-move": 438,
+          "full-walk-move": 438,
+          "walk-move": 354,
+          "list-ray": 2546,
+          "finish-move": 438,
+          "engine-ray": 70,
+          "player-bbox": 1007
+        }
+      },
+      "sharedCommands": 438,
+      "threads": {
+        "30004": 13550
+      },
+      "bboxCoverage": {
+        "server": {
+          "total": 1007,
+          "covered": 1007,
+          "missing": 0,
+          "multiple": 0,
+          "direct": 0,
+          "list": 1007,
+          "listWithFallback": 0
+        },
+        "client": {
+          "total": 1007,
+          "covered": 1007,
+          "missing": 0,
+          "multiple": 0,
+          "direct": 0,
+          "list": 1007,
+          "listWithFallback": 0
+        }
+      },
+      "auxiliaryQueries": [
+        {
+          "domain": "client",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "client+0x12894",
+          "count": 30
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "client+0x64e61",
+          "count": 38
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "client+0xff655",
+          "count": 2
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x101011",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x1010e8",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x1011ba",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0x10128f",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "client+0xff507",
+          "count": 1299
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x102b4",
+          "count": 92
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 4
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x3ee56",
+          "count": 183
+        },
+        {
+          "domain": "server",
+          "scope": "command",
+          "kind": "engine-ray",
+          "caller": "server+0x4a048d",
+          "count": 68
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "server+0x2a7cf9",
+          "count": 362
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 38
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "engine-ray",
+          "caller": "server+0xf5835",
+          "count": 17
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf5191",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf5268",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf533a",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf540f",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "scope": "movement",
+          "kind": "list-ray",
+          "caller": "server+0xf5777",
+          "count": 1299
+        }
+      ],
+      "callers": [
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x12894",
+          "count": 30
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x64e61",
+          "count": 38
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0xff655",
+          "count": 2
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x101011",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x1010e8",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x1011ba",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0x10128f",
+          "count": 60
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0xff454",
+          "count": 1007
+        },
+        {
+          "domain": "client",
+          "kind": "list-ray",
+          "caller": "client+0xff507",
+          "count": 1299
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10021b",
+          "count": 242
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10025c",
+          "count": 242
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x1030b1",
+          "count": 119
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x103152",
+          "count": 84
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x104545",
+          "count": 299
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10467b",
+          "count": 21
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x102b4",
+          "count": 92
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x2a7cf9",
+          "count": 362
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 42
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3ee56",
+          "count": 183
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x4a048d",
+          "count": 68
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0xf5835",
+          "count": 17
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf5191",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf5268",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf533a",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf540f",
+          "count": 60
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf56c4",
+          "count": 1007
+        },
+        {
+          "domain": "server",
+          "kind": "list-ray",
+          "caller": "server+0xf5777",
+          "count": 1299
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf661b",
+          "count": 242
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf665c",
+          "count": 242
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7f31",
+          "count": 119
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7fd2",
+          "count": 84
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbb15",
+          "count": 299
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbc4b",
+          "count": 21
+        }
+      ],
+      "domains": {
+        "server": {
+          "rootCount": 438,
+          "commandRange": [
+            4555,
+            4992
+          ],
+          "executionsPerCommand": {
+            "1": 438
+          },
+          "hasBeenPredicted": {
+            "0": 438
+          },
+          "bboxTrace84ExactMatches": 1007,
+          "listPointers": {
+            "0x3f2a404": 2546
+          },
+          "queryActors": {
+            "0x59dffa40": 2546
+          },
+          "groundTransitions": {
+            "('0x4a3c000', '0x4a3c000')": 354,
+            "('0x4a3c000', '0xffffffff')": 4,
+            "('0xffffffff', '0xffffffff')": 76,
+            "('0xffffffff', '0x4a3c000')": 4
+          },
+          "groundBecameInvalid": 4,
+          "groundBecameValid": 4,
+          "afterOriginBounds": {
+            "min": [
+              -484.17889404296875,
+              -1504.9971923828125,
+              -119.96875
+            ],
+            "max": [
+              -301.785400390625,
+              -1456.46435546875,
+              -63.01560974121094
+            ]
+          },
+          "afterVelocityBounds": {
+            "min": [
+              -171.77305603027344,
+              -129.34934997558594,
+              -284.67327880859375
+            ],
+            "max": [
+              177.1114959716797,
+              71.11449432373047,
+              275.3266906738281
+            ]
+          },
+          "queryProfiles": [
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf5777",
+              "count": 1299,
+              "hits": 616,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 1299
+              },
+              "extents": {
+                "(16.0, 16.0, 33.5)": 181,
+                "(16.0, 16.0, 35.5)": 258,
+                "(16.0, 16.0, 25.5)": 241,
+                "(16.0, 16.0, 27.5)": 619
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 418,
+                "walk-move": 877,
+                "player-move": 4
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x102b4",
+              "count": 92,
+              "hits": 40,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200608b": 92
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 92
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 92
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0xf5835",
+              "count": 17,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 17
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 8,
+                "(16.0, 16.0, 27.5)": 9
+              },
+              "zeroDelta": 17,
+              "parentKinds": {
+                "player-move": 17
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xfbb15",
+              "count": 299,
+              "hits": 270,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 299
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 299
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf56c4",
+              "count": 1007,
+              "hits": 549,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 320,
+                "0x2014a0b": 687
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 206,
+                "(16.0, 16.0, 27.5)": 801
+              },
+              "zeroDelta": 84,
+              "parentKinds": {
+                "player-bbox": 1007
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf661b",
+              "count": 242,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 242
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 242
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf665c",
+              "count": 242,
+              "hits": 242,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 242
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 242
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x4a048d",
+              "count": 68,
+              "hits": 68,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2420b": 68
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 68
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 68
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x3ee56",
+              "count": 183,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2420b": 183
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 183
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 183
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xfbc4b",
+              "count": 21,
+              "hits": 2,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 21
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 21
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x3d3f1",
+              "count": 42,
+              "hits": 2,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 38,
+                "0x201420b": 4
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 38,
+                "(16.0, 16.0, 27.5)": 4
+              },
+              "zeroDelta": 22,
+              "parentKinds": {
+                "player-move": 34,
+                "full-walk-move": 4,
+                "command": 4
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf7f31",
+              "count": 119,
+              "hits": 35,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 119
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "try-player-move": 119
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "server+0xf7fd2",
+              "count": 84,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 84
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "try-player-move": 84
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "server+0x2a7cf9",
+              "count": 362,
+              "hits": 90,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 362
+              },
+              "extents": {
+                "(16.0, 16.0, 27.5)": 354,
+                "(16.0, 16.0, 35.5)": 8
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 362
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf5191",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf5268",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf533a",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "server+0xf540f",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            }
+          ],
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 629,
+                  "line": 630,
+                  "kind": "command",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 630,
+                  "line": 631,
+                  "kind": "process-movement",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 631,
+                  "line": 632,
+                  "kind": "player-move",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 633,
+                  "line": 634,
+                  "kind": "player-bbox",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 634,
+                  "line": 635,
+                  "kind": "list-ray",
+                  "cmd": 4596,
+                  "tick": 4626
+                }
+              ],
+              "trace": {
+                "start": [
+                  -301.785400390625,
+                  -1504.96875,
+                  -119.96875
+                ],
+                "end": [
+                  -301.785400390625,
+                  -1504.96875,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "fraction": 0.0,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 1,
+                "entity": 90627584,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ]
+            }
+          ]
+        },
+        "client": {
+          "rootCount": 438,
+          "commandRange": [
+            4555,
+            4992
+          ],
+          "executionsPerCommand": {
+            "1": 438
+          },
+          "hasBeenPredicted": {
+            "0": 438
+          },
+          "bboxTrace84ExactMatches": 1007,
+          "listPointers": {
+            "0x68e2404": 2546
+          },
+          "queryActors": {
+            "0x59dffa5c": 2546
+          },
+          "groundTransitions": {
+            "('0x23c000', '0x23c000')": 354,
+            "('0x23c000', '0xffffffff')": 4,
+            "('0xffffffff', '0xffffffff')": 76,
+            "('0xffffffff', '0x23c000')": 4
+          },
+          "groundBecameInvalid": 4,
+          "groundBecameValid": 4,
+          "afterOriginBounds": {
+            "min": [
+              -484.17889404296875,
+              -1504.9971923828125,
+              -119.96875
+            ],
+            "max": [
+              -301.785400390625,
+              -1456.46435546875,
+              -63.01560974121094
+            ]
+          },
+          "afterVelocityBounds": {
+            "min": [
+              -171.77305603027344,
+              -129.34934997558594,
+              -284.67327880859375
+            ],
+            "max": [
+              177.1114959716797,
+              71.11449432373047,
+              275.3266906738281
+            ]
+          },
+          "queryProfiles": [
+            {
+              "kind": "list-ray",
+              "caller": "client+0xff507",
+              "count": 1299,
+              "hits": 616,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 1299
+              },
+              "extents": {
+                "(16.0, 16.0, 33.5)": 181,
+                "(16.0, 16.0, 35.5)": 258,
+                "(16.0, 16.0, 25.5)": 241,
+                "(16.0, 16.0, 27.5)": 619
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 418,
+                "walk-move": 877,
+                "player-move": 4
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "client+0x12894",
+              "count": 30,
+              "hits": 13,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200608b": 30
+              },
+              "extents": {
+                "(0.0, 0.0, 0.0)": 30
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "command": 30
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x104545",
+              "count": 299,
+              "hits": 270,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 299
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 299
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0xff454",
+              "count": 1007,
+              "hits": 549,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 320,
+                "0x2014a0b": 687
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 206,
+                "(16.0, 16.0, 27.5)": 801
+              },
+              "zeroDelta": 84,
+              "parentKinds": {
+                "player-bbox": 1007
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x10021b",
+              "count": 242,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 242
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 242
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x10025c",
+              "count": 242,
+              "hits": 242,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 242
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "walk-move": 242
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x10467b",
+              "count": 21,
+              "hits": 2,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x200420b": 21
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "player-move": 21
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "client+0xff655",
+              "count": 2,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 2
+              },
+              "extents": {
+                "(16.0, 16.0, 27.5)": 2
+              },
+              "zeroDelta": 2,
+              "parentKinds": {
+                "player-move": 2
+              }
+            },
+            {
+              "kind": "engine-ray",
+              "caller": "client+0x64e61",
+              "count": 38,
+              "hits": 2,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 38
+              },
+              "extents": {
+                "(16.0, 16.0, 35.5)": 34,
+                "(16.0, 16.0, 27.5)": 4
+              },
+              "zeroDelta": 22,
+              "parentKinds": {
+                "player-move": 34,
+                "full-walk-move": 4
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x1030b1",
+              "count": 119,
+              "hits": 35,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 119
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 119
+              }
+            },
+            {
+              "kind": "player-bbox",
+              "caller": "client+0x103152",
+              "count": 84,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 84
+              },
+              "extents": {},
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 84
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x101011",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x1010e8",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x1011ba",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            },
+            {
+              "kind": "list-ray",
+              "caller": "client+0x10128f",
+              "count": 60,
+              "hits": 0,
+              "startsolid": 0,
+              "allsolid": 0,
+              "masks": {
+                "0x2014a0b": 60
+              },
+              "extents": {
+                "(8.0, 8.0, 27.5)": 58,
+                "(8.0, 8.0, 35.5)": 2
+              },
+              "zeroDelta": 0,
+              "parentKinds": {
+                "full-walk-move": 60
+              }
+            }
+          ],
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 648,
+                  "line": 649,
+                  "kind": "command",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 650,
+                  "line": 651,
+                  "kind": "process-movement",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 651,
+                  "line": 652,
+                  "kind": "player-move",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 652,
+                  "line": 653,
+                  "kind": "player-bbox",
+                  "cmd": 4596,
+                  "tick": 4626
+                },
+                {
+                  "seq": 653,
+                  "line": 654,
+                  "kind": "list-ray",
+                  "cmd": 4596,
+                  "tick": 4626
+                }
+              ],
+              "trace": {
+                "start": [
+                  -301.785400390625,
+                  -1504.96875,
+                  -119.96875
+                ],
+                "end": [
+                  -301.785400390625,
+                  -1504.96875,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "fraction": 0.0,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 1,
+                "entity": 78071808,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ]
+            }
+          ]
+        }
+      },
+      "fallbackEvents": [],
+      "officialMechanismValidated": false,
+      "pairComparison": {
+        "movementPairs": 438,
+        "movementMaxDeltas": {
+          "beforeOrigin": 0.0,
+          "beforeVelocity": 0.0,
+          "afterOrigin": 0.0,
+          "afterVelocity": 0.0
+        },
+        "movementDifferentCommands": [],
+        "stateDifferentCounts": {
+          "buttonsBefore": 15,
+          "buttonsAfter": 15,
+          "oldButtonsAfter": 15,
+          "oldButtonsBefore": 15
+        },
+        "rootButtonDifferences": [
+          {
+            "cmd": 4761,
+            "tick": 4791,
+            "serverSeq": 6530,
+            "clientSeq": 6549,
+            "rootButtons": [
+              "0x8",
+              "0xa"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x8",
+              "0xa"
+            ],
+            "oldButtonsBefore": [
+              "0xa",
+              "0xa"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4762,
+            "tick": 4792,
+            "serverSeq": 6561,
+            "clientSeq": 6580,
+            "rootButtons": [
+              "0x8",
+              "0xa"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x8",
+              "0xa"
+            ],
+            "oldButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4763,
+            "tick": 4793,
+            "serverSeq": 6592,
+            "clientSeq": 6612,
+            "rootButtons": [
+              "0x8",
+              "0xa"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x8",
+              "0xa"
+            ],
+            "oldButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4764,
+            "tick": 4794,
+            "serverSeq": 6624,
+            "clientSeq": 6648,
+            "rootButtons": [
+              "0x8",
+              "0xa"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x8",
+              "0xa"
+            ],
+            "oldButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4790,
+            "tick": 4820,
+            "serverSeq": 7507,
+            "clientSeq": 7526,
+            "rootButtons": [
+              "0x8",
+              "0xa"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x8",
+              "0xa"
+            ],
+            "oldButtonsBefore": [
+              "0xa",
+              "0xa"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4830,
+            "tick": 4860,
+            "serverSeq": 9013,
+            "clientSeq": 9033,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40e",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4831,
+            "tick": 4861,
+            "serverSeq": 9050,
+            "clientSeq": 9071,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4832,
+            "tick": 4862,
+            "serverSeq": 9088,
+            "clientSeq": 9109,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4833,
+            "tick": 4863,
+            "serverSeq": 9126,
+            "clientSeq": 9148,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4834,
+            "tick": 4864,
+            "serverSeq": 9165,
+            "clientSeq": 9186,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4835,
+            "tick": 4865,
+            "serverSeq": 9203,
+            "clientSeq": 9228,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4836,
+            "tick": 4866,
+            "serverSeq": 9250,
+            "clientSeq": 9273,
+            "rootButtons": [
+              "0x40c",
+              "0x40e"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "oldButtonsBefore": [
+              "0x40c",
+              "0x40e"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4872,
+            "tick": 4902,
+            "serverSeq": 10718,
+            "clientSeq": 10738,
+            "rootButtons": [
+              "0xc",
+              "0xe"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "oldButtonsBefore": [
+              "0xe",
+              "0xe"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4873,
+            "tick": 4903,
+            "serverSeq": 10755,
+            "clientSeq": 10776,
+            "rootButtons": [
+              "0xc",
+              "0xe"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "oldButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          },
+          {
+            "cmd": 4874,
+            "tick": 4904,
+            "serverSeq": 10793,
+            "clientSeq": 10814,
+            "rootButtons": [
+              "0xc",
+              "0xe"
+            ],
+            "xor": "0x2",
+            "moveButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "oldButtonsBefore": [
+              "0xc",
+              "0xe"
+            ],
+            "groundBefore": [
+              "0xffffffff",
+              "0xffffffff"
+            ],
+            "bothAirborne": true,
+            "jumpRisingEdges": [
+              false,
+              false
+            ]
+          }
+        ],
+        "otherRootPayloadDifferentCommands": [],
+        "rawGroundHandleDifferentCounts": {
+          "before": 358,
+          "after": 358
+        },
+        "groundedStateDifferentCommands": [],
+        "bbox": {
+          "pairs": 1007,
+          "countDifferentCommands": [],
+          "inputDifferentPairs": [],
+          "outputDifferentPairs": []
+        },
+        "listRay": {
+          "pairs": 2546,
+          "countDifferentCommands": [],
+          "inputDifferentPairs": [],
+          "outputDifferentPairs": []
+        },
+        "comparisonScope": "Single execution per cmd/tick, equal-count queries paired in invocation order; geometry/mask/trace compared, domain pointers/padding excluded. Query role equivalence not universally proven."
+      }
+    }
+  ],
+  "totals": {
+    "events": 29982,
+    "sharedCommands": 1019,
+    "bbox": 4364,
+    "bboxCovered": 4364,
+    "bboxTrace84ExactMatches": 4364,
+    "listRay": 10850,
+    "auxiliaryListRay": 6486,
+    "movementDifferentCommands": 0,
+    "rootButtonDifferentCommands": 25
+  }
+}

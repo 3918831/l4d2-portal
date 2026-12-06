@@ -1,10 +1,14 @@
 # M2-B/C02：局部碰撞查询验证
 
+**2026-10-24 最新实测：** [C02 第二轮](c02-round2-analysis.zh-CN.md)取得 701 条对照及 19 次模型创建/释放平衡，四象限/辅助/direct/loop 取证取得进展。12 条墙地法线选择、2 条临界终点与 1 条显著提前命中说明必须先验证官方组合与结果契约；brush118 参考 BSP 公式已可离线解释，冻结 L4D2 尚待核对。地面/重叠阳性仍缺，原生 allsolid 反例继续有效，不批准查询替换。
+
+**2026-10-23 第一轮实测：** [C02 第一轮](c02-round1-analysis.zh-CN.md)已将真实玩家查询与局部 world-brush 模型关联：832 个有效只读对照，几何主字段接近，26 次自有模型创建/释放平衡。完整 trace 的命中选择、plane/surface/entity 适配及地面分区/重叠覆盖仍未通过；下文独立进程实验及 allsolid 反例继续有效。
+
 日期：2026-10-18。**已证明指定 L4D2 二进制可以查询自建 CPhysCollide 盒体/compound：点、完整 AABB hull、模型平移和非轴对齐旋转均获得预期命中。** 上次失败的直接原因已收敛为查询重载与模型表示不匹配。此结论是静态真实调用者核对 + 独立进程原生实验，不是游戏内完整门洞、玩家代理或任意几何等价性证明。
 
 ## 版本和调用契约
 
-本日 C04 后续更新：上述实验再次复验 native contract exit 0 / strict allsolid exit 8。新增 slot36 原始 Ray/trace/callback/模型地址与自然 DestroyCollide 采集，见 [C04 报告](c04-readonly-probe.zh-CN.md)。尚无游戏日志；实际几何、最终 movement 语义及完整生命周期继续开放。
+2026-10-21 C04 第二轮更新：已捕获 655 次游戏内自然 slot36 查询，返回地址均为 `engine+0x17918c`，原始 Ray 未变化；但均为未关联本地玩家命令的射线或小盒查询，没有重叠/释放样本。实际几何归属、最终 movement 语义及完整生命周期继续开放，见[第二轮分析](c04-round2-analysis.zh-CN.md)。10 月 18 日独立实验的 native contract exit 0 / strict allsolid exit 8 结论保持。
 
 实际目录为 `J:\Games\Left 4 Dead 2 v2.2.4.3\bin`；不是另一 Steam 安装目录。完整模块身份见 [M0](baseline-and-assets.zh-CN.md)及本轮 [验证记录](evidence/validation-2026-10-18.json)。
 
@@ -25,7 +29,7 @@
 
 历史 slot34 `0x81450` 转 slot33 `0x814e0→0xa7a60`，走另一模型表示。它与正确 overload 参数个数相同也不能互换。原失败源码与日志完整保留，不把错误调用解释成 L4D2 不支持局部碰撞。
 
-详见 [engine 调用者](evidence/engine-c02-caller-2026-10-18.txt)、[vphysics 契约指令](evidence/vphysics-c02-contract-2026-10-18.txt)。本地 CSGO enginetrace 源码仅用于查找语义；ABI 以目标 L4D2 指令为准。**没有在游戏进程中捕获自然调用**；当前证据不覆盖回调阶段/线程安全。
+详见 [engine 调用者](evidence/engine-c02-caller-2026-10-18.txt)、[vphysics 契约指令](evidence/vphysics-c02-contract-2026-10-18.txt)。本地 CSGO enginetrace 源码仅用于查找语义；ABI 以目标 L4D2 指令为准。10 月 21 日自然调用补证见上文；当前证据仍不足以证明任意回调阶段的调用/释放安全。
 
 ## 实验及结果
 
@@ -63,4 +67,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File docs/research/portal-off
 
 尚未证明：真实 brush/static prop/displacement 的完整提取与材质语义、门洞裁剪生成、真实玩家尺寸及任意姿态全矩阵、借用模型与 physics object 的引用寿命、游戏帧阶段/释放安全、movement 覆盖、客户端预测、出口 NPC/prop 阻挡。surfaceProps/flags 在合成模型中为 0，不能声称真实材质已验证。Ray 的 axis 指针在本实验为 null；旋转的是被测模型，未假设原生支持任意旋转玩家 hull。
 
-**下一步建议先转 C04 普通玩家 shadow/solver 的 ABI 和自然调用观察，同时把 C02 剩余的实际几何对照、重叠语义、对象寿命作为接入门槛。** 再做 C05 出口实体阻挡；这些门槛通过前不锁 M3，不启用原墙过滤或进入正式局部碰撞重构。
+**2026-10-23 更新：C03 第二轮已完成本地玩家基线查询关联，下一步推进 C02 真实查询只读对照，同时保留 C04 代理启用/生命周期关口。** [第二轮证据](c03-round2-analysis.zh-CN.md)提供实际 hull 半高 35.5/27.5、两种 BBox mask 及独立辅助查询，不能沿用合成夹具尺寸代表全部真实输入。需在有效调用生命周期内比较，不能离线调用日志中的 filter/list/model 原指针。实际几何、重叠语义、出口候选空间和对象寿命仍是门槛；随后推进 C05 出口实体阻挡。这些门槛通过前不锁 M3，不启用原墙过滤或正式替换碰撞结果。
+
+
+2026-10-23 后续实施：已新增[真实查询只读对照候选](c02-live-query-comparison.zh-CN.md)。第一段限定 world brushes，在同次真实 movement 调用内比较自有模型与 world-only 参考，原查询返回不变；包括绕过 BBox 的辅助 hull、地面分区和位置检测。游戏实测待执行，原 allsolid、其他几何、出口空间和 C04 门槛不变。

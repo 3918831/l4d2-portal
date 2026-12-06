@@ -1,0 +1,97 @@
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\bin\vphysics.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+100c08a0 <.text+0xbf8a0>:
+100c08a0:	55                   	push   ebp
+100c08a1:	8b ec                	mov    ebp,esp
+100c08a3:	83 ec 08             	sub    esp,0x8
+100c08a6:	d9 45 0c             	fld    DWORD PTR [ebp+0xc]
+100c08a9:	56                   	push   esi
+100c08aa:	57                   	push   edi
+100c08ab:	33 c0                	xor    eax,eax
+100c08ad:	8d 55 f8             	lea    edx,[ebp-0x8]
+100c08b0:	52                   	push   edx
+100c08b1:	33 c9                	xor    ecx,ecx
+100c08b3:	51                   	push   ecx
+100c08b4:	89 45 f8             	mov    DWORD PTR [ebp-0x8],eax
+100c08b7:	d9 1c 24             	fstp   DWORD PTR [esp]
+100c08ba:	89 45 fc             	mov    DWORD PTR [ebp-0x4],eax
+100c08bd:	8b 45 08             	mov    eax,DWORD PTR [ebp+0x8]
+100c08c0:	50                   	push   eax
+100c08c1:	e8 5a fd ff ff       	call   0x100c0620
+100c08c6:	8d 4d f8             	lea    ecx,[ebp-0x8]
+100c08c9:	51                   	push   ecx
+100c08ca:	e8 c1 1b 00 00       	call   0x100c2490
+100c08cf:	0f b7 75 fa          	movzx  esi,WORD PTR [ebp-0x6]
+100c08d3:	83 c4 10             	add    esp,0x10
+100c08d6:	4e                   	dec    esi
+100c08d7:	8b f8                	mov    edi,eax
+100c08d9:	78 17                	js     0x100c08f2
+100c08db:	eb 03                	jmp    0x100c08e0
+100c08dd:	8d 49 00             	lea    ecx,[ecx+0x0]
+100c08e0:	8b 55 fc             	mov    edx,DWORD PTR [ebp-0x4]
+100c08e3:	8b 04 b2             	mov    eax,DWORD PTR [edx+esi*4]
+100c08e6:	50                   	push   eax
+100c08e7:	e8 c4 d6 fb ff       	call   0x1007dfb0
+100c08ec:	83 c4 04             	add    esp,0x4
+100c08ef:	4e                   	dec    esi
+100c08f0:	79 ee                	jns    0x100c08e0
+100c08f2:	8b 45 fc             	mov    eax,DWORD PTR [ebp-0x4]
+100c08f5:	8d 4d 00             	lea    ecx,[ebp+0x0]
+100c08f8:	3b c1                	cmp    eax,ecx
+100c08fa:	74 0d                	je     0x100c0909
+100c08fc:	85 c0                	test   eax,eax
+100c08fe:	74 09                	je     0x100c0909
+100c0900:	50                   	push   eax
+100c0901:	e8 fa b7 02 00       	call   0x100ec100
+100c0906:	83 c4 04             	add    esp,0x4
+100c0909:	8b c7                	mov    eax,edi
+100c090b:	5f                   	pop    edi
+100c090c:	5e                   	pop    esi
+100c090d:	8b e5                	mov    esp,ebp
+100c090f:	5d                   	pop    ebp
+100c0910:	c3                   	ret
+100c0911:	cc                   	int3
+100c0912:	cc                   	int3
+100c0913:	cc                   	int3
+100c0914:	cc                   	int3
+100c0915:	cc                   	int3
+100c0916:	cc                   	int3
+100c0917:	cc                   	int3
+100c0918:	cc                   	int3
+100c0919:	cc                   	int3
+100c091a:	cc                   	int3
+100c091b:	cc                   	int3
+100c091c:	cc                   	int3
+100c091d:	cc                   	int3
+100c091e:	cc                   	int3
+100c091f:	cc                   	int3
+100c0920:	8b c1                	mov    eax,ecx
+100c0922:	33 c9                	xor    ecx,ecx
+100c0924:	89 48 08             	mov    DWORD PTR [eax+0x8],ecx
+100c0927:	89 48 10             	mov    DWORD PTR [eax+0x10],ecx
+100c092a:	89 08                	mov    DWORD PTR [eax],ecx
+100c092c:	89 48 04             	mov    DWORD PTR [eax+0x4],ecx
+100c092f:	89 48 14             	mov    DWORD PTR [eax+0x14],ecx
+100c0932:	89 48 0c             	mov    DWORD PTR [eax+0xc],ecx
+100c0935:	c3                   	ret
+100c0936:	cc                   	int3
+100c0937:	cc                   	int3
+100c0938:	cc                   	int3
+100c0939:	cc                   	int3
+100c093a:	cc                   	int3
+100c093b:	cc                   	int3
+100c093c:	cc                   	int3
+100c093d:	cc                   	int3
+100c093e:	cc                   	int3
+100c093f:	cc                   	int3
+100c0940:	8b c1                	mov    eax,ecx
+100c0942:	33 c9                	xor    ecx,ecx
+100c0944:	89 08                	mov    DWORD PTR [eax],ecx
+100c0946:	89 48 04             	mov    DWORD PTR [eax+0x4],ecx
+100c0949:	89 48 08             	mov    DWORD PTR [eax+0x8],ecx
+100c094c:	89 48 0c             	mov    DWORD PTR [eax+0xc],ecx
+100c094f:	89                   	.byte 0x89

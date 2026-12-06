@@ -1,0 +1,20 @@
+{
+  "verifiedAt": "2026-10-25T13:57:08.0596325Z",
+  "branch": "codex/portal-official-mechanism",
+  "bspRef": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+  "baselineFiles": 349,
+  "expectedChanged": [
+    "src/l4d2_base.vcxproj",
+    "src/l4d2_base.vcxproj.filters",
+    "src/Portal/PortalGroupNative.cpp",
+    "src/Portal/PortalGroupNative.h",
+    "src/Portal/PortalGroupPolicy.h",
+    "src/Portal/PortalGroupProbe.cpp",
+    "tests/PortalGroupTests.cpp"
+  ],
+  "missing": 0,
+  "originalLogsVerified": 3,
+  "frozenSourcesVerified": 355,
+  "deployedHashesVerified": 3,
+  "gameStarted": false
+}

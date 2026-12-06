@@ -1,4 +1,5 @@
 #include "PortalBspPhase1.h"
+#include "PortalMovementProbe.h"
 #include "PortalNearViewRenderPolicy.h"
 #include "PortalRenderFixRenderer.h"
 #include "PortalTransitionDecision.h"
@@ -11,6 +12,43 @@
 #include "../Util/Logger/Logger.h"
 
 #include <cstdlib>
+#include <cstring>
+
+CON_COMMAND(portal_consumer_probe, "Read-only C02 consumers: portal_consumer_probe start <blue|orange> / stop / status")
+{
+    const char* action=args.ArgC()>1?args.Arg(1):"status";
+    int side=0;
+    if(!std::strcmp(action,"start"))
+    {
+        if(args.ArgC()!=3 || (std::strcmp(args.Arg(2),"blue") && std::strcmp(args.Arg(2),"orange")))
+        { U::LogInfo("[PortalConsumerProbe] usage: portal_consumer_probe start blue; or portal_consumer_probe start orange;\n"); return; }
+        side=!std::strcmp(args.Arg(2),"orange");
+    }
+    PortalMovementProbe::Command(action,false,side,true);
+}
+
+CON_COMMAND(portal_group_probe, "Read-only C02 official groups: portal_group_probe start <blue|orange> / stop / status")
+{
+    const char* action=args.ArgC()>1?args.Arg(1):"status";
+    int side=0;
+    if(!std::strcmp(action,"start"))
+    {
+        if(args.ArgC()!=3 || (std::strcmp(args.Arg(2),"blue") && std::strcmp(args.Arg(2),"orange")))
+        { U::LogInfo("[PortalGroupProbe] usage: portal_group_probe start blue; or portal_group_probe start orange;\n");return; }
+        side=!std::strcmp(args.Arg(2),"orange");
+    }
+    PortalMovementProbe::Command(action,false,side);
+}
+
+CON_COMMAND(portal_movement_probe, "Read-only C03 movement correlation: portal_movement_probe <start|stop|status>")
+{
+    PortalMovementProbe::Command(args.ArgC() > 1 ? args.Arg(1) : "status");
+}
+
+CON_COMMAND(portal_query_probe, "Read-only C02 live world-brush comparison: portal_query_probe <start|stop|status>")
+{
+    PortalMovementProbe::Command(args.ArgC() > 1 ? args.Arg(1) : "status",true);
+}
 
 CON_COMMAND(portal_physics_probe, "Read-only C04/C02 capture: portal_physics_probe <start|stop|status>")
 {

@@ -1,0 +1,4540 @@
+{
+  "inputDirectory": "TestLog/官方原理复刻测试/C02/1",
+  "inputs": [
+    {
+      "file": "portal_l4d2_traversal.log",
+      "bytes": 796475,
+      "sha256": "efd27b7558ddc4f7a682351ae11c481f9b4d1760bd8336ec61d274356b429309"
+    },
+    {
+      "file": "portal_movement_probe_20261023_152721_33380_1.c02.jsonl",
+      "bytes": 491982,
+      "sha256": "0a0cabd6eab171dc1dfd3c1ae830df1a8eb885bcfaa3c28a99329ddfcf5a9666"
+    },
+    {
+      "file": "portal_movement_probe_20261023_152721_33380_1.jsonl",
+      "bytes": 7116025,
+      "sha256": "07720719d3626fc6c64a95e84c93178cc8ee38691a8c1de3826cd5eae76686c9"
+    },
+    {
+      "file": "portal_movement_probe_20261023_152907_33380_2.c02.jsonl",
+      "bytes": 90288,
+      "sha256": "0617f8ac9f6520154ac3d5e70ccc9c00a137c603b449f9c9d2235ca489eb7802"
+    },
+    {
+      "file": "portal_movement_probe_20261023_152907_33380_2.jsonl",
+      "bytes": 10797529,
+      "sha256": "19be5827ad326cbf5c242bcfebf8e8e36bcf7bdb9fa033ed804eea0800a00451"
+    },
+    {
+      "file": "portal_movement_probe_20261023_153011_33380_3.c02.jsonl",
+      "bytes": 1345014,
+      "sha256": "fa6cb0ce52debf09e110fb2e73edd6fe8525920ca041801003304b09e5e9893f"
+    },
+    {
+      "file": "portal_movement_probe_20261023_153011_33380_3.jsonl",
+      "bytes": 15794173,
+      "sha256": "725c12d37a43f416012faef357141b7cb9e55b3e5390a4b5d03eaec74e3a7e64"
+    }
+  ],
+  "analysisSources": [
+    {
+      "file": "docs/research/portal-official-rebuild/evidence/collect_c02_round1_analysis.py",
+      "sha256": "4dfad211879bbf34a2cc795f2bfc0c5b2654d7fac20b11f79f1b8d0d8ab0d047"
+    },
+    {
+      "file": "tools/analyze_portal_query_comparison.py",
+      "sha256": "24e37e973f6ae69bf53434db8f6367e0291296e65ed3bbe254d2a2b219fceddc"
+    },
+    {
+      "file": "tools/analyze_portal_movement_probe.py",
+      "sha256": "389a2bf276b6b5613f3026e95ba6e2b6145c4fdd9fef1f9aba3406c87caf0cf6"
+    },
+    {
+      "file": "src/Portal/PortalQueryComparisonPolicy.cpp",
+      "sha256": "3765a2131b71e83199b595138fe412fb80d3bd374c572171443270596d4a050f"
+    },
+    {
+      "file": "src/Portal/PortalQueryComparison.cpp",
+      "sha256": "2ec5c7263a674e699e36d6f78fc72b53a74a2e7437b9653b084854ec604f62e3"
+    }
+  ],
+  "timeline": [
+    {
+      "line": 3,
+      "text": "[PortalFileLog] build id=pe-6ADB7B95 moduleBase=34D70000 modulePath=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\L4D2_Portal.dll ioMode=persistent-buffered bufferBytes=8388608 flush=explicit."
+    },
+    {
+      "line": 176,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-phase1 enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 221,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 224,
+      "text": "[Portal of L4D2] [PortalBsp][QueryInit] map=maps/ssv1.bsp reason=c02-live-query-start generation=5 layoutReady=true queryReady=true ready=true planes=742 nodes=549 leafs=561 leafbrushes=434 brushes=148 brushsides=704 boxbrushes=61 invalidNodePlanes=0 invalidBrushSidePlanes=0 failure=none destructiveWrites=false."
+    },
+    {
+      "line": 225,
+      "text": "[Portal of L4D2] [PortalQueryProbe] prepared generation=5 ownedModels=7 halfExtent=192 scope=world-brush-only readonly=true."
+    },
+    {
+      "line": 226,
+      "text": "[Portal of L4D2] [PortalQueryProbe] started epoch=1 pairedMovement=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152721_33380_1.jsonl path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152721_33380_1.c02.jsonl sampling=per-role-stride8 positionStride=1 limitPerRoleDomain=128."
+    },
+    {
+      "line": 227,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started schema=2 epoch=1 duration=30s capacity=65536 readonly=true listQuery=installed oldButtons=enabled groundOffsets=244/13C traceServer=7954FA40 traceClient=7954FA5C serverPlayer=59756B40 clientPlayer=58E70010 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152721_33380_1.jsonl."
+    },
+    {
+      "line": 488,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152721_33380_1.jsonl events=13810 reason=timeout incomplete=0 dropped=0."
+    },
+    {
+      "line": 489,
+      "text": "[Portal of L4D2] [PortalQueryProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152721_33380_1.c02.jsonl samples=257 created=7 destroyed=7 errors=0 reason=timeout readonly=true."
+    },
+    {
+      "line": 883,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-phase1 enabled=false carvingActive=false pairResolved=false queryReady=true generation=5 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 884,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-status enabled=false carvingActive=false pairResolved=false queryReady=true generation=5 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 887,
+      "text": "[Portal of L4D2] [PortalMovementProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 888,
+      "text": "[Portal of L4D2] [PortalQueryProbe] active=0 pending=0 samples=257 models=7 errors=0 restartRequired=0 usage=portal_query_probe <start|stop|status>."
+    },
+    {
+      "line": 889,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=1 pending=0 events=13810 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 1144,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 1145,
+      "text": "[Portal of L4D2] [PortalQueryProbe] prepared generation=5 ownedModels=7 halfExtent=192 scope=world-brush-only readonly=true."
+    },
+    {
+      "line": 1146,
+      "text": "[Portal of L4D2] [PortalQueryProbe] started epoch=2 pairedMovement=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152907_33380_2.jsonl path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152907_33380_2.c02.jsonl sampling=per-role-stride8 positionStride=1 limitPerRoleDomain=128."
+    },
+    {
+      "line": 1147,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started schema=2 epoch=2 duration=30s capacity=65536 readonly=true listQuery=installed oldButtons=enabled groundOffsets=244/13C traceServer=7954FA40 traceClient=7954FA5C serverPlayer=59756B40 clientPlayer=58E70010 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152907_33380_2.jsonl."
+    },
+    {
+      "line": 1359,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152907_33380_2.jsonl events=18342 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 1360,
+      "text": "[Portal of L4D2] [PortalQueryProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_152907_33380_2.c02.jsonl samples=48 created=7 destroyed=7 errors=0 reason=console readonly=true."
+    },
+    {
+      "line": 1417,
+      "text": "[Portal of L4D2] [PortalQueryProbe] active=0 pending=0 samples=48 models=7 errors=0 restartRequired=0 usage=portal_query_probe <start|stop|status>."
+    },
+    {
+      "line": 1418,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=1 pending=0 events=18342 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 1535,
+      "text": "[Portal of L4D2] [PortalMovementProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 1583,
+      "text": "[Portal of L4D2] [PortalQueryProbe] active=0 pending=0 samples=48 models=7 errors=0 restartRequired=0 usage=portal_query_probe <start|stop|status>."
+    },
+    {
+      "line": 1584,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=1 pending=0 events=18342 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 1754,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 1755,
+      "text": "[Portal of L4D2] [PortalQueryProbe] prepared generation=5 ownedModels=12 halfExtent=192 scope=world-brush-only readonly=true."
+    },
+    {
+      "line": 1756,
+      "text": "[Portal of L4D2] [PortalQueryProbe] started epoch=3 pairedMovement=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_153011_33380_3.jsonl path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_153011_33380_3.c02.jsonl sampling=per-role-stride8 positionStride=1 limitPerRoleDomain=128."
+    },
+    {
+      "line": 1757,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started schema=2 epoch=3 duration=30s capacity=65536 readonly=true listQuery=installed oldButtons=enabled groundOffsets=244/13C traceServer=7954FA40 traceClient=7954FA5C serverPlayer=59756B40 clientPlayer=58E70010 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_153011_33380_3.jsonl."
+    },
+    {
+      "line": 2036,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_153011_33380_3.jsonl events=26462 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 2037,
+      "text": "[Portal of L4D2] [PortalQueryProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261023_153011_33380_3.c02.jsonl samples=527 created=12 destroyed=12 errors=0 reason=console readonly=true."
+    },
+    {
+      "line": 2055,
+      "text": "[Portal of L4D2] [PortalQueryProbe] active=0 pending=0 samples=527 models=12 errors=0 restartRequired=0 usage=portal_query_probe <start|stop|status>."
+    },
+    {
+      "line": 2056,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 active=0 installed=1 pending=0 events=26462 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    }
+  ],
+  "userFeedback": "No additional subjective performance or movement report supplied with this round.",
+  "captures": [
+    {
+      "file": "portal_movement_probe_20261023_152721_33380_1.c02.jsonl",
+      "movementFile": "portal_movement_probe_20261023_152721_33380_1.jsonl",
+      "header": {
+        "schema": "c02-live-query-1",
+        "build": "pe-6ADB7B95",
+        "epoch": 1,
+        "generation": 5,
+        "models": 7,
+        "movementFile": "portal_movement_probe_20261023_152721_33380_1.jsonl",
+        "reason": "timeout",
+        "readonly": true,
+        "frequency": 10000000,
+        "thread": 40004,
+        "center": [
+          -169.627502,
+          -949.536987,
+          -119.96875
+        ],
+        "half": [
+          192,
+          192,
+          192
+        ],
+        "scope": "world-brush-only",
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+          "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "records": 257,
+        "created": 7,
+        "destroyed": 7,
+        "errors": 0,
+        "outsideOrUnsupported": 0,
+        "stride": 1578,
+        "limit": 0,
+        "wrongThread": 0,
+        "contention": 0,
+        "restartRequired": false,
+        "eligibleByRole": [
+          0,
+          902,
+          0,
+          31,
+          0,
+          0,
+          902,
+          0,
+          0,
+          0
+        ],
+        "selectedByRole": [
+          0,
+          113,
+          0,
+          31,
+          0,
+          0,
+          113,
+          0,
+          0,
+          0
+        ]
+      },
+      "validation": {
+        "schema": "c02-live-query-1",
+        "build": "pe-6ADB7B95",
+        "epoch": 1,
+        "reason": "timeout",
+        "records": 257,
+        "quality": "complete",
+        "issues": [],
+        "coverage": "incomplete",
+        "missingCoverage": [
+          "1:bbox",
+          "1:ground-quadrants",
+          "2:bbox",
+          "2:ground-quadrants"
+        ],
+        "byRole": {
+          "1:aux-hull": 113,
+          "1:position-test": 31,
+          "2:aux-hull": 113
+        },
+        "worldLocalDifferences": 0,
+        "fullVsWorldDifferences": 0,
+        "overlapSamples": 0,
+        "zeroLengthSamples": 31,
+        "runtimeCounters": {
+          "complete": true,
+          "records": 257,
+          "created": 7,
+          "destroyed": 7,
+          "errors": 0,
+          "outsideOrUnsupported": 0,
+          "stride": 1578,
+          "limit": 0,
+          "wrongThread": 0,
+          "contention": 0,
+          "restartRequired": false,
+          "eligibleByRole": [
+            0,
+            902,
+            0,
+            31,
+            0,
+            0,
+            902,
+            0,
+            0,
+            0
+          ],
+          "selectedByRole": [
+            0,
+            113,
+            0,
+            31,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0
+          ]
+        },
+        "replacementApproved": false,
+        "limits": [
+          "world brushes only; displacement/static props/entities not reconstructed",
+          "entry region only; no exit space",
+          "nearest/any-solid reduction is diagnostic, not a movement trace combiner",
+          "C04 lifecycle remains independent"
+        ]
+      },
+      "movement": {
+        "events": 13810,
+        "footer": {
+          "complete": true,
+          "events": 13810,
+          "dropped": 0,
+          "contention": 0,
+          "incomplete": 0,
+          "unscopedQueries": 73857
+        },
+        "quality": "complete",
+        "issues": [],
+        "missingCoverage": [
+          "server:movement-engine-chain",
+          "client:movement-engine-chain"
+        ],
+        "counts": {
+          "server": {
+            "command": 902,
+            "process-movement": 902,
+            "player-move": 902,
+            "categorize": 902,
+            "full-walk-move": 902,
+            "walk-move": 902,
+            "list-ray": 902,
+            "engine-ray": 220
+          },
+          "client": {
+            "command": 902,
+            "setup-move": 902,
+            "process-movement": 902,
+            "player-move": 902,
+            "full-walk-move": 902,
+            "walk-move": 902,
+            "list-ray": 902,
+            "finish-move": 902,
+            "engine-ray": 60
+          }
+        },
+        "sharedCommands": 902,
+        "bboxCoverage": {
+          "server": {
+            "total": 0,
+            "covered": 0,
+            "missing": 0,
+            "multiple": 0,
+            "direct": 0,
+            "list": 0,
+            "listWithFallback": 0
+          },
+          "client": {
+            "total": 0,
+            "covered": 0,
+            "missing": 0,
+            "multiple": 0,
+            "direct": 0,
+            "list": 0,
+            "listWithFallback": 0
+          }
+        },
+        "stateGaps": [],
+        "oneToOneProcessPairs": 902,
+        "originVelocityDifferences": [],
+        "processOriginBounds": {
+          "1": {
+            "min": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -119.96875
+            ]
+          },
+          "2": {
+            "min": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -119.96875
+            ]
+          }
+        },
+        "commandsWithRepeatedProcess": 0,
+        "outerQueryKindCounts": {
+          "engine-ray": 31,
+          "list-ray": 1804
+        },
+        "nestedEngineQueryCount": 0,
+        "bboxTrace84ExactMatches": 0
+      },
+      "sampleSpanSeconds": 29.9628198,
+      "samplerReplayExact": true,
+      "naturalMovementQueries": 1835,
+      "roleCoverage": {
+        "1:aux-hull": {
+          "natural": 902,
+          "decisions": {
+            "sample": 113,
+            "stride": 789
+          },
+          "outsideAxes": {},
+          "callers": {
+            "0xf5777": 902
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -115.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -115.96875
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 33.5)": 902
+          },
+          "originalHits": 902,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf5777": 113
+          }
+        },
+        "1:position-test": {
+          "natural": 31,
+          "decisions": {
+            "sample": 31
+          },
+          "outsideAxes": {},
+          "callers": {
+            "0xf5835": 31
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -119.96875
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 35.5)": 31
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf5835": 31
+          }
+        },
+        "2:aux-hull": {
+          "natural": 902,
+          "decisions": {
+            "sample": 113,
+            "stride": 789
+          },
+          "outsideAxes": {},
+          "callers": {
+            "0xff507": 902
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -115.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -115.96875
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 33.5)": 902
+          },
+          "originalHits": 902,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xff507": 113
+          }
+        }
+      },
+      "differences": [],
+      "modelIds": [
+        0,
+        21,
+        22,
+        23,
+        28,
+        45,
+        48
+      ],
+      "nativeModelQueries": 1799,
+      "comparisonMicroseconds": {
+        "n": 257,
+        "min": 8.3,
+        "median": 13.6,
+        "p95": 20.5,
+        "p99": 69.5,
+        "max": 78.5,
+        "mean": 14.542412451361868
+      },
+      "masks": {
+        "0x2014a0b": 257
+      },
+      "sampleExtents": {
+        "(16.0, 16.0, 33.5)": 226,
+        "(16.0, 16.0, 35.5)": 31
+      },
+      "comparisonDetails": {
+        "originalWorldTrace84Exact": 257,
+        "worldHits": 226,
+        "localHits": 226,
+        "worldNormals": {
+          "(0.0, 0.0, 1.0)": 226
+        },
+        "absoluteDeltas": {
+          "fraction": {
+            "n": 257,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "left": {
+            "n": 257,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "start": {
+            "n": 257,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "end": {
+            "n": 257,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "normal": {
+            "n": 226,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "planeDistanceHitOnly": {
+            "n": 226,
+            "min": 0.03125,
+            "median": 0.03125,
+            "p95": 0.03125,
+            "p99": 0.03125,
+            "max": 0.03125,
+            "mean": 0.03125
+          }
+        },
+        "hitMetadataDifferent": {
+          "distance": 226,
+          "surfaceProps": 226,
+          "surfaceFlags": 226
+        },
+        "nearestTies": [],
+        "rawPointerIdentityNotEquivalence": true
+      }
+    },
+    {
+      "file": "portal_movement_probe_20261023_152907_33380_2.c02.jsonl",
+      "movementFile": "portal_movement_probe_20261023_152907_33380_2.jsonl",
+      "header": {
+        "schema": "c02-live-query-1",
+        "build": "pe-6ADB7B95",
+        "epoch": 2,
+        "generation": 5,
+        "models": 7,
+        "movementFile": "portal_movement_probe_20261023_152907_33380_2.jsonl",
+        "reason": "console",
+        "readonly": true,
+        "frequency": 10000000,
+        "thread": 40004,
+        "center": [
+          -169.627502,
+          -949.536987,
+          -119.96875
+        ],
+        "half": [
+          192,
+          192,
+          192
+        ],
+        "scope": "world-brush-only",
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+          "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "records": 48,
+        "created": 7,
+        "destroyed": 7,
+        "errors": 0,
+        "outsideOrUnsupported": 7041,
+        "stride": 302,
+        "limit": 0,
+        "wrongThread": 0,
+        "contention": 0,
+        "restartRequired": false,
+        "eligibleByRole": [
+          1386,
+          1871,
+          224,
+          21,
+          368,
+          1386,
+          1871,
+          224,
+          0,
+          40
+        ],
+        "selectedByRole": [
+          12,
+          11,
+          0,
+          2,
+          0,
+          12,
+          11,
+          0,
+          0,
+          0
+        ]
+      },
+      "validation": {
+        "schema": "c02-live-query-1",
+        "build": "pe-6ADB7B95",
+        "epoch": 2,
+        "reason": "console",
+        "records": 48,
+        "quality": "complete",
+        "issues": [],
+        "coverage": "incomplete",
+        "missingCoverage": [
+          "1:ground-quadrants",
+          "2:ground-quadrants"
+        ],
+        "byRole": {
+          "1:bbox": 12,
+          "1:aux-hull": 11,
+          "1:position-test": 2,
+          "2:bbox": 12,
+          "2:aux-hull": 11
+        },
+        "worldLocalDifferences": 0,
+        "fullVsWorldDifferences": 0,
+        "overlapSamples": 0,
+        "zeroLengthSamples": 2,
+        "runtimeCounters": {
+          "complete": true,
+          "records": 48,
+          "created": 7,
+          "destroyed": 7,
+          "errors": 0,
+          "outsideOrUnsupported": 7041,
+          "stride": 302,
+          "limit": 0,
+          "wrongThread": 0,
+          "contention": 0,
+          "restartRequired": false,
+          "eligibleByRole": [
+            1386,
+            1871,
+            224,
+            21,
+            368,
+            1386,
+            1871,
+            224,
+            0,
+            40
+          ],
+          "selectedByRole": [
+            12,
+            11,
+            0,
+            2,
+            0,
+            12,
+            11,
+            0,
+            0,
+            0
+          ]
+        },
+        "replacementApproved": false,
+        "limits": [
+          "world brushes only; displacement/static props/entities not reconstructed",
+          "entry region only; no exit space",
+          "nearest/any-solid reduction is diagnostic, not a movement trace combiner",
+          "C04 lifecycle remains independent"
+        ]
+      },
+      "movement": {
+        "events": 18342,
+        "footer": {
+          "complete": true,
+          "events": 18342,
+          "dropped": 0,
+          "contention": 0,
+          "incomplete": 0,
+          "unscopedQueries": 55796
+        },
+        "quality": "complete",
+        "issues": [],
+        "missingCoverage": [],
+        "counts": {
+          "server": {
+            "command": 603,
+            "process-movement": 603,
+            "player-move": 603,
+            "categorize": 603,
+            "full-walk-move": 603,
+            "walk-move": 527,
+            "list-ray": 3480,
+            "engine-ray": 761,
+            "player-bbox": 1386,
+            "try-player-move": 76
+          },
+          "client": {
+            "command": 603,
+            "setup-move": 603,
+            "process-movement": 603,
+            "player-move": 603,
+            "full-walk-move": 603,
+            "walk-move": 527,
+            "list-ray": 3480,
+            "finish-move": 603,
+            "engine-ray": 86,
+            "player-bbox": 1386
+          }
+        },
+        "sharedCommands": 603,
+        "bboxCoverage": {
+          "server": {
+            "total": 1386,
+            "covered": 1386,
+            "missing": 0,
+            "multiple": 0,
+            "direct": 1,
+            "list": 1385,
+            "listWithFallback": 0
+          },
+          "client": {
+            "total": 1386,
+            "covered": 1386,
+            "missing": 0,
+            "multiple": 0,
+            "direct": 1,
+            "list": 1385,
+            "listWithFallback": 0
+          }
+        },
+        "stateGaps": [],
+        "oneToOneProcessPairs": 603,
+        "originVelocityDifferences": [],
+        "processOriginBounds": {
+          "1": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -63.01957321166992
+            ]
+          },
+          "2": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -63.01957321166992
+            ]
+          }
+        },
+        "commandsWithRepeatedProcess": 0,
+        "outerQueryKindCounts": {
+          "engine-ray": 431,
+          "list-ray": 6960
+        },
+        "nestedEngineQueryCount": 0,
+        "bboxTrace84ExactMatches": 2772
+      },
+      "sampleSpanSeconds": 20.0743808,
+      "samplerReplayExact": true,
+      "naturalMovementQueries": 7391,
+      "roleCoverage": {
+        "1:bbox": {
+          "natural": 1386,
+          "decisions": {
+            "outsideOrUnsupported": 1297,
+            "sample": 12,
+            "stride": 77
+          },
+          "outsideAxes": {
+            "x": 237,
+            "x+y": 731,
+            "y": 329
+          },
+          "callers": {
+            "0xf56c4": 1385,
+            "0xf56e3": 1
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -63.01957321166992
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 214,
+            "(16.0, 16.0, 35.5)": 1172
+          },
+          "originalHits": 781,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf56c4": 12
+          }
+        },
+        "1:aux-hull": {
+          "natural": 1871,
+          "decisions": {
+            "outsideOrUnsupported": 1786,
+            "sample": 11,
+            "stride": 74
+          },
+          "outsideAxes": {
+            "x": 164,
+            "x+y": 1402,
+            "y": 220
+          },
+          "callers": {
+            "0xf5777": 1871
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -59.01957321166992
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 25.5)": 52,
+            "(16.0, 16.0, 33.5)": 535,
+            "(16.0, 16.0, 35.5)": 1284
+          },
+          "originalHits": 897,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf5777": 11
+          }
+        },
+        "1:ground-quadrants": {
+          "natural": 224,
+          "decisions": {
+            "outsideOrUnsupported": 224
+          },
+          "outsideAxes": {
+            "x": 166,
+            "x+y": 58
+          },
+          "callers": {
+            "0xf5191": 56,
+            "0xf5268": 56,
+            "0xf533a": 56,
+            "0xf540f": 56
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1324.0711669921875,
+              -114.0887680053711
+            ],
+            "max": [
+              -764.6502685546875,
+              -1036.7266845703125,
+              -63.01957321166992
+            ]
+          },
+          "extents": {
+            "(8.0, 8.0, 27.5)": 208,
+            "(8.0, 8.0, 35.5)": 16
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 8437,
+              "line": 8438,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 1,
+              "callerRva": "0xf5191",
+              "start": [
+                -772.96875,
+                -1332.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                8.0,
+                8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8438,
+              "line": 8439,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 1,
+              "callerRva": "0xf5268",
+              "start": [
+                -756.96875,
+                -1316.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                -8.0,
+                -8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8439,
+              "line": 8440,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 1,
+              "callerRva": "0xf533a",
+              "start": [
+                -772.96875,
+                -1316.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                8.0,
+                -8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8440,
+              "line": 8441,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 1,
+              "callerRva": "0xf540f",
+              "start": [
+                -756.96875,
+                -1332.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                -8.0,
+                8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            }
+          ],
+          "counterfactualAllInsideStride8Callers": {
+            "0xf5191": 28
+          },
+          "delta": {
+            "(0.0, 0.0, -1.9999961853027344)": 16,
+            "(0.0, 0.0, -2.0)": 192,
+            "(0.0, 0.0, -2.0000038146972656)": 16
+          },
+          "sampledCallers": {}
+        },
+        "1:position-test": {
+          "natural": 21,
+          "decisions": {
+            "outsideOrUnsupported": 19,
+            "sample": 2
+          },
+          "outsideAxes": {
+            "x": 2,
+            "x+y": 13,
+            "y": 4
+          },
+          "callers": {
+            "0xf5835": 21
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -68.82402038574219
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 4,
+            "(16.0, 16.0, 35.5)": 17
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf5835": 2
+          }
+        },
+        "1:other-movement": {
+          "natural": 368,
+          "decisions": {
+            "outsideOrUnsupported": 368
+          },
+          "outsideAxes": {
+            "x": 261,
+            "x+y": 107
+          },
+          "callers": {
+            "0x2a7cf9": 328,
+            "0x3d3f1": 40
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1359.641845703125,
+              -119.9898910522461
+            ],
+            "max": [
+              -763.984130859375,
+              -1022.9337158203125,
+              -61.96735382080078
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 316,
+            "(16.0, 16.0, 35.5)": 52
+          },
+          "originalHits": 80,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 8298,
+              "line": 8299,
+              "cmd": 4086,
+              "tick": 4116,
+              "domain": 1,
+              "callerRva": "0x3d3f1",
+              "start": [
+                -764.96875,
+                -1359.641845703125,
+                -74.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -27.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1359.641845703125,
+                  -101.96875
+                ],
+                "end": [
+                  -764.96875,
+                  -1359.641845703125,
+                  -101.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8304,
+              "line": 8305,
+              "cmd": 4086,
+              "tick": 4116,
+              "domain": 1,
+              "callerRva": "0x2a7cf9",
+              "start": [
+                -764.96875,
+                -1359.641845703125,
+                -92.46875
+              ],
+              "delta": [
+                0.0,
+                10.671142578125,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -27.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1359.641845703125,
+                  -119.96875
+                ],
+                "end": [
+                  -764.96875,
+                  -1348.970703125,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8305,
+              "line": 8306,
+              "cmd": 4086,
+              "tick": 4116,
+              "domain": 1,
+              "callerRva": "0x2a7cf9",
+              "start": [
+                -764.96875,
+                -1348.970703125,
+                -92.46875
+              ],
+              "delta": [
+                0.0,
+                10.671142578125,
+                -8.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -27.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1348.970703125,
+                  -119.96875
+                ],
+                "end": [
+                  -764.96875,
+                  -1348.970703125,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "distance": -120.0,
+                "fraction": 0.0,
+                "contents": 1,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "2300",
+                "surfaceFlags": "0008"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8334,
+              "line": 8335,
+              "cmd": 4087,
+              "tick": 4117,
+              "domain": 1,
+              "callerRva": "0x2a7cf9",
+              "start": [
+                -764.96875,
+                -1352.5277099609375,
+                -66.58653259277344
+              ],
+              "delta": [
+                0.0,
+                10.671142578125,
+                11.156661987304688
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -27.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1352.5277099609375,
+                  -94.08653259277344
+                ],
+                "end": [
+                  -764.96875,
+                  -1341.8565673828125,
+                  -82.92987060546875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            }
+          ],
+          "sampledCallers": {}
+        },
+        "2:bbox": {
+          "natural": 1386,
+          "decisions": {
+            "outsideOrUnsupported": 1297,
+            "sample": 12,
+            "stride": 77
+          },
+          "outsideAxes": {
+            "x": 237,
+            "x+y": 731,
+            "y": 329
+          },
+          "callers": {
+            "0xff454": 1385,
+            "0xff473": 1
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -63.01957321166992
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 214,
+            "(16.0, 16.0, 35.5)": 1172
+          },
+          "originalHits": 781,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xff454": 12
+          }
+        },
+        "2:aux-hull": {
+          "natural": 1871,
+          "decisions": {
+            "outsideOrUnsupported": 1786,
+            "sample": 11,
+            "stride": 74
+          },
+          "outsideAxes": {
+            "x": 164,
+            "x+y": 1402,
+            "y": 220
+          },
+          "callers": {
+            "0xff507": 1871
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1504.96875,
+              -119.96875
+            ],
+            "max": [
+              -169.62750244140625,
+              -949.5369873046875,
+              -59.01957321166992
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 25.5)": 52,
+            "(16.0, 16.0, 33.5)": 535,
+            "(16.0, 16.0, 35.5)": 1284
+          },
+          "originalHits": 897,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xff507": 11
+          }
+        },
+        "2:ground-quadrants": {
+          "natural": 224,
+          "decisions": {
+            "outsideOrUnsupported": 224
+          },
+          "outsideAxes": {
+            "x": 166,
+            "x+y": 58
+          },
+          "callers": {
+            "0x101011": 56,
+            "0x1010e8": 56,
+            "0x1011ba": 56,
+            "0x10128f": 56
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1324.0711669921875,
+              -114.0887680053711
+            ],
+            "max": [
+              -764.6502685546875,
+              -1036.7266845703125,
+              -63.01957321166992
+            ]
+          },
+          "extents": {
+            "(8.0, 8.0, 27.5)": 208,
+            "(8.0, 8.0, 35.5)": 16
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 8454,
+              "line": 8455,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 2,
+              "callerRva": "0x101011",
+              "start": [
+                -772.96875,
+                -1332.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                8.0,
+                8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8455,
+              "line": 8456,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 2,
+              "callerRva": "0x1010e8",
+              "start": [
+                -756.96875,
+                -1316.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                -8.0,
+                -8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8456,
+              "line": 8457,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 2,
+              "callerRva": "0x1011ba",
+              "start": [
+                -772.96875,
+                -1316.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                8.0,
+                -8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8457,
+              "line": 8458,
+              "cmd": 4090,
+              "tick": 4120,
+              "domain": 2,
+              "callerRva": "0x10128f",
+              "start": [
+                -756.96875,
+                -1332.0711669921875,
+                -43.946533203125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -2.0
+              ],
+              "offset": [
+                -8.0,
+                8.0,
+                -27.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -71.446533203125
+                ],
+                "end": [
+                  -764.96875,
+                  -1324.0711669921875,
+                  -73.446533203125
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            }
+          ],
+          "counterfactualAllInsideStride8Callers": {
+            "0x101011": 28
+          },
+          "delta": {
+            "(0.0, 0.0, -1.9999961853027344)": 16,
+            "(0.0, 0.0, -2.0)": 192,
+            "(0.0, 0.0, -2.0000038146972656)": 16
+          },
+          "sampledCallers": {}
+        },
+        "2:other-movement": {
+          "natural": 40,
+          "decisions": {
+            "outsideOrUnsupported": 40
+          },
+          "outsideAxes": {
+            "x": 29,
+            "x+y": 11
+          },
+          "callers": {
+            "0x64e61": 40
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -764.96875,
+              -1359.641845703125,
+              -106.85987854003906
+            ],
+            "max": [
+              -764.6502685546875,
+              -1032.2059326171875,
+              -81.1373519897461
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 4,
+            "(16.0, 16.0, 35.5)": 36
+          },
+          "originalHits": 4,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 8313,
+              "line": 8314,
+              "cmd": 4086,
+              "tick": 4116,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -764.96875,
+                -1359.641845703125,
+                -74.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -27.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                27.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1359.641845703125,
+                  -101.96875
+                ],
+                "end": [
+                  -764.96875,
+                  -1359.641845703125,
+                  -101.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8690,
+              "line": 8691,
+              "cmd": 4096,
+              "tick": 4126,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -764.96875,
+                -1288.50048828125,
+                -45.64653778076172
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -18.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1288.50048828125,
+                  -81.14653778076172
+                ],
+                "end": [
+                  -764.96875,
+                  -1288.50048828125,
+                  -99.14653778076172
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8731,
+              "line": 8732,
+              "cmd": 4097,
+              "tick": 4127,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -764.96875,
+                -1281.3863525390625,
+                -46.65320587158203
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -18.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1281.3863525390625,
+                  -82.15320587158203
+                ],
+                "end": [
+                  -764.96875,
+                  -1281.3863525390625,
+                  -100.15320587158203
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 8773,
+              "line": 8774,
+              "cmd": 4098,
+              "tick": 4128,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -764.96875,
+                -1274.272216796875,
+                -48.54875946044922
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -18.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -764.96875,
+                  -1274.272216796875,
+                  -84.04875946044922
+                ],
+                "end": [
+                  -764.96875,
+                  -1274.272216796875,
+                  -102.04875946044922
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "x",
+                "y"
+              ],
+              "selection": "outsideOrUnsupported"
+            }
+          ],
+          "sampledCallers": {}
+        }
+      },
+      "differences": [],
+      "modelIds": [
+        0,
+        21,
+        22,
+        23,
+        28,
+        45,
+        48
+      ],
+      "nativeModelQueries": 326,
+      "comparisonMicroseconds": {
+        "n": 48,
+        "min": 6.4,
+        "median": 11.6,
+        "p95": 15.8,
+        "p99": 18.2,
+        "max": 18.2,
+        "mean": 11.950000000000001
+      },
+      "masks": {
+        "0x200420b": 10,
+        "0x2014a0b": 38
+      },
+      "sampleExtents": {
+        "(16.0, 16.0, 33.5)": 22,
+        "(16.0, 16.0, 35.5)": 26
+      },
+      "comparisonDetails": {
+        "originalWorldTrace84Exact": 48,
+        "worldHits": 42,
+        "localHits": 42,
+        "worldNormals": {
+          "(0.0, 0.0, 1.0)": 42
+        },
+        "absoluteDeltas": {
+          "fraction": {
+            "n": 48,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 9.685805935077951e-08,
+            "p99": 9.685805935077951e-08,
+            "max": 9.685805935077951e-08,
+            "mean": 9.00282752051377e-09
+          },
+          "left": {
+            "n": 48,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "start": {
+            "n": 48,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "end": {
+            "n": 48,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "normal": {
+            "n": 42,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "planeDistanceHitOnly": {
+            "n": 42,
+            "min": 0.03125,
+            "median": 0.03125,
+            "p95": 0.03125,
+            "p99": 0.03125,
+            "max": 0.03125,
+            "mean": 0.03125
+          }
+        },
+        "hitMetadataDifferent": {
+          "distance": 42,
+          "surfaceProps": 42,
+          "surfaceFlags": 42
+        },
+        "nearestTies": [],
+        "rawPointerIdentityNotEquivalence": true
+      }
+    },
+    {
+      "file": "portal_movement_probe_20261023_153011_33380_3.c02.jsonl",
+      "movementFile": "portal_movement_probe_20261023_153011_33380_3.jsonl",
+      "header": {
+        "schema": "c02-live-query-1",
+        "build": "pe-6ADB7B95",
+        "epoch": 3,
+        "generation": 5,
+        "models": 12,
+        "movementFile": "portal_movement_probe_20261023_153011_33380_3.jsonl",
+        "reason": "console",
+        "readonly": true,
+        "frequency": 10000000,
+        "thread": 40004,
+        "center": [
+          -248.394806,
+          -485.663116,
+          -119.96875
+        ],
+        "half": [
+          192,
+          192,
+          192
+        ],
+        "scope": "world-brush-only",
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+          "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "records": 527,
+        "created": 12,
+        "destroyed": 12,
+        "errors": 0,
+        "outsideOrUnsupported": 6051,
+        "stride": 3554,
+        "limit": 314,
+        "wrongThread": 0,
+        "contention": 0,
+        "restartRequired": false,
+        "eligibleByRole": [
+          2248,
+          2611,
+          204,
+          33,
+          251,
+          2248,
+          2611,
+          204,
+          4,
+          32
+        ],
+        "selectedByRole": [
+          128,
+          128,
+          0,
+          12,
+          1,
+          128,
+          128,
+          0,
+          1,
+          1
+        ]
+      },
+      "validation": {
+        "schema": "c02-live-query-1",
+        "build": "pe-6ADB7B95",
+        "epoch": 3,
+        "reason": "console",
+        "records": 527,
+        "quality": "complete",
+        "issues": [],
+        "coverage": "incomplete",
+        "missingCoverage": [
+          "1:ground-quadrants",
+          "2:ground-quadrants"
+        ],
+        "byRole": {
+          "1:bbox": 128,
+          "1:aux-hull": 128,
+          "1:position-test": 12,
+          "1:other-movement": 1,
+          "2:bbox": 128,
+          "2:aux-hull": 128,
+          "2:position-test": 1,
+          "2:other-movement": 1
+        },
+        "worldLocalDifferences": 2,
+        "fullVsWorldDifferences": 0,
+        "overlapSamples": 0,
+        "zeroLengthSamples": 15,
+        "runtimeCounters": {
+          "complete": true,
+          "records": 527,
+          "created": 12,
+          "destroyed": 12,
+          "errors": 0,
+          "outsideOrUnsupported": 6051,
+          "stride": 3554,
+          "limit": 314,
+          "wrongThread": 0,
+          "contention": 0,
+          "restartRequired": false,
+          "eligibleByRole": [
+            2248,
+            2611,
+            204,
+            33,
+            251,
+            2248,
+            2611,
+            204,
+            4,
+            32
+          ],
+          "selectedByRole": [
+            128,
+            128,
+            0,
+            12,
+            1,
+            128,
+            128,
+            0,
+            1,
+            1
+          ]
+        },
+        "replacementApproved": false,
+        "limits": [
+          "world brushes only; displacement/static props/entities not reconstructed",
+          "entry region only; no exit space",
+          "nearest/any-solid reduction is diagnostic, not a movement trace combiner",
+          "C04 lifecycle remains independent"
+        ]
+      },
+      "movement": {
+        "events": 26462,
+        "footer": {
+          "complete": true,
+          "events": 26462,
+          "dropped": 0,
+          "contention": 0,
+          "incomplete": 0,
+          "unscopedQueries": 77143
+        },
+        "quality": "complete",
+        "issues": [],
+        "missingCoverage": [],
+        "counts": {
+          "server": {
+            "command": 848,
+            "process-movement": 848,
+            "player-move": 848,
+            "categorize": 848,
+            "full-walk-move": 848,
+            "walk-move": 797,
+            "list-ray": 5021,
+            "engine-ray": 816,
+            "player-bbox": 2248,
+            "try-player-move": 51
+          },
+          "client": {
+            "command": 848,
+            "setup-move": 848,
+            "process-movement": 848,
+            "player-move": 848,
+            "full-walk-move": 848,
+            "walk-move": 797,
+            "list-ray": 5021,
+            "finish-move": 848,
+            "engine-ray": 135,
+            "player-bbox": 2248
+          }
+        },
+        "sharedCommands": 848,
+        "bboxCoverage": {
+          "server": {
+            "total": 2248,
+            "covered": 2248,
+            "missing": 0,
+            "multiple": 0,
+            "direct": 42,
+            "list": 2206,
+            "listWithFallback": 0
+          },
+          "client": {
+            "total": 2248,
+            "covered": 2248,
+            "missing": 0,
+            "multiple": 0,
+            "direct": 42,
+            "list": 2206,
+            "listWithFallback": 0
+          }
+        },
+        "stateGaps": [],
+        "oneToOneProcessPairs": 848,
+        "originVelocityDifferences": [],
+        "processOriginBounds": {
+          "1": {
+            "min": [
+              -301.8620300292969,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -70.24295043945312,
+              -124.18212890625,
+              8.03125
+            ]
+          },
+          "2": {
+            "min": [
+              -301.8620300292969,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -70.24295043945312,
+              -124.18212890625,
+              8.03125
+            ]
+          }
+        },
+        "commandsWithRepeatedProcess": 0,
+        "outerQueryKindCounts": {
+          "engine-ray": 404,
+          "list-ray": 10042
+        },
+        "nestedEngineQueryCount": 0,
+        "bboxTrace84ExactMatches": 4496
+      },
+      "sampleSpanSeconds": 28.2164194,
+      "samplerReplayExact": true,
+      "naturalMovementQueries": 10446,
+      "roleCoverage": {
+        "1:bbox": {
+          "natural": 2248,
+          "decisions": {
+            "limit": 97,
+            "outsideOrUnsupported": 1141,
+            "sample": 128,
+            "stride": 882
+          },
+          "outsideAxes": {
+            "x": 12,
+            "x+y": 15,
+            "y": 995,
+            "y+z": 119
+          },
+          "callers": {
+            "0xf56c4": 2206,
+            "0xf56e3": 42
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -301.8620300292969,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -70.24295043945312,
+              -124.18212890625,
+              10.03125
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 1042,
+            "(16.0, 16.0, 35.5)": 1206
+          },
+          "originalHits": 1177,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf56c4": 128
+          }
+        },
+        "1:aux-hull": {
+          "natural": 2611,
+          "decisions": {
+            "limit": 60,
+            "outsideOrUnsupported": 1535,
+            "sample": 128,
+            "stride": 888
+          },
+          "outsideAxes": {
+            "x": 9,
+            "x+y": 11,
+            "y": 1351,
+            "y+z": 164
+          },
+          "callers": {
+            "0xf5777": 2611
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -301.8620300292969,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -70.24295043945312,
+              -124.18212890625,
+              25.921432495117188
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 25.5)": 337,
+            "(16.0, 16.0, 27.5)": 574,
+            "(16.0, 16.0, 33.5)": 519,
+            "(16.0, 16.0, 35.5)": 1181
+          },
+          "originalHits": 1291,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf5777": 128
+          }
+        },
+        "1:ground-quadrants": {
+          "natural": 204,
+          "decisions": {
+            "outsideOrUnsupported": 204
+          },
+          "outsideAxes": {
+            "y": 188,
+            "y+z": 16
+          },
+          "callers": {
+            "0xf5191": 51,
+            "0xf5268": 51,
+            "0xf533a": 51,
+            "0xf540f": 51
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -297.09326171875,
+              -205.79261779785156,
+              -112.85765838623047
+            ],
+            "max": [
+              -82.00282287597656,
+              -124.84304809570312,
+              8.03125
+            ]
+          },
+          "extents": {
+            "(8.0, 8.0, 27.5)": 136,
+            "(8.0, 8.0, 35.5)": 68
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 10455,
+              "line": 10456,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 1,
+              "callerRva": "0xf5191",
+              "start": [
+                -165.30569458007812,
+                -150.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                8.0,
+                8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 10456,
+              "line": 10457,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 1,
+              "callerRva": "0xf5268",
+              "start": [
+                -149.30569458007812,
+                -134.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                -8.0,
+                -8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 10457,
+              "line": 10458,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 1,
+              "callerRva": "0xf533a",
+              "start": [
+                -165.30569458007812,
+                -134.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                8.0,
+                -8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 10458,
+              "line": 10459,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 1,
+              "callerRva": "0xf540f",
+              "start": [
+                -149.30569458007812,
+                -150.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                -8.0,
+                8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            }
+          ],
+          "counterfactualAllInsideStride8Callers": {
+            "0xf5191": 26
+          },
+          "delta": {
+            "(0.0, 0.0, -2.0)": 192,
+            "(0.0, 0.0, -20.0)": 12
+          },
+          "sampledCallers": {}
+        },
+        "1:position-test": {
+          "natural": 33,
+          "decisions": {
+            "outsideOrUnsupported": 21,
+            "sample": 12
+          },
+          "outsideAxes": {
+            "x": 1,
+            "y": 20
+          },
+          "callers": {
+            "0xf5835": 33
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -296.8392639160156,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -71.03460693359375,
+              -125.84589385986328,
+              8.03125
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 16,
+            "(16.0, 16.0, 35.5)": 17
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xf5835": 12
+          }
+        },
+        "1:other-movement": {
+          "natural": 251,
+          "decisions": {
+            "outsideOrUnsupported": 243,
+            "sample": 1,
+            "stride": 7
+          },
+          "outsideAxes": {
+            "y": 236,
+            "y+z": 7
+          },
+          "callers": {
+            "0x2a7cf9": 219,
+            "0x3d3f1": 32
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -301.8620300292969,
+              -441.4214172363281,
+              -119.96875
+            ],
+            "max": [
+              -79.74072265625,
+              -124.13240814208984,
+              8.03125
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 146,
+            "(16.0, 16.0, 35.5)": 105
+          },
+          "originalHits": 51,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 8454,
+              "line": 8455,
+              "cmd": 6027,
+              "tick": 6057,
+              "domain": 1,
+              "callerRva": "0x3d3f1",
+              "start": [
+                -230.45079040527344,
+                -441.4214172363281,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -230.45079040527344,
+                  -441.4214172363281,
+                  -119.96875
+                ],
+                "end": [
+                  -230.45079040527344,
+                  -441.4214172363281,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "sample"
+            },
+            {
+              "seq": 8485,
+              "line": 8486,
+              "cmd": 6028,
+              "tick": 6058,
+              "domain": 1,
+              "callerRva": "0x3d3f1",
+              "start": [
+                -230.01808166503906,
+                -438.9591369628906,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -230.01808166503906,
+                  -438.9591369628906,
+                  -119.96875
+                ],
+                "end": [
+                  -230.01808166503906,
+                  -438.9591369628906,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "stride"
+            },
+            {
+              "seq": 8516,
+              "line": 8517,
+              "cmd": 6029,
+              "tick": 6059,
+              "domain": 1,
+              "callerRva": "0x3d3f1",
+              "start": [
+                -229.58575439453125,
+                -436.4967956542969,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -229.58575439453125,
+                  -436.4967956542969,
+                  -119.96875
+                ],
+                "end": [
+                  -229.58575439453125,
+                  -436.4967956542969,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "stride"
+            },
+            {
+              "seq": 8547,
+              "line": 8548,
+              "cmd": 6030,
+              "tick": 6060,
+              "domain": 1,
+              "callerRva": "0x3d3f1",
+              "start": [
+                -229.15451049804688,
+                -434.0342712402344,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -229.15451049804688,
+                  -434.0342712402344,
+                  -119.96875
+                ],
+                "end": [
+                  -229.15451049804688,
+                  -434.0342712402344,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "stride"
+            }
+          ],
+          "sampledCallers": {
+            "0x3d3f1": 1
+          }
+        },
+        "2:bbox": {
+          "natural": 2248,
+          "decisions": {
+            "limit": 97,
+            "outsideOrUnsupported": 1141,
+            "sample": 128,
+            "stride": 882
+          },
+          "outsideAxes": {
+            "x": 12,
+            "x+y": 15,
+            "y": 995,
+            "y+z": 119
+          },
+          "callers": {
+            "0xff454": 2206,
+            "0xff473": 42
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -301.8620300292969,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -70.24295043945312,
+              -124.18212890625,
+              10.03125
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 1042,
+            "(16.0, 16.0, 35.5)": 1206
+          },
+          "originalHits": 1177,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xff454": 128
+          }
+        },
+        "2:aux-hull": {
+          "natural": 2611,
+          "decisions": {
+            "limit": 60,
+            "outsideOrUnsupported": 1535,
+            "sample": 128,
+            "stride": 888
+          },
+          "outsideAxes": {
+            "x": 9,
+            "x+y": 11,
+            "y": 1351,
+            "y+z": 164
+          },
+          "callers": {
+            "0xff507": 2611
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -301.8620300292969,
+              -663.6630249023438,
+              -119.96875
+            ],
+            "max": [
+              -70.24295043945312,
+              -124.18212890625,
+              25.921432495117188
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 25.5)": 337,
+            "(16.0, 16.0, 27.5)": 574,
+            "(16.0, 16.0, 33.5)": 519,
+            "(16.0, 16.0, 35.5)": 1181
+          },
+          "originalHits": 1291,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xff507": 128
+          }
+        },
+        "2:ground-quadrants": {
+          "natural": 204,
+          "decisions": {
+            "outsideOrUnsupported": 204
+          },
+          "outsideAxes": {
+            "y": 188,
+            "y+z": 16
+          },
+          "callers": {
+            "0x101011": 51,
+            "0x1010e8": 51,
+            "0x1011ba": 51,
+            "0x10128f": 51
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -297.09326171875,
+              -205.79261779785156,
+              -112.85765838623047
+            ],
+            "max": [
+              -82.00282287597656,
+              -124.84304809570312,
+              8.03125
+            ]
+          },
+          "extents": {
+            "(8.0, 8.0, 27.5)": 136,
+            "(8.0, 8.0, 35.5)": 68
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 10474,
+              "line": 10475,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 2,
+              "callerRva": "0x101011",
+              "start": [
+                -165.30569458007812,
+                -150.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                8.0,
+                8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 10475,
+              "line": 10476,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 2,
+              "callerRva": "0x1010e8",
+              "start": [
+                -149.30569458007812,
+                -134.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                -8.0,
+                -8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 10476,
+              "line": 10477,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 2,
+              "callerRva": "0x1011ba",
+              "start": [
+                -165.30569458007812,
+                -134.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                8.0,
+                -8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            },
+            {
+              "seq": 10477,
+              "line": 10478,
+              "cmd": 6084,
+              "tick": 6114,
+              "domain": 2,
+              "callerRva": "0x10128f",
+              "start": [
+                -149.30569458007812,
+                -150.786865234375,
+                43.53125
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                -20.0
+              ],
+              "offset": [
+                -8.0,
+                8.0,
+                -35.5
+              ],
+              "extents": [
+                8.0,
+                8.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  8.03125
+                ],
+                "end": [
+                  -157.30569458007812,
+                  -142.786865234375,
+                  -11.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [
+                "y",
+                "z"
+              ],
+              "selection": "outsideOrUnsupported"
+            }
+          ],
+          "counterfactualAllInsideStride8Callers": {
+            "0x101011": 26
+          },
+          "delta": {
+            "(0.0, 0.0, -2.0)": 192,
+            "(0.0, 0.0, -20.0)": 12
+          },
+          "sampledCallers": {}
+        },
+        "2:position-test": {
+          "natural": 4,
+          "decisions": {
+            "outsideOrUnsupported": 3,
+            "sample": 1
+          },
+          "outsideAxes": {
+            "y": 3
+          },
+          "callers": {
+            "0xff655": 4
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -234.17031860351562,
+              -467.81866455078125,
+              -119.96875
+            ],
+            "max": [
+              -160.96875,
+              -144.80882263183594,
+              8.03125
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 27.5)": 4
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "sampledCallers": {
+            "0xff655": 1
+          }
+        },
+        "2:other-movement": {
+          "natural": 32,
+          "decisions": {
+            "outsideOrUnsupported": 24,
+            "sample": 1,
+            "stride": 7
+          },
+          "outsideAxes": {
+            "y": 24
+          },
+          "callers": {
+            "0x64e61": 32
+          },
+          "referenceOriginBounds": {
+            "min": [
+              -301.8620300292969,
+              -441.4214172363281,
+              -119.96875
+            ],
+            "max": [
+              -120.17940521240234,
+              -132.13461303710938,
+              -119.96875
+            ]
+          },
+          "extents": {
+            "(16.0, 16.0, 35.5)": 32
+          },
+          "originalHits": 0,
+          "originalOverlap": 0,
+          "examples": [
+            {
+              "seq": 8469,
+              "line": 8470,
+              "cmd": 6027,
+              "tick": 6057,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -230.45079040527344,
+                -441.4214172363281,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -230.45079040527344,
+                  -441.4214172363281,
+                  -119.96875
+                ],
+                "end": [
+                  -230.45079040527344,
+                  -441.4214172363281,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "sample"
+            },
+            {
+              "seq": 8500,
+              "line": 8501,
+              "cmd": 6028,
+              "tick": 6058,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -230.01808166503906,
+                -438.9591369628906,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -230.01808166503906,
+                  -438.9591369628906,
+                  -119.96875
+                ],
+                "end": [
+                  -230.01808166503906,
+                  -438.9591369628906,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "stride"
+            },
+            {
+              "seq": 8531,
+              "line": 8532,
+              "cmd": 6029,
+              "tick": 6059,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -229.58575439453125,
+                -436.4967956542969,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -229.58575439453125,
+                  -436.4967956542969,
+                  -119.96875
+                ],
+                "end": [
+                  -229.58575439453125,
+                  -436.4967956542969,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "stride"
+            },
+            {
+              "seq": 8563,
+              "line": 8564,
+              "cmd": 6030,
+              "tick": 6060,
+              "domain": 2,
+              "callerRva": "0x64e61",
+              "start": [
+                -229.15451049804688,
+                -434.0342712402344,
+                -84.46875
+              ],
+              "delta": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset": [
+                -0.0,
+                -0.0,
+                -35.5
+              ],
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x2014a0b",
+              "trace": {
+                "start": [
+                  -229.15451049804688,
+                  -434.0342712402344,
+                  -119.96875
+                ],
+                "end": [
+                  -229.15451049804688,
+                  -434.0342712402344,
+                  -119.96875
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "distance": 0.0,
+                "fraction": 1.0,
+                "contents": 0,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              },
+              "exclusion": [],
+              "selection": "stride"
+            }
+          ],
+          "sampledCallers": {
+            "0x64e61": 1
+          }
+        }
+      },
+      "differences": [
+        {
+          "sidecarLine": 506,
+          "seq": 17528,
+          "cmd": 6277,
+          "tick": 6307,
+          "domain": 1,
+          "role": "aux-hull",
+          "fields": [
+            "contents"
+          ],
+          "selected": 17,
+          "original": {
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "end": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance": 241.0,
+            "fraction": 0.0,
+            "contents": 134217729,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "disp": 0,
+            "surfaceProps": "0000",
+            "surfaceFlags": "0008"
+          },
+          "world": {
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "end": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance": 241.0,
+            "fraction": 0.0,
+            "contents": 134217729,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "disp": 0,
+            "surfaceProps": "0000",
+            "surfaceFlags": "0008"
+          },
+          "nearest": {
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "end": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "normal": [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            "distance": 257.03125,
+            "fraction": 0.0,
+            "contents": 134283264,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "disp": 0,
+            "surfaceProps": "0000",
+            "surfaceFlags": "0000"
+          },
+          "ray": {
+            "seq": 17528,
+            "line": 17529,
+            "cmd": 6277,
+            "tick": 6307,
+            "domain": 1,
+            "callerRva": "0xf5777",
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -66.46875
+            ],
+            "delta": [
+              0.9298095703125,
+              -6.825836181640625,
+              0.0
+            ],
+            "offset": [
+              -0.0,
+              -0.0,
+              -35.5
+            ],
+            "extents": [
+              16.0,
+              16.0,
+              35.5
+            ],
+            "mask": "0x2014a0b",
+            "trace": {
+              "start": [
+                -257.03125,
+                -376.0148620605469,
+                -101.96875
+              ],
+              "end": [
+                -257.03125,
+                -376.0148620605469,
+                -101.96875
+              ],
+              "normal": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "distance": 241.0,
+              "fraction": 0.0,
+              "contents": 134217729,
+              "allsolid": false,
+              "startsolid": false,
+              "left": 0.0,
+              "disp": 0,
+              "surfaceProps": "0000",
+              "surfaceFlags": "0008"
+            }
+          },
+          "chain": [
+            {
+              "seq": 17517,
+              "kind": "command"
+            },
+            {
+              "seq": 17518,
+              "kind": "process-movement"
+            },
+            {
+              "seq": 17519,
+              "kind": "player-move"
+            },
+            {
+              "seq": 17523,
+              "kind": "full-walk-move"
+            },
+            {
+              "seq": 17524,
+              "kind": "walk-move"
+            }
+          ],
+          "hitModels": [
+            {
+              "brush": 131,
+              "trace": {
+                "start": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "end": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "normal": [
+                  -1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distance": 257.03125,
+                "fraction": 5.407691006098503e-08,
+                "contents": 134217729,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              }
+            },
+            {
+              "brush": 17,
+              "trace": {
+                "start": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "end": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "normal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distance": 257.03125,
+                "fraction": 0.0,
+                "contents": 134283264,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              }
+            },
+            {
+              "brush": 117,
+              "trace": {
+                "start": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "end": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "normal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distance": 257.03125,
+                "fraction": 0.0,
+                "contents": 134217729,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              }
+            }
+          ]
+        },
+        {
+          "sidecarLine": 507,
+          "seq": 17547,
+          "cmd": 6277,
+          "tick": 6307,
+          "domain": 2,
+          "role": "aux-hull",
+          "fields": [
+            "contents"
+          ],
+          "selected": 17,
+          "original": {
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "end": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance": 241.0,
+            "fraction": 0.0,
+            "contents": 134217729,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "disp": 0,
+            "surfaceProps": "0000",
+            "surfaceFlags": "0008"
+          },
+          "world": {
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "end": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance": 241.0,
+            "fraction": 0.0,
+            "contents": 134217729,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "disp": 0,
+            "surfaceProps": "0000",
+            "surfaceFlags": "0008"
+          },
+          "nearest": {
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "end": [
+              -257.03125,
+              -376.0148620605469,
+              -101.96875
+            ],
+            "normal": [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            "distance": 257.03125,
+            "fraction": 0.0,
+            "contents": 134283264,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "disp": 0,
+            "surfaceProps": "0000",
+            "surfaceFlags": "0000"
+          },
+          "ray": {
+            "seq": 17547,
+            "line": 17548,
+            "cmd": 6277,
+            "tick": 6307,
+            "domain": 2,
+            "callerRva": "0xff507",
+            "start": [
+              -257.03125,
+              -376.0148620605469,
+              -66.46875
+            ],
+            "delta": [
+              0.9298095703125,
+              -6.825836181640625,
+              0.0
+            ],
+            "offset": [
+              -0.0,
+              -0.0,
+              -35.5
+            ],
+            "extents": [
+              16.0,
+              16.0,
+              35.5
+            ],
+            "mask": "0x2014a0b",
+            "trace": {
+              "start": [
+                -257.03125,
+                -376.0148620605469,
+                -101.96875
+              ],
+              "end": [
+                -257.03125,
+                -376.0148620605469,
+                -101.96875
+              ],
+              "normal": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "distance": 241.0,
+              "fraction": 0.0,
+              "contents": 134217729,
+              "allsolid": false,
+              "startsolid": false,
+              "left": 0.0,
+              "disp": 0,
+              "surfaceProps": "0000",
+              "surfaceFlags": "0008"
+            }
+          },
+          "chain": [
+            {
+              "seq": 17536,
+              "kind": "command"
+            },
+            {
+              "seq": 17538,
+              "kind": "process-movement"
+            },
+            {
+              "seq": 17539,
+              "kind": "player-move"
+            },
+            {
+              "seq": 17542,
+              "kind": "full-walk-move"
+            },
+            {
+              "seq": 17543,
+              "kind": "walk-move"
+            }
+          ],
+          "hitModels": [
+            {
+              "brush": 131,
+              "trace": {
+                "start": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "end": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "normal": [
+                  -1.0,
+                  0.0,
+                  -0.0
+                ],
+                "distance": 257.03125,
+                "fraction": 5.407691006098503e-08,
+                "contents": 134217729,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              }
+            },
+            {
+              "brush": 17,
+              "trace": {
+                "start": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "end": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "normal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distance": 257.03125,
+                "fraction": 0.0,
+                "contents": 134283264,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              }
+            },
+            {
+              "brush": 117,
+              "trace": {
+                "start": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "end": [
+                  -257.03125,
+                  -376.0148620605469,
+                  -101.96875
+                ],
+                "normal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "distance": 257.03125,
+                "fraction": 0.0,
+                "contents": 134217729,
+                "allsolid": false,
+                "startsolid": false,
+                "left": 0.0,
+                "disp": 0,
+                "surfaceProps": "0000",
+                "surfaceFlags": "0000"
+              }
+            }
+          ]
+        }
+      ],
+      "modelIds": [
+        0,
+        17,
+        48,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        123,
+        131
+      ],
+      "nativeModelQueries": 6232,
+      "comparisonMicroseconds": {
+        "n": 527,
+        "min": 9.4,
+        "median": 16.2,
+        "p95": 21.8,
+        "p99": 59.9,
+        "max": 172.2,
+        "mean": 17.39715370018975
+      },
+      "masks": {
+        "0x200420b": 92,
+        "0x2014a0b": 435
+      },
+      "sampleExtents": {
+        "(16.0, 16.0, 25.5)": 90,
+        "(16.0, 16.0, 27.5)": 145,
+        "(16.0, 16.0, 33.5)": 18,
+        "(16.0, 16.0, 35.5)": 274
+      },
+      "comparisonDetails": {
+        "originalWorldTrace84Exact": 527,
+        "worldHits": 296,
+        "localHits": 296,
+        "worldNormals": {
+          "(-1.0, 0.0, 0.0)": 6,
+          "(0.0, -0.4472135901451111, 0.8944271802902222)": 54,
+          "(0.0, 0.0, 1.0)": 232,
+          "(1.0, 0.0, 0.0)": 4
+        },
+        "absoluteDeltas": {
+          "fraction": {
+            "n": 527,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 1.7881393432617188e-07,
+            "p99": 7.152557373046875e-07,
+            "max": 8.791685104370117e-07,
+            "mean": 3.0942511797165227e-08
+          },
+          "left": {
+            "n": 527,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "start": {
+            "n": 527,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "end": {
+            "n": 527,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 1.52587890625e-05,
+            "max": 1.52587890625e-05,
+            "mean": 4.632649430740038e-07
+          },
+          "normal": {
+            "n": 296,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 2.9802322387695312e-08,
+            "p99": 2.9802322387695312e-08,
+            "max": 2.9802322387695312e-08,
+            "mean": 5.436910165322793e-09
+          },
+          "planeDistanceHitOnly": {
+            "n": 296,
+            "min": 0.03125,
+            "median": 0.03125,
+            "p95": 7.1866912841796875,
+            "p99": 16.03125,
+            "max": 16.03125,
+            "mean": 1.877174171241554
+          }
+        },
+        "hitMetadataDifferent": {
+          "distance": 296,
+          "surfaceProps": 230,
+          "surfaceFlags": 296
+        },
+        "nearestTies": [
+          {
+            "seq": 17528,
+            "brushes": [
+              17,
+              117
+            ],
+            "contents": [
+              "0x8010000",
+              "0x8000001"
+            ]
+          },
+          {
+            "seq": 17547,
+            "brushes": [
+              17,
+              117
+            ],
+            "contents": [
+              "0x8010000",
+              "0x8000001"
+            ]
+          }
+        ],
+        "rawPointerIdentityNotEquivalence": true
+      }
+    }
+  ],
+  "frozenCandidate": {
+    "build": "pe-6ADB7B95",
+    "branch": "codex/portal-official-mechanism",
+    "head": "bd6ae1b264807c3c0f820678dc6620caa3bdd53c",
+    "bspBranch": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+    "manifestSha256": "0981d2006b9df7d0170693b5caabd4d6676ab7a1fc6656c3820a9aa504052266",
+    "inputsChecked": 313,
+    "mismatches": []
+  },
+  "totals": {
+    "captures": 3,
+    "samples": 832,
+    "movementEvents": 58614,
+    "naturalMovementQueries": 19672,
+    "nativeModelQueries": 8357,
+    "created": 26,
+    "destroyed": 26,
+    "differences": 2,
+    "originalWorldTrace84Exact": 832,
+    "processPairs": 2353,
+    "processOriginVelocityDifferences": 0,
+    "replacementApproved": false,
+    "roles": {
+      "bbox": {
+        "natural": 7268,
+        "sampled": 280
+      },
+      "aux-hull": {
+        "natural": 10768,
+        "sampled": 504
+      },
+      "ground-quadrants": {
+        "natural": 856,
+        "sampled": 0
+      },
+      "position-test": {
+        "natural": 89,
+        "sampled": 46
+      },
+      "other-movement": {
+        "natural": 691,
+        "sampled": 2
+      }
+    }
+  }
+}

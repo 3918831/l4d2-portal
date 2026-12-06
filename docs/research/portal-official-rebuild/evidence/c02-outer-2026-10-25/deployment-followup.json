@@ -1,0 +1,141 @@
+{
+  "schema": "c02-rea-deployment-followup-1",
+  "checkedAt": "2026-10-25 04:17:48 UTC",
+  "open": false,
+  "cleanup_pending": false,
+  "identity": {
+    "package": {
+      "name": "rea-agents",
+      "version": "6.7.0",
+      "root_path": "C:\\Users\\Administration\\AppData\\Roaming\\npm\\node_modules\\rea-agents",
+      "build_commit": null
+    },
+    "server": {
+      "name": "rea",
+      "version": "6.7.0",
+      "started_at": "2026-10-24T14:04:48.083Z",
+      "command_path": "C:\\Users\\Administration\\AppData\\Roaming\\npm\\node_modules\\rea-agents\\scripts\\rea.mjs"
+    },
+    "sdk": {
+      "server": "2.3.1",
+      "client_test": "2.3.1",
+      "core": "2.3.1"
+    },
+    "negotiated_protocol_version": "2025-06-18",
+    "client": {
+      "name": "codex-mcp-client",
+      "version": "0.163.0-alpha.11.2"
+    },
+    "skill": {
+      "name": "reverse-engineer-anything",
+      "expected_version": "42"
+    },
+    "catalog": {
+      "counts": {
+        "cli_commands": 153,
+        "mcp_tools": 207,
+        "mcp_prompts": 6
+      },
+      "digests": {
+        "tools_sha256": "af39310c9591bb981893ec0d2188b1bcf6e9cc8ba3ac513d5bbefc8ddcb85639",
+        "prompts_sha256": "7152916ab48bd2a9677a5ad9cdbde0a51dc53c113934952ad096e93f5f18aa7e",
+        "combined_sha256": "96d8f6e6ea1b1ba13557216624a3461c738729d53c79b4b0100d1f3a3a32441c"
+      }
+    },
+    "protocol_features": {
+      "progress": true,
+      "cancellation": true,
+      "elicitation": false
+    },
+    "alignment": {
+      "state": "aligned",
+      "reasons": [],
+      "remediation": null
+    }
+  },
+  "ghidraAvailability": {
+    "status": "available",
+    "code": null,
+    "reason": null,
+    "diagnostics": {
+      "install_dir": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC",
+      "analyze_headless_path": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC\\support\\analyzeHeadless.bat",
+      "native_decompiler_path": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC\\Ghidra\\Features\\Decompiler\\os\\win_x86_64\\decompile.exe",
+      "application_properties_path": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC\\Ghidra\\application.properties",
+      "provider_version": "12.1.4",
+      "java_command": "C:\\Program Files\\Java\\jdk-21.0.12.1\\bin\\java.exe",
+      "java_home": "C:\\Program Files\\Java\\jdk-21.0.12.1",
+      "java_version": "21.0.12.1",
+      "java_vm_name": "Java HotSpot(TM) 64-Bit Server VM",
+      "java_os_arch": "amd64",
+      "java_os_name": "Windows 11",
+      "platform": "win32",
+      "architecture": "x64",
+      "checks": [
+        {
+          "name": "configuration",
+          "ok": true,
+          "code": null,
+          "detail": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC"
+        },
+        {
+          "name": "platform",
+          "ok": true,
+          "code": null,
+          "detail": "win32"
+        },
+        {
+          "name": "architecture",
+          "ok": true,
+          "code": null,
+          "detail": "x64"
+        },
+        {
+          "name": "installation",
+          "ok": true,
+          "code": null,
+          "detail": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC\\Ghidra\\application.properties"
+        },
+        {
+          "name": "version",
+          "ok": true,
+          "code": null,
+          "detail": "12.1.4"
+        },
+        {
+          "name": "headless",
+          "ok": true,
+          "code": null,
+          "detail": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC\\support\\analyzeHeadless.bat"
+        },
+        {
+          "name": "native_decompiler",
+          "ok": true,
+          "code": null,
+          "detail": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC\\Ghidra\\Features\\Decompiler\\os\\win_x86_64\\decompile.exe reports pe x86_64, which matches win32/x64"
+        },
+        {
+          "name": "java",
+          "ok": true,
+          "code": null,
+          "detail": "21.0.12.1; 64-bit; JDK; C:\\Program Files\\Java\\jdk-21.0.12.1; accepted a 64-bit full JDK 21 or newer"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+    "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+    "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+    "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>."
+  ],
+  "previousClientError": {
+    "code": "provider_timeout",
+    "category": "timeout",
+    "timeout_ms": 900000,
+    "failure_kind": "timeout",
+    "failure_message": "Ghidra startup deadline elapsed",
+    "output_incomplete": true
+  },
+  "interpretation": "Prerequisites and registration pass; client auto-analysis timeout is not established as a missing deployment dependency. Specific bottleneck not proven; no configuration changed."
+}

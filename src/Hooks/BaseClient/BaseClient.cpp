@@ -1,4 +1,6 @@
 ﻿#include <memory>
+#include "../../Portal/PortalMovementProbe.h"
+#include <intrin.h>
 #include <cassert>
 #include "BaseClient.h"
 // #include "../ModelRender/ModelRender.h"
@@ -117,6 +119,7 @@ void __fastcall BaseClient::LevelInitPostEntity::Detour(void* ecx, void* edx)
 
 void __fastcall BaseClient::LevelShutdown::Detour(void* ecx, void* edx)
 {
+	PortalMovementProbe::LevelShutdown();
 	PortalPhysicsProbe::LevelShutdown();
 	U::LogInfo("LevelShutdown: Cleaning up portal system...\n");
 
@@ -141,7 +144,7 @@ void __fastcall BaseClient::LevelShutdown::Detour(void* ecx, void* edx)
 void __fastcall BaseClient::FrameStageNotify::Detour(void* ecx, void* edx, ClientFrameStage_t curStage)
 {
 	Table.Original<FN>(Index)(ecx, edx, curStage);
-	if (curStage == FRAME_START) PortalPhysicsProbe::Frame();
+	if (curStage == FRAME_START) { PortalPhysicsProbe::Frame(); PortalMovementProbe::Frame(); }
 }
 
 //void __fastcall BaseClient::RenderView::Detour(void* ecx, void* edx, CViewSetup& setup, int nClearFlags, int whatToDraw)

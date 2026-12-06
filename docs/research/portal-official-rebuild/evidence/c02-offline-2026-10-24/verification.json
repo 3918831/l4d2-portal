@@ -1,0 +1,38 @@
+{
+  "branch": "codex/portal-official-mechanism",
+  "head": "bd6ae1b264807c3c0f820678dc6620caa3bdd53c",
+  "bsp": "f32267b7a16ce56b4505305fb97f44d4b25584e9",
+  "frozenInputs": 314,
+  "frozenMismatches": [],
+  "nativeByteExact": true,
+  "nativeQueries": 6546,
+  "nativeModels": 19,
+  "localReportLinks": 28,
+  "pythonExit": 0,
+  "sourceHashes": [
+    {
+      "path": "tools/portal_c02_replay.py",
+      "sha256": "cea39094896352a4d1842cc8f3a85c064e161af90f58be5d4e88e2232bd625c7"
+    },
+    {
+      "path": "tools/portal_trace_contract.py",
+      "sha256": "0efdbfc4cc407e653a46e24a97c5bedb0b0471c50bc08a879d34847dd7c51ec4"
+    },
+    {
+      "path": "tests/test_portal_c02_replay.py",
+      "sha256": "9f2a3352a68ecb5b86219e04d73ab7a222e30e20016ce6803097f6d3d0a4fbb3"
+    },
+    {
+      "path": "tests/test_portal_trace_contract.py",
+      "sha256": "9806541c7dbfca38e0562f3b539bbc69533eb88ce7c8a4e164d217f7dfef3dfa"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/collect_c02_offline_results.py",
+      "sha256": "8347ff1ca9f636080af151fcbbeb9a9f5140ea23c5b7ef5227d611b1775055a6"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/verify_c02_offline_assets.py",
+      "sha256": "0f007f8102d62ecf9eae2e62e5c205f833b816a22d067585a4557883b7afdbbe"
+    }
+  ]
+}

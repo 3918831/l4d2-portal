@@ -1,0 +1,22 @@
+{
+  "exe": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\artifacts\\c02-group-shadow-2026-10-25\\evidence\\native02\\PortalGroupNativeTests.exe",
+  "gameAttached": false,
+  "nativeExit": 0,
+  "utc": "2026-10-24T17:39:08.1015788Z",
+  "nativeSha256": "37b9d013fd84f62594207868673c57be921fb55282d7802aef59be3d0bef74b8",
+  "exeSha256": "0ca1c9a0e01a947de3ce6e1649f1dc52d1cf655ca10904be687a1364bfac9d6c",
+  "modules": [
+    {
+      "sha256": "b8455bc87953bccbcb83e84e6226412f73f4b570a00ae7d6a9eec0b1162dbae6",
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\tier0.dll"
+    },
+    {
+      "sha256": "c61c2bcf4f3d66187d5950ffb188221442799c6cc6a677c0f7e0ab71de759904",
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vstdlib.dll"
+    },
+    {
+      "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll"
+    }
+  ]
+}

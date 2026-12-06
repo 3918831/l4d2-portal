@@ -1,0 +1,50 @@
+[
+  {
+    "tool": "open_binary",
+    "args": {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+      "provider_id": "ghidra"
+    },
+    "label": "00-open"
+  },
+  {
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x10081af0"
+    },
+    "label": "1-0x10081af0"
+  },
+  {
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x10081be0"
+    },
+    "label": "2-0x10081be0"
+  },
+  {
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x100c08a0"
+    },
+    "label": "3-0x100c08a0"
+  },
+  {
+    "tool": "analyze_function",
+    "args": {
+      "procedure": "0x100c10a0"
+    },
+    "label": "4-0x100c10a0"
+  },
+  {
+    "tool": "export_evidence_bundle",
+    "args": {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-groups-2026-10-24\\rea-seeded\\evidence.json"
+    },
+    "label": "90-export"
+  },
+  {
+    "tool": "close_binary",
+    "args": {},
+    "label": "91-close"
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-21",
+  "scope": "Current chat REA MCP deployment and read-only native analysis verification",
+  "package": {
+    "name": "rea-agents",
+    "version": "6.7.0",
+    "root_path": "C:\\Users\\Administration\\AppData\\Roaming\\npm\\node_modules\\rea-agents",
+    "build_commit": null
+  },
+  "server": {
+    "name": "rea",
+    "version": "6.7.0",
+    "started_at": "2026-10-21T14:09:19.408Z",
+    "command_path": "C:\\Users\\Administration\\AppData\\Roaming\\npm\\node_modules\\rea-agents\\scripts\\rea.mjs"
+  },
+  "skill": {
+    "name": "reverse-engineer-anything",
+    "expected_version": "42"
+  },
+  "catalog_counts": {
+    "cli_commands": 153,
+    "mcp_tools": 207,
+    "mcp_prompts": 6
+  },
+  "final_alignment": {
+    "state": "aligned",
+    "reasons": [],
+    "remediation": null
+  },
+  "provider": {
+    "id": "ghidra",
+    "version": "12.1.4",
+    "java_version": "21.0.12.1"
+  },
+  "target_sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+  "analysis_profile_digest": "e4be421d1cb130970e81b108d97068b73c12565909b409a13178a5c07539573b",
+  "evidence": [
+    {
+      "operation": "analyze_function",
+      "selector": "0x102ffe50",
+      "id": "ev_2d7a2506b1a2e287fb6f8cded4010005bfb4666b3e4d060cf2284f5059c33cd6"
+    },
+    {
+      "operation": "read_bytes",
+      "selector": "0x10697af4",
+      "id": "ev_2ffc364a4d2ca719882fede8d8903cb2ad8d028becbc58e00766d122eea5e00e"
+    },
+    {
+      "operation": "xrefs",
+      "selector": "0x1084de6c",
+      "id": "ev_fd628eaad9162cb3f0bb6d5b730df9e22b3f6b57b1cce84cc06724f8d635c877"
+    },
+    {
+      "operation": "procedure_pseudo_code",
+      "selector": "0x10241180",
+      "id": "ev_d958017815d252db8d279364dabc9584e69e7999f8d9c26fd1346610c1cdbbe3"
+    }
+  ],
+  "closed": {
+    "open": false,
+    "cleanup_pending": false
+  },
+  "archive": {
+    "records": 4,
+    "path": "current-session-evidence.json",
+    "bytes": 65892,
+    "recovery": "Initial export failed because its parent directory did not exist. close_binary successfully saved a snapshot with all four records. Recovered its evidence_bundle unchanged, validated with import_evidence_bundle (imported=4), then re-exported canonically."
+  },
+  "limits": [
+    "No target execution, game attach, DLL deployment, CVar mutation or product-source change.",
+    "Windows Ghidra P0 annotation/database mutation unavailable.",
+    "IDA MCP adapter not configured; this does not establish IDA installation absence.",
+    "Default-profile analysis without C04-specific seeds; this test does not verify all known C04 entries.",
+    "Virtual call at 0x102ffe6c unresolved; decompiled signature is not proven ABI.",
+    "Ghidra PDB load state unknown; no proof of original names/types.",
+    "Only selected static operations and session lifecycle were verified; runtime/debugger routes and remaining capabilities were not individually tested."
+  ]
+}

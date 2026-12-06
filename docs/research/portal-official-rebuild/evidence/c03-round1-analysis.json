@@ -1,0 +1,1429 @@
+{
+  "inputDirectory": "TestLog/官方原理复刻测试/C03/1",
+  "parserSha256": "192567db68824aefbfc1378d9246a7f13df9eefdc8929a1b588168be8137a9e1",
+  "inputs": [
+    {
+      "file": "portal_l4d2_traversal.log",
+      "bytes": 578950,
+      "sha256": "caedb22ff93e356f1e916af4d4bc834229aa03b4739b25154b7703dc507d26b4"
+    },
+    {
+      "file": "portal_movement_probe_20261021_173124_38432_1.jsonl",
+      "bytes": 7117791,
+      "sha256": "27c5542ffa7c08b7afc8a96a9e51c8a8bfb3e1e39faa6b299ac1676be6b4bc13"
+    },
+    {
+      "file": "portal_movement_probe_20261021_173201_38432_2.jsonl",
+      "bytes": 7730960,
+      "sha256": "c7d195313b4aa4b64f2ef2d3d322587e6ce7f64dac24315449ed7879c65ec678"
+    }
+  ],
+  "timeline": [
+    {
+      "line": 232,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-phase1 enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 233,
+      "text": "[Portal of L4D2] [PortalBsp][Phase1Status] reason=console-status enabled=false carvingActive=false pairResolved=false queryReady=false generation=4 modified=0 clearanceMode=ExactTransform placementFloorSnap=true placementFloorSnapHalfHeight=54.000 placementFloorSnapHalfHeightSource=portal-sdk-2013-provisional placementFloorSnapMaxDistance=30.000 nearClipFix=true exactExitVisualGuard=false entryCameraHandoff=true eyeHistory=true shadowPredictor=true shadowReleaseTail=true projectedHistoryRebase=true projectedHistoryRebaseScope=projected-commit-render-eye-history-only shadowPredictorScope=render-eye-only shadowPredictorHorizon=one-runtime-tick liveMovementMutation=false serverCommandAngleFix=true transactionDiagnostics=true predictionDiagnosticWindow=commit-plus-1 groundLiveCommit=true groundLiveCommitScope=ground-only-observed-crossing remoteView=OfficialExactCameraClipMinus0.5 nearPlaneRenderFix=OfficialStencilProxyOnly depthFogRepair=deferred blue(resolved=false brush=-1 contents=0x00000000 generation=0) orange(resolved=false brush=-1 contents=0x00000000 generation=0) legacyCollisionBypass=false movementMutation=false controlledNoclip=false teleportPredictionSync=true."
+    },
+    {
+      "line": 236,
+      "text": "[Portal of L4D2] [PortalMovementProbe] active=0 installed=0 pending=0 events=0 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 451,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 452,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started epoch=1 duration=30s capacity=65536 readonly=true serverPlayer=08C251A0 clientPlayer=09A1B7F0 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261021_173124_38432_1.jsonl."
+    },
+    {
+      "line": 673,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261021_173124_38432_1.jsonl events=13234 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 796,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 797,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started epoch=2 duration=30s capacity=65536 readonly=true serverPlayer=08C251A0 clientPlayer=09A1B7F0 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261021_173201_38432_2.jsonl."
+    },
+    {
+      "line": 1059,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261021_173201_38432_2.jsonl events=14278 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 1117,
+      "text": "[Portal of L4D2] [PortalMovementProbe] active=0 installed=1 pending=0 events=14278 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 1174,
+      "text": "[Portal of L4D2] [PortalMovementProbe] idle: no active capture or pending data."
+    }
+  ],
+  "captures": [
+    {
+      "file": "portal_movement_probe_20261021_173124_38432_1.jsonl",
+      "header": {
+        "schema": "c03-movement-1",
+        "epoch": 1,
+        "build": "pe-6AD8E120",
+        "frequency": 10000000,
+        "reason": "console",
+        "serverPlayer": 146952608,
+        "clientPlayer": 161593328,
+        "serverMovement": 2071056088,
+        "clientMovement": 2060598472,
+        "engine": 1480785920,
+        "server": 2062352384,
+        "client": 2052456448,
+        "capacity": 65536,
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2"
+        ],
+        "unverifiedStages": [
+          "client-categorize",
+          "client-try",
+          "client-step",
+          "check-stuck-label"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "events": 13234,
+        "dropped": 0,
+        "contention": 0,
+        "incomplete": 0,
+        "unscopedQueries": 57455
+      },
+      "sampleSpanSeconds": 22.2118166,
+      "recordCount": 13234,
+      "dataQuality": "complete",
+      "issues": [],
+      "parserExitCode": 3,
+      "missingCoverage": [
+        "client:movement-engine-chain"
+      ],
+      "counts": {
+        "server": {
+          "command": 670,
+          "process-movement": 670,
+          "player-move": 670,
+          "categorize": 670,
+          "full-walk-move": 670,
+          "walk-move": 544,
+          "engine-ray": 1227,
+          "player-bbox": 1664,
+          "try-player-move": 126
+        },
+        "client": {
+          "command": 670,
+          "setup-move": 670,
+          "process-movement": 670,
+          "player-move": 670,
+          "full-walk-move": 670,
+          "walk-move": 545,
+          "finish-move": 670,
+          "engine-ray": 95,
+          "player-bbox": 1663
+        }
+      },
+      "sharedCommands": 670,
+      "threads": {
+        "37784": 13234
+      },
+      "unverifiedStages": [
+        "client-categorize",
+        "client-try",
+        "client-step",
+        "check-stuck-label"
+      ],
+      "domains": {
+        "server": {
+          "rootCount": 670,
+          "distinctCommands": 670,
+          "executionsPerCommand": {
+            "1": 670
+          },
+          "commandRange": [
+            1355,
+            2024
+          ],
+          "commandButtons": {
+            "0x0": 153,
+            "0x8": 259,
+            "0x408": 27,
+            "0x400": 8,
+            "0x410": 5,
+            "0x10": 17,
+            "0xc": 136,
+            "0xe": 3,
+            "0xa": 1,
+            "0x210": 2,
+            "0x200": 4,
+            "0x208": 26,
+            "0x20a": 2,
+            "0x40c": 27
+          },
+          "hasBeenPredicted": {
+            "0": 670
+          },
+          "originAfterBounds": {
+            "min": [
+              321.42462158203125,
+              -554.6956176757812,
+              -119.96875
+            ],
+            "max": [
+              612.4327392578125,
+              -142.23614501953125,
+              -16.388439178466797
+            ]
+          },
+          "velocityAfterBounds": {
+            "min": [
+              -179.7793426513672,
+              -219.9966278076172,
+              -284.67327880859375
+            ],
+            "max": [
+              204.6523895263672,
+              220.0002899169922,
+              275.3266906738281
+            ]
+          },
+          "movingCommands": 552,
+          "bboxCount": 1664,
+          "bboxHitCount": 797,
+          "bboxStartsolid": 0,
+          "bboxAllsolid": 0,
+          "bboxMaskCounts": {
+            "0x200420b": 540,
+            "0x2014a0b": 1123,
+            "0x22004a0b": 1
+          },
+          "bboxCollisionGroups": {
+            "8": 1664
+          },
+          "engineCount": 1227,
+          "engineChildOfBBox": 1,
+          "bboxWithEngineChild": 1,
+          "bboxWithoutEngineChild": 1663,
+          "bboxAndEngineTrace84ExactMatches": 1,
+          "engineChains": [
+            {
+              "chain": [
+                "command",
+                "engine-ray"
+              ],
+              "count": 613
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "engine-ray"
+              ],
+              "count": 68
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "engine-ray"
+              ],
+              "count": 545
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "player-bbox",
+                "engine-ray"
+              ],
+              "count": 1
+            }
+          ],
+          "nativeCount": 0,
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 11467,
+                  "line": 11468,
+                  "kind": "command",
+                  "cmd": 1908,
+                  "tick": 1938
+                },
+                {
+                  "seq": 11471,
+                  "line": 11472,
+                  "kind": "process-movement",
+                  "cmd": 1908,
+                  "tick": 1938
+                },
+                {
+                  "seq": 11472,
+                  "line": 11473,
+                  "kind": "player-move",
+                  "cmd": 1908,
+                  "tick": 1938
+                },
+                {
+                  "seq": 11475,
+                  "line": 11476,
+                  "kind": "full-walk-move",
+                  "cmd": 1908,
+                  "tick": 1938
+                },
+                {
+                  "seq": 11480,
+                  "line": 11481,
+                  "kind": "player-bbox",
+                  "cmd": 1908,
+                  "tick": 1938
+                },
+                {
+                  "seq": 11481,
+                  "line": 11482,
+                  "kind": "engine-ray",
+                  "cmd": 1908,
+                  "tick": 1938
+                }
+              ],
+              "trace": {
+                "start": [
+                  372.9860534667969,
+                  -301.61724853515625,
+                  -119.9567642211914
+                ],
+                "end": [
+                  372.03125,
+                  -262.8377380371094,
+                  -119.95674133300781
+                ],
+                "normal": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "fraction": 0.5765594840049744,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 134217729,
+                "entity": 81210624,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                27.5
+              ],
+              "mask": "0x22004a0b"
+            }
+          ]
+        },
+        "client": {
+          "rootCount": 670,
+          "distinctCommands": 670,
+          "executionsPerCommand": {
+            "1": 670
+          },
+          "commandRange": [
+            1355,
+            2024
+          ],
+          "commandButtons": {
+            "0x0": 153,
+            "0x8": 256,
+            "0x408": 27,
+            "0x400": 8,
+            "0x410": 5,
+            "0x10": 17,
+            "0xc": 117,
+            "0xe": 22,
+            "0xa": 4,
+            "0x210": 2,
+            "0x200": 4,
+            "0x208": 20,
+            "0x20a": 8,
+            "0x40c": 20,
+            "0x40e": 7
+          },
+          "hasBeenPredicted": {
+            "0": 670
+          },
+          "originAfterBounds": {
+            "min": [
+              321.42462158203125,
+              -554.6956176757812,
+              -119.96875
+            ],
+            "max": [
+              612.4327392578125,
+              -142.23614501953125,
+              -16.388439178466797
+            ]
+          },
+          "velocityAfterBounds": {
+            "min": [
+              -179.7793426513672,
+              -219.9966278076172,
+              -284.67327880859375
+            ],
+            "max": [
+              204.6523895263672,
+              220.0002899169922,
+              275.3266906738281
+            ]
+          },
+          "movingCommands": 552,
+          "bboxCount": 1663,
+          "bboxHitCount": 797,
+          "bboxStartsolid": 0,
+          "bboxAllsolid": 0,
+          "bboxMaskCounts": {
+            "0x200420b": 540,
+            "0x2014a0b": 1123
+          },
+          "bboxCollisionGroups": {
+            "8": 1663
+          },
+          "engineCount": 95,
+          "engineChildOfBBox": 0,
+          "bboxWithEngineChild": 0,
+          "bboxWithoutEngineChild": 1663,
+          "bboxAndEngineTrace84ExactMatches": 0,
+          "engineChains": [
+            {
+              "chain": [
+                "command",
+                "engine-ray"
+              ],
+              "count": 45
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "engine-ray"
+              ],
+              "count": 45
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "engine-ray"
+              ],
+              "count": 5
+            }
+          ],
+          "nativeCount": 0,
+          "examples": []
+        }
+      },
+      "callers": [
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x12894",
+          "count": 45
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x64e61",
+          "count": 48
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0xff655",
+          "count": 2
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10021b",
+          "count": 427
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10025c",
+          "count": 427
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x1030b1",
+          "count": 144
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x103152",
+          "count": 125
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x104545",
+          "count": 517
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10467b",
+          "count": 23
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x102b4",
+          "count": 140
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x2a7cf9",
+          "count": 539
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 55
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3ee56",
+          "count": 364
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x4a048d",
+          "count": 103
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0xf56e3",
+          "count": 1
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0xf5835",
+          "count": 25
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0x23ae5b",
+          "count": 1
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf661b",
+          "count": 426
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf665c",
+          "count": 426
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7f31",
+          "count": 145
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7fd2",
+          "count": 126
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbb15",
+          "count": 517
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbc4b",
+          "count": 23
+        }
+      ],
+      "officialMechanismValidated": false,
+      "pairComparison": {
+        "movementPairs": 670,
+        "movementMaxDeltas": {
+          "beforeOrigin": 0.0,
+          "beforeVelocity": 0.0,
+          "afterOrigin": 9.634594738795505,
+          "afterVelocity": 275.34461359746615
+        },
+        "movementDifferentCommands": [
+          {
+            "cmd": 1886,
+            "tick": 1916,
+            "serverSeq": 10861,
+            "clientSeq": 10876,
+            "beforeOriginDelta": 0.0,
+            "beforeVelocityDelta": 0.0,
+            "afterOriginDelta": 9.634594738795505,
+            "afterVelocityDelta": 275.34461359746615,
+            "serverAfterOrigin": [
+              372.2528991699219,
+              -271.83990478515625,
+              -110.33472442626953
+            ],
+            "clientAfterOrigin": [
+              372.325439453125,
+              -271.9154357910156,
+              -119.96875
+            ],
+            "serverAfterVelocity": [
+              1.0,
+              -40.60538101196289,
+              275.3266906738281
+            ],
+            "clientAfterVelocity": [
+              3.175964117050171,
+              -42.871395111083984,
+              0.0
+            ],
+            "nextCommandStates": [
+              {
+                "seq": 10889,
+                "domain": "server",
+                "kind": "process-movement",
+                "beforeOrigin": [
+                  372.2528991699219,
+                  -271.83990478515625,
+                  -110.33472442626953
+                ],
+                "afterOrigin": [
+                  372.2862243652344,
+                  -273.19342041015625,
+                  -101.60160827636719
+                ],
+                "beforeVelocity": [
+                  1.0,
+                  -40.60538101196289,
+                  275.3266906738281
+                ],
+                "afterVelocity": [
+                  1.0,
+                  -40.60538101196289,
+                  248.66001892089844
+                ]
+              },
+              {
+                "seq": 10903,
+                "domain": "client",
+                "kind": "setup-move",
+                "beforeOrigin": [
+                  372.325439453125,
+                  -271.9154357910156,
+                  -119.96875
+                ],
+                "afterOrigin": [
+                  372.2528991699219,
+                  -271.83990478515625,
+                  -110.33472442626953
+                ],
+                "beforeVelocity": [
+                  3.175964117050171,
+                  -42.871395111083984,
+                  0.0
+                ],
+                "afterVelocity": [
+                  1.0,
+                  -40.60538101196289,
+                  275.3266906738281
+                ]
+              },
+              {
+                "seq": 10904,
+                "domain": "client",
+                "kind": "process-movement",
+                "beforeOrigin": [
+                  372.2528991699219,
+                  -271.83990478515625,
+                  -110.33472442626953
+                ],
+                "afterOrigin": [
+                  372.2862243652344,
+                  -273.19342041015625,
+                  -101.60160827636719
+                ],
+                "beforeVelocity": [
+                  1.0,
+                  -40.60538101196289,
+                  275.3266906738281
+                ],
+                "afterVelocity": [
+                  1.0,
+                  -40.60538101196289,
+                  248.66001892089844
+                ]
+              }
+            ]
+          }
+        ],
+        "commandButtonDifferences": [
+          {
+            "server": "0xc",
+            "client": "0xe",
+            "count": 19
+          },
+          {
+            "server": "0x8",
+            "client": "0xa",
+            "count": 3
+          },
+          {
+            "server": "0x208",
+            "client": "0x20a",
+            "count": 6
+          },
+          {
+            "server": "0x40c",
+            "client": "0x40e",
+            "count": 7
+          }
+        ],
+        "otherCommandPayloadDifferentCommands": [],
+        "bboxOrderedPairs": 1659,
+        "bboxCountDifferentCommands": [
+          {
+            "cmd": 1908,
+            "tick": 1938,
+            "server": 5,
+            "client": 4
+          }
+        ],
+        "bboxInputDifferentPairs": [
+          {
+            "cmd": 1886,
+            "index": 1,
+            "serverSeq": 10868,
+            "clientSeq": 10881
+          },
+          {
+            "cmd": 1886,
+            "index": 2,
+            "serverSeq": 10869,
+            "clientSeq": 10882
+          }
+        ],
+        "bboxOutputDifferentPairs": [
+          {
+            "cmd": 1886,
+            "index": 1,
+            "serverSeq": 10868,
+            "clientSeq": 10881
+          },
+          {
+            "cmd": 1886,
+            "index": 2,
+            "serverSeq": 10869,
+            "clientSeq": 10882
+          }
+        ],
+        "bboxComparisonScope": "Within same command/tick and equal-count BBox list, pair in invocation order; compare inputs and geometric trace words, not cross-domain pointers. Not all future query roles proven equivalent."
+      }
+    },
+    {
+      "file": "portal_movement_probe_20261021_173201_38432_2.jsonl",
+      "header": {
+        "schema": "c03-movement-1",
+        "epoch": 2,
+        "build": "pe-6AD8E120",
+        "frequency": 10000000,
+        "reason": "console",
+        "serverPlayer": 146952608,
+        "clientPlayer": 161593328,
+        "serverMovement": 2071056088,
+        "clientMovement": 2060598472,
+        "engine": 1480785920,
+        "server": 2062352384,
+        "client": 2052456448,
+        "capacity": 65536,
+        "moduleSha": [
+          "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+          "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+          "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2"
+        ],
+        "unverifiedStages": [
+          "client-categorize",
+          "client-try",
+          "client-step",
+          "check-stuck-label"
+        ]
+      },
+      "footer": {
+        "complete": true,
+        "events": 14278,
+        "dropped": 0,
+        "contention": 0,
+        "incomplete": 0,
+        "unscopedQueries": 63046
+      },
+      "sampleSpanSeconds": 23.9667622,
+      "recordCount": 14278,
+      "dataQuality": "complete",
+      "issues": [],
+      "parserExitCode": 0,
+      "missingCoverage": [],
+      "counts": {
+        "server": {
+          "command": 720,
+          "process-movement": 720,
+          "player-move": 720,
+          "categorize": 720,
+          "full-walk-move": 720,
+          "walk-move": 614,
+          "engine-ray": 1122,
+          "player-bbox": 1890,
+          "try-player-move": 106
+        },
+        "client": {
+          "command": 720,
+          "setup-move": 720,
+          "process-movement": 720,
+          "player-move": 720,
+          "full-walk-move": 720,
+          "walk-move": 614,
+          "finish-move": 720,
+          "engine-ray": 122,
+          "player-bbox": 1890
+        }
+      },
+      "sharedCommands": 720,
+      "threads": {
+        "37784": 14278
+      },
+      "unverifiedStages": [
+        "client-categorize",
+        "client-try",
+        "client-step",
+        "check-stuck-label"
+      ],
+      "domains": {
+        "server": {
+          "rootCount": 720,
+          "distinctCommands": 720,
+          "executionsPerCommand": {
+            "1": 720
+          },
+          "commandRange": [
+            2468,
+            3187
+          ],
+          "commandButtons": {
+            "0x0": 124,
+            "0x8": 398,
+            "0x208": 22,
+            "0x408": 84,
+            "0x400": 2,
+            "0x410": 5,
+            "0x10": 1,
+            "0x210": 5,
+            "0x200": 14,
+            "0x40a": 1,
+            "0xc": 61,
+            "0xa": 2,
+            "0x20a": 1
+          },
+          "hasBeenPredicted": {
+            "0": 720
+          },
+          "originAfterBounds": {
+            "min": [
+              -322.3476257324219,
+              -856.96875,
+              -119.96875
+            ],
+            "max": [
+              882.96875,
+              -14.56578540802002,
+              8.03125
+            ]
+          },
+          "velocityAfterBounds": {
+            "min": [
+              -219.99891662597656,
+              -219.62217712402344,
+              -440.0000915527344
+            ],
+            "max": [
+              219.60203552246094,
+              219.9998321533203,
+              223.13327026367188
+            ]
+          },
+          "movingCommands": 603,
+          "bboxCount": 1890,
+          "bboxHitCount": 993,
+          "bboxStartsolid": 0,
+          "bboxAllsolid": 0,
+          "bboxMaskCounts": {
+            "0x200420b": 627,
+            "0x2014a0b": 1247,
+            "0x22004a0b": 16
+          },
+          "bboxCollisionGroups": {
+            "8": 1890
+          },
+          "engineCount": 1122,
+          "engineChildOfBBox": 14,
+          "bboxWithEngineChild": 14,
+          "bboxWithoutEngineChild": 1876,
+          "bboxAndEngineTrace84ExactMatches": 14,
+          "engineChains": [
+            {
+              "chain": [
+                "command",
+                "engine-ray"
+              ],
+              "count": 576
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "engine-ray"
+              ],
+              "count": 80
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "engine-ray"
+              ],
+              "count": 452
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "player-bbox",
+                "engine-ray"
+              ],
+              "count": 14
+            }
+          ],
+          "nativeCount": 0,
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 8886,
+                  "line": 8887,
+                  "kind": "command",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8890,
+                  "line": 8891,
+                  "kind": "process-movement",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8891,
+                  "line": 8892,
+                  "kind": "player-move",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8894,
+                  "line": 8895,
+                  "kind": "full-walk-move",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8898,
+                  "line": 8899,
+                  "kind": "player-bbox",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8899,
+                  "line": 8900,
+                  "kind": "engine-ray",
+                  "cmd": 2915,
+                  "tick": 2945
+                }
+              ],
+              "trace": {
+                "start": [
+                  262.4717712402344,
+                  -101.26850128173828,
+                  5.364582061767578
+                ],
+                "end": [
+                  275.96875,
+                  -110.92145538330078,
+                  6.653407096862793
+                ],
+                "normal": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "fraction": 0.48330917954444885,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 1,
+                "entity": 81210624,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x22004a0b"
+            }
+          ]
+        },
+        "client": {
+          "rootCount": 720,
+          "distinctCommands": 720,
+          "executionsPerCommand": {
+            "1": 720
+          },
+          "commandRange": [
+            2468,
+            3187
+          ],
+          "commandButtons": {
+            "0x0": 124,
+            "0x8": 391,
+            "0x208": 20,
+            "0x408": 80,
+            "0x400": 2,
+            "0x410": 5,
+            "0x10": 1,
+            "0x210": 5,
+            "0x200": 14,
+            "0x40a": 5,
+            "0xc": 61,
+            "0xa": 9,
+            "0x20a": 3
+          },
+          "hasBeenPredicted": {
+            "0": 720
+          },
+          "originAfterBounds": {
+            "min": [
+              -322.3476257324219,
+              -856.96875,
+              -119.96875
+            ],
+            "max": [
+              882.96875,
+              -14.56578540802002,
+              8.03125
+            ]
+          },
+          "velocityAfterBounds": {
+            "min": [
+              -219.99891662597656,
+              -219.62217712402344,
+              -440.0000915527344
+            ],
+            "max": [
+              219.60203552246094,
+              219.9998321533203,
+              223.13327026367188
+            ]
+          },
+          "movingCommands": 603,
+          "bboxCount": 1890,
+          "bboxHitCount": 993,
+          "bboxStartsolid": 0,
+          "bboxAllsolid": 0,
+          "bboxMaskCounts": {
+            "0x200420b": 627,
+            "0x2014a0b": 1247,
+            "0x22004a0b": 16
+          },
+          "bboxCollisionGroups": {
+            "8": 1890
+          },
+          "engineCount": 122,
+          "engineChildOfBBox": 14,
+          "bboxWithEngineChild": 14,
+          "bboxWithoutEngineChild": 1876,
+          "bboxAndEngineTrace84ExactMatches": 14,
+          "engineChains": [
+            {
+              "chain": [
+                "command",
+                "engine-ray"
+              ],
+              "count": 48
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "engine-ray"
+              ],
+              "count": 4
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "engine-ray"
+              ],
+              "count": 56
+            },
+            {
+              "chain": [
+                "command",
+                "process-movement",
+                "player-move",
+                "full-walk-move",
+                "player-bbox",
+                "engine-ray"
+              ],
+              "count": 14
+            }
+          ],
+          "nativeCount": 0,
+          "examples": [
+            {
+              "chain": [
+                {
+                  "seq": 8907,
+                  "line": 8908,
+                  "kind": "command",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8909,
+                  "line": 8910,
+                  "kind": "process-movement",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8910,
+                  "line": 8911,
+                  "kind": "player-move",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8912,
+                  "line": 8913,
+                  "kind": "full-walk-move",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8915,
+                  "line": 8916,
+                  "kind": "player-bbox",
+                  "cmd": 2915,
+                  "tick": 2945
+                },
+                {
+                  "seq": 8916,
+                  "line": 8917,
+                  "kind": "engine-ray",
+                  "cmd": 2915,
+                  "tick": 2945
+                }
+              ],
+              "trace": {
+                "start": [
+                  262.4717712402344,
+                  -101.26850128173828,
+                  5.364582061767578
+                ],
+                "end": [
+                  275.96875,
+                  -110.92145538330078,
+                  6.653407096862793
+                ],
+                "normal": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "fraction": 0.48330917954444885,
+                "fractionLeftSolid": 0.0,
+                "allsolid": 0,
+                "startsolid": 0,
+                "contents": 1,
+                "entity": 68634624,
+                "hitbox": 0
+              },
+              "extents": [
+                16.0,
+                16.0,
+                35.5
+              ],
+              "mask": "0x22004a0b"
+            }
+          ]
+        }
+      },
+      "callers": [
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x12894",
+          "count": 48
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0x64e61",
+          "count": 57
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0xff473",
+          "count": 14
+        },
+        {
+          "domain": "client",
+          "kind": "engine-ray",
+          "caller": "client+0xff655",
+          "count": 3
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10021b",
+          "count": 512
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10025c",
+          "count": 512
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x1030b1",
+          "count": 117
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x103152",
+          "count": 106
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x104545",
+          "count": 596
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x10467b",
+          "count": 31
+        },
+        {
+          "domain": "client",
+          "kind": "player-bbox",
+          "caller": "client+0x22b77b",
+          "count": 16
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x102b4",
+          "count": 150
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x2a7cf9",
+          "count": 448
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3d3f1",
+          "count": 63
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x3ee56",
+          "count": 318
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0x4a048d",
+          "count": 102
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0xf56e3",
+          "count": 14
+        },
+        {
+          "domain": "server",
+          "kind": "engine-ray",
+          "caller": "server+0xf5835",
+          "count": 27
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0x23ae5b",
+          "count": 16
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf661b",
+          "count": 512
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf665c",
+          "count": 512
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7f31",
+          "count": 117
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xf7fd2",
+          "count": 106
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbb15",
+          "count": 596
+        },
+        {
+          "domain": "server",
+          "kind": "player-bbox",
+          "caller": "server+0xfbc4b",
+          "count": 31
+        }
+      ],
+      "officialMechanismValidated": false,
+      "pairComparison": {
+        "movementPairs": 720,
+        "movementMaxDeltas": {
+          "beforeOrigin": 0.0,
+          "beforeVelocity": 0.0,
+          "afterOrigin": 0.0,
+          "afterVelocity": 0.0
+        },
+        "movementDifferentCommands": [],
+        "commandButtonDifferences": [
+          {
+            "server": "0x408",
+            "client": "0x40a",
+            "count": 4
+          },
+          {
+            "server": "0x8",
+            "client": "0xa",
+            "count": 7
+          },
+          {
+            "server": "0x208",
+            "client": "0x20a",
+            "count": 2
+          }
+        ],
+        "otherCommandPayloadDifferentCommands": [],
+        "bboxOrderedPairs": 1890,
+        "bboxCountDifferentCommands": [],
+        "bboxInputDifferentPairs": [],
+        "bboxOutputDifferentPairs": [],
+        "bboxComparisonScope": "Within same command/tick and equal-count BBox list, pair in invocation order; compare inputs and geometric trace words, not cross-domain pointers. Not all future query roles proven equivalent."
+      }
+    }
+  ],
+  "totals": {
+    "events": 27512,
+    "sharedCommands": 1390,
+    "domains": {
+      "server": {
+        "rootCount": 1390,
+        "bboxCount": 3554,
+        "bboxHitCount": 1790,
+        "engineCount": 2349,
+        "engineChildOfBBox": 15,
+        "bboxWithoutEngineChild": 3539,
+        "nativeCount": 0
+      },
+      "client": {
+        "rootCount": 1390,
+        "bboxCount": 3553,
+        "bboxHitCount": 1790,
+        "engineCount": 217,
+        "engineChildOfBBox": 14,
+        "bboxWithoutEngineChild": 3539,
+        "nativeCount": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+102d40d0 <.text+0x2d30d0>:
+102d40d0:	55                   	push   ebp
+102d40d1:	8b ec                	mov    ebp,esp
+102d40d3:	56                   	push   esi
+102d40d4:	57                   	push   edi
+102d40d5:	8b 7d 08             	mov    edi,DWORD PTR [ebp+0x8]
+102d40d8:	8b f1                	mov    esi,ecx
+102d40da:	c7 86 08 08 00 00 00 	mov    DWORD PTR [esi+0x808],0x0
+102d40e1:	00 00 00 
+102d40e4:	85 ff                	test   edi,edi
+102d40e6:	74 14                	je     0x102d40fc
+102d40e8:	8b 07                	mov    eax,DWORD PTR [edi]
+102d40ea:	8b 90 68 01 00 00    	mov    edx,DWORD PTR [eax+0x168]
+102d40f0:	8b cf                	mov    ecx,edi
+102d40f2:	ff d2                	call   edx
+102d40f4:	84 c0                	test   al,al
+102d40f6:	74 04                	je     0x102d40fc
+102d40f8:	8b cf                	mov    ecx,edi
+102d40fa:	eb 02                	jmp    0x102d40fe
+102d40fc:	33 c9                	xor    ecx,ecx
+102d40fe:	89 8e 10 08 00 00    	mov    DWORD PTR [esi+0x810],ecx
+102d4104:	e8 a7 f2 02 00       	call   0x103033b0
+102d4109:	89 86 6c 08 00 00    	mov    DWORD PTR [esi+0x86c],eax
+102d410f:	8b 45 0c             	mov    eax,DWORD PTR [ebp+0xc]
+102d4112:	50                   	push   eax
+102d4113:	57                   	push   edi
+102d4114:	8b ce                	mov    ecx,esi
+102d4116:	e8 d5 48 f6 ff       	call   0x102389f0
+102d411b:	5f                   	pop    edi
+102d411c:	5e                   	pop    esi
+102d411d:	5d                   	pop    ebp
+102d411e:	c2 08 00             	ret    0x8
+102d4121:	cc                   	int3
+102d4122:	cc                   	int3
+102d4123:	cc                   	int3
+102d4124:	cc                   	int3
+102d4125:	cc                   	int3
+102d4126:	cc                   	int3
+102d4127:	cc                   	int3
+102d4128:	cc                   	int3
+102d4129:	cc                   	int3
+102d412a:	cc                   	int3
+102d412b:	cc                   	int3
+102d412c:	cc                   	int3
+102d412d:	cc                   	int3
+102d412e:	cc                   	int3
+102d412f:	cc                   	int3

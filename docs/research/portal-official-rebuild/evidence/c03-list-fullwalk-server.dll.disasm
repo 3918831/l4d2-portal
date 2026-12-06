@@ -1,0 +1,448 @@
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+100f9680 <.text+0xf8680>:
+100f9680:	55                   	push   ebp
+100f9681:	8b ec                	mov    ebp,esp
+100f9683:	51                   	push   ecx
+100f9684:	56                   	push   esi
+100f9685:	8b f1                	mov    esi,ecx
+100f9687:	8b 06                	mov    eax,DWORD PTR [esi]
+100f9689:	8b 90 c0 00 00 00    	mov    edx,DWORD PTR [eax+0xc0]
+100f968f:	ff d2                	call   edx
+100f9691:	84 c0                	test   al,al
+100f9693:	75 07                	jne    0x100f969c
+100f9695:	8b ce                	mov    ecx,esi
+100f9697:	e8 e4 fe ff ff       	call   0x100f9580
+100f969c:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f969f:	f3 0f 10 89 14 20 00 	movss  xmm1,DWORD PTR [ecx+0x2014]
+100f96a6:	00 
+100f96a7:	0f 57 c0             	xorps  xmm0,xmm0
+100f96aa:	0f 2e c8             	ucomiss xmm1,xmm0
+100f96ad:	9f                   	lahf
+100f96ae:	f6 c4 44             	test   ah,0x44
+100f96b1:	7b 28                	jnp    0x100f96db
+100f96b3:	8b ce                	mov    ecx,esi
+100f96b5:	e8 76 c6 ff ff       	call   0x100f5d30
+100f96ba:	8b 06                	mov    eax,DWORD PTR [esi]
+100f96bc:	8b 90 98 00 00 00    	mov    edx,DWORD PTR [eax+0x98]
+100f96c2:	6a 00                	push   0x0
+100f96c4:	6a 00                	push   0x0
+100f96c6:	8b ce                	mov    ecx,esi
+100f96c8:	ff d2                	call   edx
+100f96ca:	8b 06                	mov    eax,DWORD PTR [esi]
+100f96cc:	8b 90 c0 00 00 00    	mov    edx,DWORD PTR [eax+0xc0]
+100f96d2:	8b ce                	mov    ecx,esi
+100f96d4:	ff d2                	call   edx
+100f96d6:	5e                   	pop    esi
+100f96d7:	8b e5                	mov    esp,ebp
+100f96d9:	5d                   	pop    ebp
+100f96da:	c3                   	ret
+100f96db:	8a 89 3f 02 00 00    	mov    cl,BYTE PTR [ecx+0x23f]
+100f96e1:	80 f9 02             	cmp    cl,0x2
+100f96e4:	0f 82 93 00 00 00    	jb     0x100f977d
+100f96ea:	75 0c                	jne    0x100f96f8
+100f96ec:	8b 06                	mov    eax,DWORD PTR [esi]
+100f96ee:	8b 50 54             	mov    edx,DWORD PTR [eax+0x54]
+100f96f1:	8b ce                	mov    ecx,esi
+100f96f3:	ff d2                	call   edx
+100f96f5:	0f 57 c0             	xorps  xmm0,xmm0
+100f96f8:	8b 46 08             	mov    eax,DWORD PTR [esi+0x8]
+100f96fb:	0f 2f 40 48          	comiss xmm0,DWORD PTR [eax+0x48]
+100f96ff:	76 1c                	jbe    0x100f971d
+100f9701:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f9704:	f3 0f 10 89 14 20 00 	movss  xmm1,DWORD PTR [ecx+0x2014]
+100f970b:	00 
+100f970c:	0f 2e c8             	ucomiss xmm1,xmm0
+100f970f:	9f                   	lahf
+100f9710:	f6 c4 44             	test   ah,0x44
+100f9713:	7b 08                	jnp    0x100f971d
+100f9715:	f3 0f 11 81 14 20 00 	movss  DWORD PTR [ecx+0x2014],xmm0
+100f971c:	00 
+100f971d:	8b 4e 08             	mov    ecx,DWORD PTR [esi+0x8]
+100f9720:	f6 41 24 02          	test   BYTE PTR [ecx+0x24],0x2
+100f9724:	74 0e                	je     0x100f9734
+100f9726:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9728:	8b 82 84 00 00 00    	mov    eax,DWORD PTR [edx+0x84]
+100f972e:	8b ce                	mov    ecx,esi
+100f9730:	ff d0                	call   eax
+100f9732:	eb 06                	jmp    0x100f973a
+100f9734:	8b c1                	mov    eax,ecx
+100f9736:	83 60 28 fd          	and    DWORD PTR [eax+0x28],0xfffffffd
+100f973a:	8b 16                	mov    edx,DWORD PTR [esi]
+100f973c:	8b 82 88 00 00 00    	mov    eax,DWORD PTR [edx+0x88]
+100f9742:	8b ce                	mov    ecx,esi
+100f9744:	ff d0                	call   eax
+100f9746:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9748:	8b 42 58             	mov    eax,DWORD PTR [edx+0x58]
+100f974b:	8b ce                	mov    ecx,esi
+100f974d:	ff d0                	call   eax
+100f974f:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9751:	8b 82 c8 00 00 00    	mov    eax,DWORD PTR [edx+0xc8]
+100f9757:	6a 00                	push   0x0
+100f9759:	8b ce                	mov    ecx,esi
+100f975b:	ff d0                	call   eax
+100f975d:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f9760:	e8 1b f7 04 00       	call   0x10148e80
+100f9765:	85 c0                	test   eax,eax
+100f9767:	0f 84 07 01 00 00    	je     0x100f9874
+100f976d:	8b 4e 08             	mov    ecx,DWORD PTR [esi+0x8]
+100f9770:	0f 57 c0             	xorps  xmm0,xmm0
+100f9773:	f3 0f 11 41 48       	movss  DWORD PTR [ecx+0x48],xmm0
+100f9778:	e9 f7 00 00 00       	jmp    0x100f9874
+100f977d:	8b 56 08             	mov    edx,DWORD PTR [esi+0x8]
+100f9780:	f6 42 24 02          	test   BYTE PTR [edx+0x24],0x2
+100f9784:	74 0e                	je     0x100f9794
+100f9786:	8b 06                	mov    eax,DWORD PTR [esi]
+100f9788:	8b 90 84 00 00 00    	mov    edx,DWORD PTR [eax+0x84]
+100f978e:	8b ce                	mov    ecx,esi
+100f9790:	ff d2                	call   edx
+100f9792:	eb 06                	jmp    0x100f979a
+100f9794:	8b c2                	mov    eax,edx
+100f9796:	83 60 28 fd          	and    DWORD PTR [eax+0x28],0xfffffffd
+100f979a:	8b 06                	mov    eax,DWORD PTR [esi]
+100f979c:	8b 90 88 00 00 00    	mov    edx,DWORD PTR [eax+0x88]
+100f97a2:	8b ce                	mov    ecx,esi
+100f97a4:	ff d2                	call   edx
+100f97a6:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f97a9:	e8 d2 f6 04 00       	call   0x10148e80
+100f97ae:	85 c0                	test   eax,eax
+100f97b0:	74 40                	je     0x100f97f2
+100f97b2:	8b 46 08             	mov    eax,DWORD PTR [esi+0x8]
+100f97b5:	0f 57 c0             	xorps  xmm0,xmm0
+100f97b8:	f3 0f 11 40 48       	movss  DWORD PTR [eax+0x48],xmm0
+100f97bd:	57                   	push   edi
+100f97be:	8b 7e 04             	mov    edi,DWORD PTR [esi+0x4]
+100f97c1:	f3 0f 10 8f a8 1a 00 	movss  xmm1,DWORD PTR [edi+0x1aa8]
+100f97c8:	00 
+100f97c9:	81 c7 a8 1a 00 00    	add    edi,0x1aa8
+100f97cf:	0f 2e c8             	ucomiss xmm1,xmm0
+100f97d2:	9f                   	lahf
+100f97d3:	f6 c4 44             	test   ah,0x44
+100f97d6:	7b 12                	jnp    0x100f97ea
+100f97d8:	8b 57 9c             	mov    edx,DWORD PTR [edi-0x64]
+100f97db:	8b 02                	mov    eax,DWORD PTR [edx]
+100f97dd:	8d 4f 9c             	lea    ecx,[edi-0x64]
+100f97e0:	57                   	push   edi
+100f97e1:	ff d0                	call   eax
+100f97e3:	0f 57 c0             	xorps  xmm0,xmm0
+100f97e6:	f3 0f 11 07          	movss  DWORD PTR [edi],xmm0
+100f97ea:	8b ce                	mov    ecx,esi
+100f97ec:	e8 8f ae ff ff       	call   0x100f4680
+100f97f1:	5f                   	pop    edi
+100f97f2:	8b ce                	mov    ecx,esi
+100f97f4:	e8 07 b5 ff ff       	call   0x100f4d00
+100f97f9:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f97fc:	c6 45 fc 00          	mov    BYTE PTR [ebp-0x4],0x0
+100f9800:	e8 7b f6 04 00       	call   0x10148e80
+100f9805:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9807:	8b ce                	mov    ecx,esi
+100f9809:	85 c0                	test   eax,eax
+100f980b:	74 11                	je     0x100f981e
+100f980d:	8b 42 74             	mov    eax,DWORD PTR [edx+0x74]
+100f9810:	ff d0                	call   eax
+100f9812:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9814:	88 45 fc             	mov    BYTE PTR [ebp-0x4],al
+100f9817:	8b 42 70             	mov    eax,DWORD PTR [edx+0x70]
+100f981a:	8b ce                	mov    ecx,esi
+100f981c:	eb 03                	jmp    0x100f9821
+100f981e:	8b 42 64             	mov    eax,DWORD PTR [edx+0x64]
+100f9821:	ff d0                	call   eax
+100f9823:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9825:	8b 45 fc             	mov    eax,DWORD PTR [ebp-0x4]
+100f9828:	8b 92 c8 00 00 00    	mov    edx,DWORD PTR [edx+0xc8]
+100f982e:	50                   	push   eax
+100f982f:	8b ce                	mov    ecx,esi
+100f9831:	ff d2                	call   edx
+100f9833:	8b ce                	mov    ecx,esi
+100f9835:	e8 c6 b4 ff ff       	call   0x100f4d00
+100f983a:	8b 06                	mov    eax,DWORD PTR [esi]
+100f983c:	8b 90 c0 00 00 00    	mov    edx,DWORD PTR [eax+0xc0]
+100f9842:	8b ce                	mov    ecx,esi
+100f9844:	ff d2                	call   edx
+100f9846:	84 c0                	test   al,al
+100f9848:	75 07                	jne    0x100f9851
+100f984a:	8b ce                	mov    ecx,esi
+100f984c:	e8 3f cb ff ff       	call   0x100f6390
+100f9851:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f9854:	e8 27 f6 04 00       	call   0x10148e80
+100f9859:	85 c0                	test   eax,eax
+100f985b:	74 0b                	je     0x100f9868
+100f985d:	8b 46 08             	mov    eax,DWORD PTR [esi+0x8]
+100f9860:	0f 57 c0             	xorps  xmm0,xmm0
+100f9863:	f3 0f 11 40 48       	movss  DWORD PTR [eax+0x48],xmm0
+100f9868:	8b 16                	mov    edx,DWORD PTR [esi]
+100f986a:	8b 82 d4 00 00 00    	mov    eax,DWORD PTR [edx+0xd4]
+100f9870:	8b ce                	mov    ecx,esi
+100f9872:	ff d0                	call   eax
+100f9874:	8b 46 0c             	mov    eax,DWORD PTR [esi+0xc]
+100f9877:	85 c0                	test   eax,eax
+100f9879:	75 0f                	jne    0x100f988a
+100f987b:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f987e:	38 81 3f 02 00 00    	cmp    BYTE PTR [ecx+0x23f],al
+100f9884:	75 10                	jne    0x100f9896
+100f9886:	85 c0                	test   eax,eax
+100f9888:	74 25                	je     0x100f98af
+100f988a:	8b 56 04             	mov    edx,DWORD PTR [esi+0x4]
+100f988d:	80 ba 3f 02 00 00 00 	cmp    BYTE PTR [edx+0x23f],0x0
+100f9894:	75 19                	jne    0x100f98af
+100f9896:	8b 06                	mov    eax,DWORD PTR [esi]
+100f9898:	8b 90 f8 00 00 00    	mov    edx,DWORD PTR [eax+0xf8]
+100f989e:	8b ce                	mov    ecx,esi
+100f98a0:	ff d2                	call   edx
+100f98a2:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f98a5:	8b 01                	mov    eax,DWORD PTR [ecx]
+100f98a7:	8b 90 80 02 00 00    	mov    edx,DWORD PTR [eax+0x280]
+100f98ad:	ff d2                	call   edx
+100f98af:	5e                   	pop    esi
+100f98b0:	8b e5                	mov    esp,ebp
+100f98b2:	5d                   	pop    ebp
+100f98b3:	c3                   	ret
+100f98b4:	cc                   	int3
+100f98b5:	cc                   	int3
+100f98b6:	cc                   	int3
+100f98b7:	cc                   	int3
+100f98b8:	cc                   	int3
+100f98b9:	cc                   	int3
+100f98ba:	cc                   	int3
+100f98bb:	cc                   	int3
+100f98bc:	cc                   	int3
+100f98bd:	cc                   	int3
+100f98be:	cc                   	int3
+100f98bf:	cc                   	int3
+100f98c0:	55                   	push   ebp
+100f98c1:	8b ec                	mov    ebp,esp
+100f98c3:	51                   	push   ecx
+100f98c4:	56                   	push   esi
+100f98c5:	8b f1                	mov    esi,ecx
+100f98c7:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f98ca:	80 b9 84 1c 00 00 00 	cmp    BYTE PTR [ecx+0x1c84],0x0
+100f98d1:	74 0e                	je     0x100f98e1
+100f98d3:	8b 76 08             	mov    esi,DWORD PTR [esi+0x8]
+100f98d6:	83 4e 28 02          	or     DWORD PTR [esi+0x28],0x2
+100f98da:	32 c0                	xor    al,al
+100f98dc:	5e                   	pop    esi
+100f98dd:	8b e5                	mov    esp,ebp
+100f98df:	5d                   	pop    ebp
+100f98e0:	c3                   	ret
+100f98e1:	f3 0f 10 89 14 20 00 	movss  xmm1,DWORD PTR [ecx+0x2014]
+100f98e8:	00 
+100f98e9:	0f 57 c0             	xorps  xmm0,xmm0
+100f98ec:	0f 2e c8             	ucomiss xmm1,xmm0
+100f98ef:	9f                   	lahf
+100f98f0:	f6 c4 44             	test   ah,0x44
+100f98f3:	7b 3a                	jnp    0x100f992f
+100f98f5:	8b c1                	mov    eax,ecx
+100f98f7:	8b 0d 90 76 7f 10    	mov    ecx,DWORD PTR ds:0x107f7690
+100f98fd:	f3 0f 10 88 14 20 00 	movss  xmm1,DWORD PTR [eax+0x2014]
+100f9904:	00 
+100f9905:	f3 0f 5c 49 10       	subss  xmm1,DWORD PTR [ecx+0x10]
+100f990a:	f3 0f 11 88 14 20 00 	movss  DWORD PTR [eax+0x2014],xmm1
+100f9911:	00 
+100f9912:	8b 56 04             	mov    edx,DWORD PTR [esi+0x4]
+100f9915:	0f 2f 82 14 20 00 00 	comiss xmm0,DWORD PTR [edx+0x2014]
+100f991c:	76 0a                	jbe    0x100f9928
+100f991e:	8b c2                	mov    eax,edx
+100f9920:	f3 0f 11 80 14 20 00 	movss  DWORD PTR [eax+0x2014],xmm0
+100f9927:	00 
+100f9928:	32 c0                	xor    al,al
+100f992a:	5e                   	pop    esi
+100f992b:	8b e5                	mov    esp,ebp
+100f992d:	5d                   	pop    ebp
+100f992e:	c3                   	ret
+100f992f:	53                   	push   ebx
+100f9930:	bb 02 00 00 00       	mov    ebx,0x2
+100f9935:	38 99 3f 02 00 00    	cmp    BYTE PTR [ecx+0x23f],bl
+100f993b:	72 7d                	jb     0x100f99ba
+100f993d:	8b 16                	mov    edx,DWORD PTR [esi]
+100f993f:	8b 82 fc 00 00 00    	mov    eax,DWORD PTR [edx+0xfc]
+100f9945:	6a 00                	push   0x0
+100f9947:	8b ce                	mov    ecx,esi
+100f9949:	ff d0                	call   eax
+100f994b:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f994e:	e8 2d 3d f7 ff       	call   0x1006d680
+100f9953:	83 f8 20             	cmp    eax,0x20
+100f9956:	75 12                	jne    0x100f996a
+100f9958:	8b 4e 08             	mov    ecx,DWORD PTR [esi+0x8]
+100f995b:	f3 0f 10 05 7c 35 5d 	movss  xmm0,DWORD PTR ds:0x105d357c
+100f9962:	10 
+100f9963:	f3 0f 11 41 48       	movss  DWORD PTR [ecx+0x48],xmm0
+100f9968:	eb 1d                	jmp    0x100f9987
+100f996a:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f996d:	e8 0e 3d f7 ff       	call   0x1006d680
+100f9972:	83 f8 10             	cmp    eax,0x10
+100f9975:	75 10                	jne    0x100f9987
+100f9977:	8b 56 08             	mov    edx,DWORD PTR [esi+0x8]
+100f997a:	f3 0f 10 05 d0 5c 5d 	movss  xmm0,DWORD PTR ds:0x105d5cd0
+100f9981:	10 
+100f9982:	f3 0f 11 42 48       	movss  DWORD PTR [edx+0x48],xmm0
+100f9987:	8b 46 04             	mov    eax,DWORD PTR [esi+0x4]
+100f998a:	0f 57 c0             	xorps  xmm0,xmm0
+100f998d:	0f 2f 80 28 20 00 00 	comiss xmm0,DWORD PTR [eax+0x2028]
+100f9994:	72 1c                	jb     0x100f99b2
+100f9996:	f3 0f 10 05 14 3c 5d 	movss  xmm0,DWORD PTR ds:0x105d3c14
+100f999d:	10 
+100f999e:	f3 0f 11 80 28 20 00 	movss  DWORD PTR [eax+0x2028],xmm0
+100f99a5:	00 
+100f99a6:	8b 06                	mov    eax,DWORD PTR [esi]
+100f99a8:	8b 90 f8 00 00 00    	mov    edx,DWORD PTR [eax+0xf8]
+100f99ae:	8b ce                	mov    ecx,esi
+100f99b0:	ff d2                	call   edx
+100f99b2:	5b                   	pop    ebx
+100f99b3:	32 c0                	xor    al,al
+100f99b5:	5e                   	pop    esi
+100f99b6:	8b e5                	mov    esp,ebp
+100f99b8:	5d                   	pop    ebp
+100f99b9:	c3                   	ret
+100f99ba:	e8 c1 f4 04 00       	call   0x10148e80
+100f99bf:	85 c0                	test   eax,eax
+100f99c1:	75 0e                	jne    0x100f99d1
+100f99c3:	8b 76 08             	mov    esi,DWORD PTR [esi+0x8]
+100f99c6:	09 5e 28             	or     DWORD PTR [esi+0x28],ebx
+100f99c9:	5b                   	pop    ebx
+100f99ca:	32 c0                	xor    al,al
+100f99cc:	5e                   	pop    esi
+100f99cd:	8b e5                	mov    esp,ebp
+100f99cf:	5d                   	pop    ebp
+100f99d0:	c3                   	ret
+100f99d1:	8b 46 04             	mov    eax,DWORD PTR [esi+0x4]
+100f99d4:	80 b8 10 1c 00 00 00 	cmp    BYTE PTR [eax+0x1c10],0x0
+100f99db:	75 ec                	jne    0x100f99c9
+100f99dd:	8b 4e 08             	mov    ecx,DWORD PTR [esi+0x8]
+100f99e0:	84 59 28             	test   BYTE PTR [ecx+0x28],bl
+100f99e3:	75 e4                	jne    0x100f99c9
+100f99e5:	80 b8 95 1a 00 00 00 	cmp    BYTE PTR [eax+0x1a95],0x0
+100f99ec:	74 08                	je     0x100f99f6
+100f99ee:	84 98 3c 01 00 00    	test   BYTE PTR [eax+0x13c],bl
+100f99f4:	75 d3                	jne    0x100f99c9
+100f99f6:	83 b8 9c 1a 00 00 00 	cmp    DWORD PTR [eax+0x1a9c],0x0
+100f99fd:	7f ca                	jg     0x100f99c9
+100f99ff:	8b 16                	mov    edx,DWORD PTR [esi]
+100f9a01:	8b 82 fc 00 00 00    	mov    eax,DWORD PTR [edx+0xfc]
+100f9a07:	6a 00                	push   0x0
+100f9a09:	8b ce                	mov    ecx,esi
+100f9a0b:	ff d0                	call   eax
+100f9a0d:	d9 e8                	fld1
+100f9a0f:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+100f9a12:	8b 81 80 21 00 00    	mov    eax,DWORD PTR [ecx+0x2180]
+100f9a18:	8b 11                	mov    edx,DWORD PTR [ecx]
+100f9a1a:	8b 92 04 06 00 00    	mov    edx,DWORD PTR [edx+0x604]
+100f9a20:	6a 01                	push   0x1
+100f9a22:	51                   	push   ecx
+100f9a23:	d9 1c 24             	fstp   DWORD PTR [esp]
+100f9a26:	50                   	push   eax
+100f9a27:	8b 46 08             	mov    eax,DWORD PTR [esi+0x8]
+100f9a2a:	05 9c 00 00 00       	add    eax,0x9c
+100f9a2f:	50                   	push   eax
+100f9a30:	ff d2                	call   edx
+100f9a32:	8b 0d 28 b6 7f 10    	mov    ecx,DWORD PTR ds:0x107fb628
+100f9a38:	8b 01                	mov    eax,DWORD PTR [ecx]
+100f9a3a:	8b 50 2c             	mov    edx,DWORD PTR [eax+0x2c]
+100f9a3d:	53                   	push   ebx
+100f9a3e:	ff d2                	call   edx
+100f9a40:	8b 46 04             	mov    eax,DWORD PTR [esi+0x4]
+100f9a43:	8b 88 80 21 00 00    	mov    ecx,DWORD PTR [eax+0x2180]
+100f9a49:	f3 0f 10 0d b4 2d 5d 	movss  xmm1,DWORD PTR ds:0x105d2db4
+100f9a50:	10 
+100f9a51:	85 c9                	test   ecx,ecx
+100f9a53:	74 05                	je     0x100f9a5a
+100f9a55:	f3 0f 10 49 48       	movss  xmm1,DWORD PTR [ecx+0x48]
+100f9a5a:	80 3d c0 e9 76 10 00 	cmp    BYTE PTR ds:0x1076e9c0,0x0
+100f9a61:	74 0a                	je     0x100f9a6d
+100f9a63:	f3 0f 10 05 c4 db 60 	movss  xmm0,DWORD PTR ds:0x1060dbc4
+100f9a6a:	10 
+100f9a6b:	eb 1b                	jmp    0x100f9a88
+100f9a6d:	8b 0d b4 b6 7f 10    	mov    ecx,DWORD PTR ds:0x107fb6b4
+100f9a73:	d9 41 2c             	fld    DWORD PTR [ecx+0x2c]
+100f9a76:	dc c0                	fadd   st(0),st
+100f9a78:	d8 0d c0 db 60 10    	fmul   DWORD PTR ds:0x1060dbc0
+100f9a7e:	d9 fa                	fsqrt
+100f9a80:	d9 5d fc             	fstp   DWORD PTR [ebp-0x4]
+100f9a83:	f3 0f 10 45 fc       	movss  xmm0,DWORD PTR [ebp-0x4]
+100f9a88:	80 b8 95 1a 00 00 00 	cmp    BYTE PTR [eax+0x1a95],0x0
+100f9a8f:	8b 4e 08             	mov    ecx,DWORD PTR [esi+0x8]
+100f9a92:	f3 0f 10 51 48       	movss  xmm2,DWORD PTR [ecx+0x48]
+100f9a97:	f3 0f 11 55 fc       	movss  DWORD PTR [ebp-0x4],xmm2
+100f9a9c:	75 12                	jne    0x100f9ab0
+100f9a9e:	84 98 3c 01 00 00    	test   BYTE PTR [eax+0x13c],bl
+100f9aa4:	75 0a                	jne    0x100f9ab0
+100f9aa6:	f3 0f 59 c1          	mulss  xmm0,xmm1
+100f9aaa:	f3 0f 58 c2          	addss  xmm0,xmm2
+100f9aae:	eb 04                	jmp    0x100f9ab4
+100f9ab0:	f3 0f 59 c1          	mulss  xmm0,xmm1
+100f9ab4:	f3 0f 11 41 48       	movss  DWORD PTR [ecx+0x48],xmm0
+100f9ab9:	8b ce                	mov    ecx,esi
+100f9abb:	e8 d0 c8 ff ff       	call   0x100f6390
+100f9ac0:	8b 46 08             	mov    eax,DWORD PTR [esi+0x8]
+100f9ac3:	f3 0f 10 40 48       	movss  xmm0,DWORD PTR [eax+0x48]
+100f9ac8:	f3 0f 5c 45 fc       	subss  xmm0,DWORD PTR [ebp-0x4]
+100f9acd:	f3 0f 58 40 7c       	addss  xmm0,DWORD PTR [eax+0x7c]
+100f9ad2:	f3 0f 11 40 7c       	movss  DWORD PTR [eax+0x7c],xmm0
+100f9ad7:	8b 46 08             	mov    eax,DWORD PTR [esi+0x8]
+100f9ada:	f3 0f 10 40 64       	movss  xmm0,DWORD PTR [eax+0x64]
+100f9adf:	f3 0f 58 05 94 3d 60 	addss  xmm0,DWORD PTR ds:0x10603d94
+100f9ae6:	10 
+100f9ae7:	f3 0f 11 40 64       	movss  DWORD PTR [eax+0x64],xmm0
+100f9aec:	8b 15 90 76 7f 10    	mov    edx,DWORD PTR ds:0x107f7690
+100f9af2:	83 7a 14 01          	cmp    DWORD PTR [edx+0x14],0x1
+100f9af6:	75 40                	jne    0x100f9b38
+100f9af8:	57                   	push   edi
+100f9af9:	8b 7e 04             	mov    edi,DWORD PTR [esi+0x4]
+100f9afc:	81 c7 a0 1a 00 00    	add    edi,0x1aa0
+100f9b02:	81 3f fe 01 00 00    	cmp    DWORD PTR [edi],0x1fe
+100f9b08:	74 11                	je     0x100f9b1b
+100f9b0a:	8b 47 a4             	mov    eax,DWORD PTR [edi-0x5c]
+100f9b0d:	8b 10                	mov    edx,DWORD PTR [eax]
+100f9b0f:	8d 4f a4             	lea    ecx,[edi-0x5c]
+100f9b12:	57                   	push   edi
+100f9b13:	ff d2                	call   edx
+100f9b15:	c7 07 fe 01 00 00    	mov    DWORD PTR [edi],0x1fe
+100f9b1b:	8b 7e 04             	mov    edi,DWORD PTR [esi+0x4]
+100f9b1e:	81 c7 96 1a 00 00    	add    edi,0x1a96
+100f9b24:	80 3f 01             	cmp    BYTE PTR [edi],0x1
+100f9b27:	74 0e                	je     0x100f9b37
+100f9b29:	8b 47 ae             	mov    eax,DWORD PTR [edi-0x52]
+100f9b2c:	8b 10                	mov    edx,DWORD PTR [eax]
+100f9b2e:	8d 4f ae             	lea    ecx,[edi-0x52]
+100f9b31:	57                   	push   edi
+100f9b32:	ff d2                	call   edx
+100f9b34:	c6 07 01             	mov    BYTE PTR [edi],0x1
+100f9b37:	5f                   	pop    edi
+100f9b38:	8b 76 08             	mov    esi,DWORD PTR [esi+0x8]
+100f9b3b:	09 5e 28             	or     DWORD PTR [esi+0x28],ebx
+100f9b3e:	5b                   	pop    ebx
+100f9b3f:	b0 01                	mov    al,0x1
+100f9b41:	5e                   	pop    esi
+100f9b42:	8b e5                	mov    esp,ebp
+100f9b44:	5d                   	pop    ebp
+100f9b45:	c3                   	ret
+100f9b46:	cc                   	int3
+100f9b47:	cc                   	int3
+100f9b48:	cc                   	int3
+100f9b49:	cc                   	int3
+100f9b4a:	cc                   	int3
+100f9b4b:	cc                   	int3
+100f9b4c:	cc                   	int3
+100f9b4d:	cc                   	int3
+100f9b4e:	cc                   	int3
+100f9b4f:	cc                   	int3
+100f9b50:	55                   	push   ebp
+100f9b51:	8b ec                	mov    ebp,esp
+100f9b53:	0f 57 c9             	xorps  xmm1,xmm1
+100f9b56:	83 ec 0c             	sub    esp,0xc
+100f9b59:	56                   	push   esi
+100f9b5a:	57                   	push   edi
+100f9b5b:	8b f9                	mov    edi,ecx
+100f9b5d:	8b 77 04             	mov    esi,DWORD PTR [edi+0x4]
+100f9b60:	f3 0f 10 86 14 20 00 	movss  xmm0,DWORD PTR [esi+0x2014]
+100f9b67:	00 
+100f9b68:	0f 2e c1             	ucomiss xmm0,xmm1
+100f9b6b:	9f                   	lahf
+100f9b6c:	f6 c4 44             	test   ah,0x44
+100f9b6f:	0f 8a dc 00 00 00    	jp     0x100f9c51
+100f9b75:	f3 0f 10 86 ac 02 00 	movss  xmm0,DWORD PTR [esi+0x2ac]
+100f9b7c:	00 
+100f9b7d:	0f 2e c1             	ucomiss xmm0,xmm1

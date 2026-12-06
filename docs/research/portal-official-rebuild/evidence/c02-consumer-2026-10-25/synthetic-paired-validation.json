@@ -1,0 +1,505 @@
+{
+  "schema": "c02-consumer-analysis-1",
+  "quality": "complete",
+  "officialMechanismValidated": false,
+  "missingCoverage": [],
+  "issues": [],
+  "positions": [
+    {
+      "seq": 21,
+      "root": 19,
+      "domain": "server",
+      "cmd": 101,
+      "tick": 51,
+      "returnedHandle": 4294967295,
+      "querySeqs": [
+        23
+      ],
+      "queryMask": 1,
+      "returnMask": 1,
+      "l4d2Blocked": false,
+      "portalBlocked": false,
+      "traceEntity": "unobserved",
+      "ownership": "unobserved"
+    },
+    {
+      "seq": 30,
+      "root": 28,
+      "domain": "client",
+      "cmd": 101,
+      "tick": 51,
+      "returnedHandle": 4294967295,
+      "querySeqs": [
+        32
+      ],
+      "queryMask": 1,
+      "returnMask": 1,
+      "l4d2Blocked": false,
+      "portalBlocked": false,
+      "traceEntity": "unobserved",
+      "ownership": "unobserved"
+    },
+    {
+      "seq": 39,
+      "root": 37,
+      "domain": "client",
+      "cmd": 101,
+      "tick": 51,
+      "returnedHandle": 4294967295,
+      "querySeqs": [
+        41
+      ],
+      "queryMask": 1,
+      "returnMask": 1,
+      "l4d2Blocked": false,
+      "portalBlocked": false,
+      "traceEntity": "unobserved",
+      "ownership": "unobserved"
+    }
+  ],
+  "grounds": [
+    {
+      "seq": 25,
+      "root": 19,
+      "domain": "server",
+      "cmd": 101,
+      "tick": 51,
+      "quadrants": 2,
+      "querySeqs": [
+        26,
+        27
+      ],
+      "restore": true,
+      "groundBefore": 0,
+      "groundAfter": 0,
+      "interpretation": "Helper boundary handles only; SetGroundEntity runs elsewhere."
+    },
+    {
+      "seq": 34,
+      "root": 28,
+      "domain": "client",
+      "cmd": 101,
+      "tick": 51,
+      "quadrants": 2,
+      "querySeqs": [
+        35,
+        36
+      ],
+      "restore": true,
+      "groundBefore": 0,
+      "groundAfter": 0,
+      "interpretation": "Helper boundary handles only; SetGroundEntity runs elsewhere."
+    },
+    {
+      "seq": 43,
+      "root": 37,
+      "domain": "client",
+      "cmd": 101,
+      "tick": 51,
+      "quadrants": 2,
+      "querySeqs": [
+        44,
+        45
+      ],
+      "restore": true,
+      "groundBefore": 0,
+      "groundAfter": 0,
+      "interpretation": "Helper boundary handles only; SetGroundEntity runs elsewhere."
+    }
+  ],
+  "groupCandidates": {
+    "positions": [
+      {
+        "seq": 21,
+        "status": "partial",
+        "gaps": [
+          "position-query-or-return-mask-unobserved"
+        ],
+        "returnMask": 1,
+        "scenarios": {}
+      },
+      {
+        "seq": 30,
+        "status": "partial",
+        "gaps": [
+          "position-query-or-return-mask-unobserved"
+        ],
+        "returnMask": 1,
+        "scenarios": {}
+      },
+      {
+        "seq": 39,
+        "status": "partial",
+        "gaps": [
+          "position-query-or-return-mask-unobserved"
+        ],
+        "returnMask": 1,
+        "scenarios": {}
+      }
+    ],
+    "grounds": [
+      {
+        "seq": 25,
+        "status": "partial",
+        "gaps": [
+          "sampled-quadrant-unavailable",
+          "unobserved-next-quadrant"
+        ],
+        "scenario": "hypothetical-ready-environment-inner-with-L4D2-restore",
+        "trace": null,
+        "supportEntity": null
+      },
+      {
+        "seq": 34,
+        "status": "partial",
+        "gaps": [
+          "sampled-quadrant-unavailable",
+          "unobserved-next-quadrant"
+        ],
+        "scenario": "hypothetical-ready-environment-inner-with-L4D2-restore",
+        "trace": null,
+        "supportEntity": null
+      },
+      {
+        "seq": 43,
+        "status": "partial",
+        "gaps": [
+          "sampled-quadrant-unavailable",
+          "unobserved-next-quadrant"
+        ],
+        "scenario": "hypothetical-ready-environment-inner-with-L4D2-restore",
+        "trace": null,
+        "supportEntity": null
+      }
+    ],
+    "ownershipObserved": false,
+    "replacementApproved": false,
+    "limits": [
+      "conditional states only",
+      "TraceEntity and entity filters unsupported",
+      "sparse samples are not a complete alternate execution"
+    ],
+    "validation": {
+      "schema": "c02-group-shadow-1",
+      "build": "synthetic",
+      "epoch": 1,
+      "reason": "console",
+      "quality": "complete",
+      "issues": [],
+      "realSamples": {
+        "1": 1,
+        "2": 1
+      },
+      "diagnosticSamples": 22,
+      "models": 5,
+      "lifecycle": {
+        "created": 5,
+        "destroyed": 5
+      },
+      "provenance": {
+        "unavailable": 120
+      },
+      "surfaces": [
+        {
+          "side": 0,
+          "domain": 1,
+          "name": "test_surface",
+          "brush": 1,
+          "candidates": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "side": 0,
+          "domain": 2,
+          "name": "test_surface",
+          "brush": 1,
+          "candidates": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "domain": 1,
+          "name": "test_surface",
+          "brush": 1,
+          "candidates": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "domain": 2,
+          "name": "test_surface",
+          "brush": 1,
+          "candidates": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "differences": [
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 0,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 1,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 2,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 3,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 4,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 5,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 6,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 7,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 8,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 9,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 10,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 0,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 1,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 2,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 3,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 4,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 5,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 6,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 7,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 8,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 9,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 0,
+          "synthetic": true,
+          "diagnostic": 10,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 1,
+          "seq": 5,
+          "synthetic": false,
+          "diagnostic": 0,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        },
+        {
+          "domain": 2,
+          "seq": 11,
+          "synthetic": false,
+          "diagnostic": 0,
+          "selected": 0,
+          "fields": [
+            "contents"
+          ]
+        }
+      ],
+      "spatiallyUnproven": 0,
+      "unsupported": [
+        "displacement",
+        "static-prop",
+        "dynamic-entity",
+        "C04-proxy-lifecycle"
+      ],
+      "replacementApproved": false
+    }
+  },
+  "interpretation": "Observed original consumer contracts only; no ownership, TraceEntity, entity filtering or collision replacement acceptance."
+}

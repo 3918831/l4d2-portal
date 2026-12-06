@@ -1,0 +1,49 @@
+{
+  "schema": "c02-group-preparation-1",
+  "quality": "complete",
+  "preparationReady": false,
+  "captureStarted": false,
+  "attempt": 7,
+  "map": "test",
+  "firstFailure": {
+    "stage": "precheck",
+    "reason": "invalid-input",
+    "piece": 1,
+    "convexesCreated": 0,
+    "exceptionCode": 0,
+    "result": 0,
+    "expectedVtable": 0,
+    "observedVtable": 0,
+    "ownershipKnown": true
+  },
+  "cleanup": [
+    {
+      "group": 0,
+      "before": 9527296,
+      "after": 9527296,
+      "ok": false,
+      "failure": {
+        "stage": "release-model",
+        "reason": "exception",
+        "piece": 4294967295,
+        "convexesCreated": 0,
+        "exceptionCode": 3762438724,
+        "result": 9527296,
+        "expectedVtable": 0,
+        "observedVtable": 0,
+        "ownershipKnown": false
+      }
+    }
+  ],
+  "restartRequired": true,
+  "retainedModels": 1,
+  "ownershipKnown": false,
+  "geometryIssues": [
+    {
+      "group": 1,
+      "issue": "invalid vertices"
+    }
+  ],
+  "replacementApproved": false,
+  "interpretation": "Complete diagnostic evidence can describe a failed preparation; no native ownership recovery or gameplay acceptance."
+}

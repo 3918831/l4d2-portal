@@ -1,0 +1,23 @@
+{
+  "Exit": 0,
+  "Healthy": true,
+  "Skill": {
+    "installed_version": "42",
+    "installed_tool_count": 207,
+    "state": "aligned",
+    "remediation": null
+  },
+  "Scope": {
+    "mode": "explicit",
+    "clients": [
+      "codex"
+    ],
+    "providers": [
+      "ghidra"
+    ],
+    "skill": true,
+    "target": null
+  },
+  "RuntimeStillExists": false,
+  "OwnedJavaPIDStillExists": false
+}

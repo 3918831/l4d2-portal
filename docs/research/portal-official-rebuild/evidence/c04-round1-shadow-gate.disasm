@@ -1,0 +1,192 @@
+CTerrorPlayer slot464 / InitVCollision candidate
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+102ffe50 <.text+0x2fee50>:
+102ffe50:	55                   	push   ebp
+102ffe51:	8b ec                	mov    ebp,esp
+102ffe53:	a1 6c de 84 10       	mov    eax,ds:0x1084de6c
+102ffe58:	83 78 30 00          	cmp    DWORD PTR [eax+0x30],0x0
+102ffe5c:	74 06                	je     0x102ffe64
+102ffe5e:	5d                   	pop    ebp
+102ffe5f:	e9 1c 13 f4 ff       	jmp    0x10241180
+102ffe64:	8b 11                	mov    edx,DWORD PTR [ecx]
+102ffe66:	8b 82 94 02 00 00    	mov    eax,DWORD PTR [edx+0x294]
+102ffe6c:	ff d0                	call   eax
+102ffe6e:	5d                   	pop    ebp
+102ffe6f:	c2 08 00             	ret    0x8
+
+CCSPlayer slot464
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+10241180 <.text+0x240180>:
+10241180:	55                   	push   ebp
+10241181:	8b ec                	mov    ebp,esp
+10241183:	8b 45 0c             	mov    eax,DWORD PTR [ebp+0xc]
+10241186:	56                   	push   esi
+10241187:	8b f1                	mov    esi,ecx
+10241189:	8b 4d 08             	mov    ecx,DWORD PTR [ebp+0x8]
+1024118c:	50                   	push   eax
+1024118d:	51                   	push   ecx
+1024118e:	8b ce                	mov    ecx,esi
+10241190:	e8 1b fe f2 ff       	call   0x10170fb0
+10241195:	8b 8e d8 1d 00 00    	mov    ecx,DWORD PTR [esi+0x1dd8]
+1024119b:	5e                   	pop    esi
+1024119c:	85 c9                	test   ecx,ecx
+1024119e:	74 0c                	je     0x102411ac
+102411a0:	8b 11                	mov    edx,DWORD PTR [ecx]
+102411a2:	8b 42 08             	mov    eax,DWORD PTR [edx+0x8]
+102411a5:	68 30 32 7a 10       	push   0x107a3230
+102411aa:	ff d0                	call   eax
+102411ac:	5d                   	pop    ebp
+102411ad:	c2 08 00             	ret    0x8
+
+CBasePlayer slot464
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+10170fb0 <.text+0x16ffb0>:
+10170fb0:	55                   	push   ebp
+10170fb1:	8b ec                	mov    ebp,esp
+10170fb3:	56                   	push   esi
+10170fb4:	8b f1                	mov    esi,ecx
+10170fb6:	8b 06                	mov    eax,DWORD PTR [esi]
+10170fb8:	8b 90 94 02 00 00    	mov    edx,DWORD PTR [eax+0x294]
+10170fbe:	57                   	push   edi
+10170fbf:	ff d2                	call   edx
+10170fc1:	8b 0d 6c 7f 7f 10    	mov    ecx,DWORD PTR ds:0x107f7f6c
+10170fc7:	8b 01                	mov    eax,DWORD PTR [ecx]
+10170fc9:	8b 50 78             	mov    edx,DWORD PTR [eax+0x78]
+10170fcc:	ff d2                	call   edx
+10170fce:	8b 0d 6c 7f 7f 10    	mov    ecx,DWORD PTR ds:0x107f7f6c
+10170fd4:	83 c0 18             	add    eax,0x18
+10170fd7:	50                   	push   eax
+10170fd8:	8b 01                	mov    eax,DWORD PTR [ecx]
+10170fda:	8b 50 78             	mov    edx,DWORD PTR [eax+0x78]
+10170fdd:	ff d2                	call   edx
+10170fdf:	83 c0 0c             	add    eax,0xc
+10170fe2:	50                   	push   eax
+10170fe3:	e8 b8 f6 fe ff       	call   0x101606a0
+10170fe8:	8b 0d 6c 7f 7f 10    	mov    ecx,DWORD PTR ds:0x107f7f6c
+10170fee:	8b f8                	mov    edi,eax
+10170ff0:	8b 01                	mov    eax,DWORD PTR [ecx]
+10170ff2:	8b 50 78             	mov    edx,DWORD PTR [eax+0x78]
+10170ff5:	83 c4 08             	add    esp,0x8
+10170ff8:	ff d2                	call   edx
+10170ffa:	8b 0d 6c 7f 7f 10    	mov    ecx,DWORD PTR ds:0x107f7f6c
+10171000:	83 c0 30             	add    eax,0x30
+10171003:	50                   	push   eax
+10171004:	8b 01                	mov    eax,DWORD PTR [ecx]
+10171006:	8b 50 78             	mov    edx,DWORD PTR [eax+0x78]
+10171009:	ff d2                	call   edx
+1017100b:	83 c0 24             	add    eax,0x24
+1017100e:	50                   	push   eax
+1017100f:	e8 8c f6 fe ff       	call   0x101606a0
+10171014:	8b 4d 08             	mov    ecx,DWORD PTR [ebp+0x8]
+10171017:	83 c4 08             	add    esp,0x8
+1017101a:	68 c4 cc 62 10       	push   0x1062ccc4
+1017101f:	50                   	push   eax
+10171020:	8b 45 0c             	mov    eax,DWORD PTR [ebp+0xc]
+10171023:	68 b4 cc 62 10       	push   0x1062ccb4
+10171028:	57                   	push   edi
+10171029:	50                   	push   eax
+1017102a:	51                   	push   ecx
+1017102b:	8b ce                	mov    ecx,esi
+1017102d:	e8 2e fd ff ff       	call   0x10170d60
+10171032:	5f                   	pop    edi
+10171033:	5e                   	pop    esi
+10171034:	5d                   	pop    ebp
+10171035:	c2                   	.byte 0xc2
+
+CBasePlayer slot165 / VPhysicsDestroyObject
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+1016aa60 <.text+0x169a60>:
+1016aa60:	56                   	push   esi
+1016aa61:	6a 00                	push   0x0
+1016aa63:	8b f1                	mov    esi,ecx
+1016aa65:	e8 c6 3e f0 ff       	call   0x1006e930
+1016aa6a:	56                   	push   esi
+1016aa6b:	e8 40 aa fc ff       	call   0x101354b0
+1016aa70:	8b 86 d8 1d 00 00    	mov    eax,DWORD PTR [esi+0x1dd8]
+1016aa76:	83 c4 04             	add    esp,0x4
+1016aa79:	85 c0                	test   eax,eax
+1016aa7b:	74 18                	je     0x1016aa95
+1016aa7d:	8b 0d 9c e1 7f 10    	mov    ecx,DWORD PTR ds:0x107fe19c
+1016aa83:	8b 11                	mov    edx,DWORD PTR [ecx]
+1016aa85:	50                   	push   eax
+1016aa86:	8b 42 70             	mov    eax,DWORD PTR [edx+0x70]
+1016aa89:	ff d0                	call   eax
+1016aa8b:	c7 86 d8 1d 00 00 00 	mov    DWORD PTR [esi+0x1dd8],0x0
+1016aa92:	00 00 00 
+1016aa95:	8b 8e dc 1d 00 00    	mov    ecx,DWORD PTR [esi+0x1ddc]
+1016aa9b:	85 c9                	test   ecx,ecx
+1016aa9d:	74 24                	je     0x1016aac3
+1016aa9f:	8b 11                	mov    edx,DWORD PTR [ecx]
+1016aaa1:	8b 42 30             	mov    eax,DWORD PTR [edx+0x30]
+1016aaa4:	6a 00                	push   0x0
+1016aaa6:	ff d0                	call   eax
+1016aaa8:	8b 8e dc 1d 00 00    	mov    ecx,DWORD PTR [esi+0x1ddc]
+1016aaae:	6a 00                	push   0x0
+1016aab0:	51                   	push   ecx
+1016aab1:	e8 4a 7c ff ff       	call   0x10162700
+1016aab6:	83 c4 08             	add    esp,0x8
+1016aab9:	c7 86 dc 1d 00 00 00 	mov    DWORD PTR [esi+0x1ddc],0x0
+1016aac0:	00 00 00 
+1016aac3:	8b 8e e0 1d 00 00    	mov    ecx,DWORD PTR [esi+0x1de0]
+1016aac9:	85 c9                	test   ecx,ecx
+1016aacb:	74 24                	je     0x1016aaf1
+1016aacd:	8b 11                	mov    edx,DWORD PTR [ecx]
+1016aacf:	8b 42 30             	mov    eax,DWORD PTR [edx+0x30]
+1016aad2:	6a 00                	push   0x0
+1016aad4:	ff d0                	call   eax
+1016aad6:	8b 8e e0 1d 00 00    	mov    ecx,DWORD PTR [esi+0x1de0]
+1016aadc:	6a 00                	push   0x0
+1016aade:	51                   	push   ecx
+1016aadf:	e8 1c 7c ff ff       	call   0x10162700
+1016aae4:	83 c4 08             	add    esp,0x8
+1016aae7:	c7 86 e0 1d 00 00 00 	mov    DWORD PTR [esi+0x1de0],0x0
+1016aaee:	00 00 00 
+1016aaf1:	8b ce                	mov    ecx,esi
+1016aaf3:	5e                   	pop    esi
+1016aaf4:	e9 77 2a f0 ff       	jmp    0x1006d570
+1016aaf9:	cc                   	int3
+1016aafa:	cc                   	int3
+1016aafb:	cc                   	int3
+1016aafc:	cc                   	int3
+1016aafd:	cc                   	int3
+1016aafe:	cc                   	int3
+1016aaff:	cc                   	int3
+
+sv_turbophysics_shadow registration
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+10599a50 <.text+0x598a50>:
+10599a50:	68 2c f0 68 10       	push   0x1068f02c
+10599a55:	68 00 40 00 00       	push   0x4000
+10599a5a:	68 38 61 5c 10       	push   0x105c6138
+10599a5f:	68 14 f0 68 10       	push   0x1068f014
+10599a64:	b9 50 de 84 10       	mov    ecx,0x1084de50
+10599a69:	e8 02 39 f6 ff       	call   0x104fd370
+10599a6e:	68 c0 90 5b 10       	push   0x105b90c0
+10599a73:	e8 0e 4e fc ff       	call   0x1055e886
+10599a78:	59                   	pop    ecx
+10599a79:	c3                   	ret

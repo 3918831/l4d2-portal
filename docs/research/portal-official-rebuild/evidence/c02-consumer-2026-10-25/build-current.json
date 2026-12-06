@@ -1,0 +1,21 @@
+{
+  "L4D2_Portal.dll": {
+    "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\DebugC02Consumers\\L4D2_Portal.dll",
+    "bytes": 1412608,
+    "sha256": "f4e4be6d23b5f4777c8a40d251ed0f0a3a9f9afd67663d3bad5eb79955733fd5",
+    "machine": "x86",
+    "build": "pe-6ADD8BD1"
+  },
+  "L4D2_Portal.pdb": {
+    "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\DebugC02Consumers\\L4D2_Portal.pdb",
+    "bytes": 7213056,
+    "sha256": "7f9bf07526a76a143b4c6b6878c5083ab4f4f716c8a8e27954604ab79913c4f8"
+  },
+  "launcher.exe": {
+    "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\DebugC02Consumers\\Launcher\\L4D2_Portal.exe",
+    "bytes": 32768,
+    "sha256": "09bacb3f5296d009e954f87ef76a2c46347ab0a54a4fb29b67e4a0c323784945",
+    "machine": "x86",
+    "build": "pe-6ADD8B99"
+  }
+}

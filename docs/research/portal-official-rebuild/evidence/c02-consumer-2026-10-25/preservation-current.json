@@ -1,0 +1,16 @@
+{
+  "baselineCount": 311,
+  "changed": [
+    "src/Portal/PortalBspCommands.cpp",
+    "src/Portal/PortalMovementProbe.cpp",
+    "src/Portal/PortalMovementProbe.h",
+    "src/Portal/PortalMovementProbePolicy.h",
+    "src/l4d2_base.vcxproj",
+    "src/l4d2_base.vcxproj.filters",
+    "tools/analyze_portal_movement_probe.py",
+    "tests/PortalMovementProbeTests.cpp"
+  ],
+  "logFilesUnchanged": 9,
+  "branch": "codex/portal-official-mechanism",
+  "bspRef": "f32267b7a16ce56b4505305fb97f44d4b25584e9"
+}

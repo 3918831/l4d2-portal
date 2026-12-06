@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Raw captures retain original bytes/whitespace; validate their recorded hashes.
+docs/research/**/*.json -text -whitespace
+docs/research/**/*.jsonl -text -whitespace
+docs/research/**/*.tsv -text -whitespace
+docs/research/**/*.disasm -text -whitespace

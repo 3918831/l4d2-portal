@@ -1,0 +1,342 @@
+{
+  "schema": "portal-branch-checkpoint-verification-1",
+  "date": "2026-12-06",
+  "timezone": "Asia/Hong_Kong",
+  "branch": "codex/portal-official-mechanism",
+  "head_before_checkpoint": "bd6ae1b264807c3c0f820678dc6620caa3bdd53c",
+  "scope": "checkpoint of existing implementation; no functional source changes",
+  "python": {
+    "tests": 140,
+    "exit_code": 0,
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_portal*.py"
+    ],
+    "seconds": 15.11
+  },
+  "cpp_suites": [
+    {
+      "suite": "engine_trace_bsp_probe",
+      "command": "tests/run_engine_trace_bsp_probe_tests.cmd",
+      "exit_code": 0,
+      "seconds": 11.06,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\engine_trace_bsp_probe.log"
+    },
+    {
+      "suite": "portal_physics_probe",
+      "command": "tests/run_portal_physics_probe_tests.cmd",
+      "exit_code": 0,
+      "seconds": 5.54,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_physics_probe.log"
+    },
+    {
+      "suite": "portal_movement_probe",
+      "command": "tests/run_portal_movement_probe_tests.cmd",
+      "exit_code": 0,
+      "seconds": 4.78,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_movement_probe.log"
+    },
+    {
+      "suite": "portal_query_comparison",
+      "command": "tests/run_portal_query_comparison_tests.cmd",
+      "exit_code": 0,
+      "seconds": 4.65,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_query_comparison.log"
+    },
+    {
+      "suite": "portal_group",
+      "command": "tests/run_portal_group_tests.cmd",
+      "exit_code": 0,
+      "seconds": 5.29,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_group.log"
+    },
+    {
+      "suite": "portal_group_preparation",
+      "command": "tests/run_portal_group_preparation_tests.cmd",
+      "exit_code": 0,
+      "seconds": 7.94,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_group_preparation.log"
+    },
+    {
+      "suite": "portal_consumer_probe",
+      "command": "tests/run_portal_consumer_probe_tests.cmd",
+      "exit_code": 0,
+      "seconds": 4.68,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_consumer_probe.log"
+    },
+    {
+      "suite": "portal_file_log_policy",
+      "command": "tests/run_portal_file_log_policy_tests.cmd",
+      "exit_code": 0,
+      "seconds": 6.23,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_file_log_policy.log"
+    },
+    {
+      "suite": "portal_file_log_runtime",
+      "command": "tests/run_portal_file_log_runtime_tests.cmd",
+      "exit_code": 0,
+      "seconds": 7.13,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_file_log_runtime.log"
+    },
+    {
+      "suite": "portal_transform",
+      "command": "tests/run_portal_transform_tests.cmd",
+      "exit_code": 0,
+      "seconds": 8.51,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_transform.log"
+    },
+    {
+      "suite": "portal_placement_floor_snap",
+      "command": "tests/run_portal_placement_floor_snap_tests.cmd",
+      "exit_code": 0,
+      "seconds": 6.94,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_placement_floor_snap.log"
+    },
+    {
+      "suite": "portal_eye_continuity",
+      "command": "tests/run_portal_eye_continuity_tests.cmd",
+      "exit_code": 0,
+      "seconds": 9.03,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_eye_continuity.log"
+    },
+    {
+      "suite": "portal_fall_write",
+      "command": "tests/run_portal_fall_write_tests.cmd",
+      "exit_code": 0,
+      "seconds": 6.47,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_fall_write.log"
+    },
+    {
+      "suite": "portal_native_cadence",
+      "command": "tests/run_portal_native_cadence_tests.cmd",
+      "exit_code": 0,
+      "seconds": 5.51,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_native_cadence.log"
+    },
+    {
+      "suite": "portal_native_interpolation",
+      "command": "tests/run_portal_native_interpolation_tests.cmd",
+      "exit_code": 0,
+      "seconds": 5.94,
+      "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\portal_native_interpolation.log"
+    }
+  ],
+  "build": {
+    "kind": "build",
+    "command": [
+      "D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe",
+      "src/l4d2_base.sln",
+      "/t:Rebuild",
+      "/p:Configuration=Debug",
+      "/p:Platform=x86",
+      "/m:1",
+      "/nologo",
+      "/v:minimal",
+      "/p:ForceImportBeforeCppTargets=G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\checkpoint-build.props"
+    ],
+    "exit_code": 0,
+    "seconds": 144.99,
+    "log": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\build.log",
+    "artifacts": [
+      {
+        "path": "bin\\l4d2_base\\L4D2_Portal.dll",
+        "bytes": 1981952,
+        "sha256": "da303a7f65bef2e093e6274001f4880b00f82b4e60b28f45d9c3c2e3412b265b"
+      },
+      {
+        "path": "bin\\Launcher\\L4D2_Portal.exe",
+        "bytes": 58880,
+        "sha256": "a12a53f216d290543cfd176a7cb3387e0855cf71e918b4db1222be5d66900963"
+      }
+    ]
+  },
+  "build_warning_counts": {
+    "C4355": 5
+  },
+  "build_props": "<Project><PropertyGroup><OutDir>G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\bin\\$(MSBuildProjectName)\\</OutDir><IntDir>G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\obj\\$(MSBuildProjectName)\\</IntDir></PropertyGroup></Project>",
+  "baseline_identities": {
+    "source": {
+      "head": "c6e36f88f0ce10ee115451060d56d3efe0b46c82",
+      "status": "",
+      "submodules": "-3bd99127aac44bdfc7ad235840b7a8f47c285880 src/lib"
+    },
+    "modules": [
+      {
+        "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "bytes": 4817088,
+        "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+      },
+      {
+        "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+        "bytes": 1693376,
+        "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf"
+      },
+      {
+        "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\client.dll",
+        "bytes": 8305664,
+        "sha256": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2"
+      },
+      {
+        "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\left4dead2\\bin\\server.dll",
+        "bytes": 9130176,
+        "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd"
+      }
+    ],
+    "retained_assets": {
+      "files": 734,
+      "manifest": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\verification\\official-checkpoint-2026-12-06\\retained-local-assets.json",
+      "sha256": "064849bf06bd268166c92a0cd948e129d1c8d52eddf0601f9462075a406ffccb"
+    }
+  },
+  "portal_reference_files": [
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/client/portal/c_portal_player.cpp",
+      "sha256": "dd3f23a0c0ae5a34967e49830306cde81763fa7cd4f3bdd9343276cc090b2dd3",
+      "bytes": 47557
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/client/portal/c_prop_portal.cpp",
+      "sha256": "8436d38c19c29a21bb862c54c38a68e134f0584f27d0bccb4832f53fe9e820a8",
+      "bytes": 29273
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/server/portal/portal_gamemovement.cpp",
+      "sha256": "93e543919d98c0d69afcbefb1afb613a5fbfdfc89c2d4577016d4d1910fd2dc9",
+      "bytes": 23466
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/server/portal/portal_physics_collisionevent.cpp",
+      "sha256": "62373194ffec7f68dcc8ac4549118fcd2c289bb3c3245460ee54860caf738609",
+      "bytes": 16419
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/server/portal/portal_player.cpp",
+      "sha256": "5f7840e42b3674a2770f968e155386bbb23e7c66b3060156ce79203e6d630575",
+      "bytes": 66132
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/server/portal/portal_util_shared.cpp",
+      "sha256": "f07da46acf07658f889f89993b4d2a9e76b90948c55733877d111c5758b04652",
+      "bytes": 66494
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/server/portal/prop_portal.cpp",
+      "sha256": "505358a131ef771010db1529737f3530d5f7118e1f3963d5c19ccc38251008e6",
+      "bytes": 76875
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/shared/portal/portal_gamemovement.cpp",
+      "sha256": "93e543919d98c0d69afcbefb1afb613a5fbfdfc89c2d4577016d4d1910fd2dc9",
+      "bytes": 23466
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/game/shared/portal/portal_util_shared.cpp",
+      "sha256": "d47337a890f68e228d102ea496a197571b2032d65bf5898b6856e41bef1b0606",
+      "bytes": 66498
+    }
+  ],
+  "local_log_hashes": [
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/build.log",
+      "sha256": "c5832d64865f4811b0fbd57a4d7d69f911461f001609be22dd59f195947bce37",
+      "bytes": 3971
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/engine_trace_bsp_probe.log",
+      "sha256": "8c9c7667d0d8d5175825920c2d2f21fc4038da1721eb2a934ed969262d337ed1",
+      "bytes": 66
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_consumer_probe.log",
+      "sha256": "c0430735c975c1ddea10ed5038b9867287c1ed08610870faeddb744f5f716636",
+      "bytes": 75
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_eye_continuity.log",
+      "sha256": "ec7c8256c156a2a5c85cf62d14fea2fb97f12451d977128c1306f19e3aefba45",
+      "bytes": 112
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_fall_write.log",
+      "sha256": "3e4b41adf554b365d91417cb94c17c5ab7843c42d914f8d31efe08cd6a5da420",
+      "bytes": 56
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_file_log_policy.log",
+      "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639",
+      "bytes": 65
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_file_log_runtime.log",
+      "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca",
+      "bytes": 109
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_group.log",
+      "sha256": "1eab72a8d40721acd2f5ad2022e5d846f9aa867cec6937e1c16a0dd4e93d9f8a",
+      "bytes": 128
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_group_preparation.log",
+      "sha256": "57873cc562873f76115b253caed3e243c7b080265877c367bb822ddf892d9aa8",
+      "bytes": 1608
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_movement_probe.log",
+      "sha256": "b6de27c5fc235eec7af9e33b34694e0b7256089ede72abf54e8631df838a82c1",
+      "bytes": 71
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_native_cadence.log",
+      "sha256": "d308834b084c61557d8f761c4498f9d8013dc92e94961be0d711c022fe6c002b",
+      "bytes": 64
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_native_interpolation.log",
+      "sha256": "19bd59f667fba63283cd944ee4cff8c0facec31f01f5c37efb64fc59e9519728",
+      "bytes": 76
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_physics_probe.log",
+      "sha256": "20e4b6e0bd852a1faae874b56ed8249834a0c3f47bd6fc613a6b21180d13d0a2",
+      "bytes": 95
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_placement_floor_snap.log",
+      "sha256": "c4370e780eacf10d27ba643088eab86f5a3068b540375f5595b7533e1aa4b91d",
+      "bytes": 127
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_query_comparison.log",
+      "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7",
+      "bytes": 131
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/portal_transform.log",
+      "sha256": "a6b9aefd79ee10faffa40770ba5cc13eae4471d42397d5c3516678d23325c568",
+      "bytes": 627
+    },
+    {
+      "path": ".superpowers/verification/official-checkpoint-2026-12-06/python-tests.log",
+      "sha256": "75b62b34bed20d0506cc469fe2189d59f7099cc6597cfd775154f3f209b0a490",
+      "bytes": 246
+    }
+  ],
+  "deployed": false,
+  "game_started": false,
+  "native_game_module_harness_rerun": false,
+  "runtime_gates_promoted": false,
+  "local_backup": {
+    "path": ".superpowers/backups/portal-official-checkpoint-2026-12-06/retained-local-assets.zip",
+    "files_verified": 734,
+    "archive_bytes": 89145182,
+    "sha256": "e331fa7dc9559126f37db17c2bb0ba9f915d4bd6ec50e5cdcd3b6ca2f10b4b1d"
+  }
+}

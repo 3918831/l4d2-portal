@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"J:\\\\Games\\\\Left 4 Dead 2 v2.2.4.3\\\\bin\\\\engine.dll\",\"format\":\"pe\",\"kind\":\"executable\",\"sha256\":\"677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f\",\"architecture\":\"x86\"}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+      "format": "pe",
+      "kind": "executable",
+      "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+      "architecture": "x86"
+    }
+  }
+}

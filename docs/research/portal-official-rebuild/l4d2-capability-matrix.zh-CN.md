@@ -1,8 +1,34 @@
 # M2：L4D2 接入能力与证据缺口
 
+2026-10-25 准备诊断版：[技术说明与定向步骤](c02-preparation-diagnostics.zh-CN.md)，`pe-6ADE08CC` 已部署。启动拒绝明确可见，完整 native 输入先于模型构建保存，首次失败与 cleanup 分开记录。140 项 Python 及对应 x86/原生回归通过；真实故障尚待新快照定位，当前需要定向采集，不重跑完整三组。碰撞接管、支撑/占位阳性、所有权与 C04 状态均不提升。
+
+2026-10-25 消费者首轮：[分析](c02-consumer-round1-analysis.zh-CN.md)取得 Position 26 server/1 client、Ground 122/122 次完整边界，mask/handle/restore 校验通过，但全为无阻挡或无支撑路径。722 对命令前后位置/速度一致；后续准备失败进入 restartRequired，重试静默拒绝，只保存一包。下一步先补准备失败阶段与输入存证，暂不要求重复实测；C02/M2/C04 总门槛不提升。
+
+2026-10-25 消费者候选更新：[说明与实测步骤](c02-consumer-readonly-candidate.zh-CN.md)。双域 Position/Ground/SolidMask ABI、返回判据与六处指纹由 REA 核验；只读 schema3 候选 `pe-6ADD8BD1` 已部署，130 项 Python 及两套 x86 harness 通过。当前需要首次游戏采集，确认真实调用覆盖、运行稳定性和候选质量；不代表 collision 接管或 C02/M2/C04 总体验收。
+
+2026-10-25 外层合同更新：[报告](c02-outer-consumers.zh-CN.md)补齐显式 movement scope、BBox 后置链、ground/position 分派与四包条件化回放。REA 确认服务端位置判据存在 startsolid 差异；67 个 position 输入构成接入前的条件化兼容反例，非游戏故障。原生出口/支撑/重叠固定例及 341 项消费检查通过，115 项 Python 回归通过。下一步双域消费者边界的只读候选；实际 owner、mask/handle、full-hull/restore、TraceEntity、实体过滤与 C04 仍缺运行闭环。当前无需进游戏，产品未部署，M2 总门槛不变。
+
+2026-10-25 官方分组首轮实测：[报告](c02-group-round1-analysis.zh-CN.md)取得 1,060 条真实分组样本和 88 条构造诊断，原返回不变，双域分组输出一致；来源候选、入口表面回填及 18/18 自有模型释放通过本轮检查。门重放失效后能重建。remote 无获选阳性，ground/position 实采仍全 clear；外层结果消费、完整几何类型、持有模型换图/关门与 C04 继续保留。下一步外层合同及针对性阳性，当前无需重复实测，M2 总门槛不变。
+
+2026-10-24 官方分组更新：[本轮报告](c02-official-groups.zh-CN.md)新增 63 模型/157 样本/1,099 次原生查询，383 项检查通过；L4D2 slot8 polyhedron 构建消除 planes 路径薄 tube 反例。实际 ground 象限为独立进程阳性，不能代替游戏地面/代理证据。下一步默认关闭的真实地图只读分组候选，M2 总门槛不变。
+
+2026-10-24 离线更新：[6,546次原生重放](c02-offline-replay-and-contract.zh-CN.md)逐字节复现实测，19个模型平衡；[REA冻结引擎核对](c02-frozen-engine-rea.zh-CN.md)确认一般hull区间判据和list/full路径差异；官方最终结果选择/元数据/ground规则已有纯值测试。真实分组门洞、实际字段适配、ground/重叠阳性与C04仍未闭合，M2门槛不提升。下一步官方裁剪/分组离线样本，然后只读shadow。
+
+2026-10-24 实测更新：[C02 第二轮分析](c02-round2-analysis.zh-CN.md)确认 701 条真实对照、19 次模型创建/释放平衡、四象限 88 条空查询，BBox direct/server loop 已有局部样本。15 条主差异涉及墙地选择、临界终点与顶边擦过，另有元数据契约缺口。参考 BSP 公式可解释 brush118 的 server miss/client hit，但不是冻结 L4D2 根因证明。1,339 对命令有一次起跳 oldButtons 分歧，下一命令主状态重合。优先离线反例/官方最终结果契约，M2 门槛不变。
+
 日期：2026-10-11。**本轮完成了能力盘点、版本复验、静态候选定位和一个独立进程实验；M2 的运行闭环门槛未通过，不能进入依赖这些能力的正式玩家碰撞重构。**
 
 2026-10-18 执行更新：连续性资产已按职责接线并通过确定性测试/构建，尚无新游戏回归；C02 合成模型查询已在独立进程证明，保留 allsolid 几何反例及真实几何/寿命缺口。下文 10 月 11 日失败记录保留为历史。M2 总门槛仍未通过。
+
+2026-10-21 执行更新：[C04 第二轮](c04-round2-analysis.zh-CN.md)获得 176 个有效空代理样本、1299 次玩家 PostThink、655 次全局原生查询。当前会话两个物理开关为 1/0，代理链无回调；原生查询尚未关联玩家 movement hull。下一步优先 C03 关联查询，C04 的代理启用/生命周期验证保留，M2 总门槛不变。
+
+2026-10-22 执行更新：[C03 第一轮](c03-round1-analysis.zh-CN.md)有 1,390 组双域配对命令、7,107 次 BBox，数据无丢样；仅 29 条 BBox→TraceRay，冻结二进制确认另有未观察的 slot8 列表查询。双域命令→移动→BBox 已运行证明，完整引擎查询覆盖未闭合；优先补 slot8 和辅助路径。单命令跳跃状态分歧已记录，下一命令重新对齐。C04 生命周期关口保留。
+
+2026-10-23 实施更新：[C03 第二轮候选](c03-list-query-extension.zh-CN.md)已补 slot8、逐条 BBox 覆盖、fallback 去重与 old-buttons/ground 观察，构建和离线验证通过。**仍待第二轮实测，表内运行证据等级不提前提升。** 操作见 [第二轮采集](c03-round2-game-capture.zh-CN.md)。
+
+2026-10-23 实测更新：[C03 第二轮](c03-round2-analysis.zh-CN.md)两份均手动保存，29,982 条事件无损失；4,364/4,364 次 BBox 全关联 slot8，1,019 对移动命令位置／速度前后完全一致，ground 读取与有效状态时序一致。BBox 基线关联子项收口；6,486 次绕过 BBox 的列表查询及独立位置测试已证实，完整替代接入仍须包含它们。下一步推进 C02 同调用生命周期只读对照，C04 独立保留。
+
+2026-10-23 C02 实测更新：[C02 第一轮](c02-round1-analysis.zh-CN.md)取得 832 条真实 world-brush 对照、26 次自有模型创建/释放平衡，原返回不变。命中位置/法线接近，但完整 trace 不等价（同分 contents、plane.dist、surface/实体适配未闭合）；地面分区 856 次原调用均在固定区域外，另有 stride8 对四 caller 的周期偏差。下一步先补结果契约与逐入口采样，不进入查询替换；C04 仍独立保留，M2 总门槛不变。
 
 研究只针对 [M0 固定的 J 盘游戏二进制](baseline-and-assets.zh-CN.md)。下文 RVA 均相对各模块基址，磁盘 image base 为 `0x10000000`；不能直接作为运行 VA。`binary-inventory.json` 的 RTTI table/连续代码指针只是候选，不证明类大小、当前实例、参数 ABI 或可安全调用。
 
@@ -12,10 +38,10 @@
 
 | 能力 | 当前结论 | 已知最强证据 | 尚不能据此承诺的内容 |
 | --- | --- | --- | --- |
-| C01 原几何提取 | brush 子集已运行证明（历史）；其他缺口 | 旧只读 BSP/EngineTrace 证据与目标 hash/RVA 对应 | 完整 static prop/displacement、表面数据、换图后缓存均正确 |
-| C02 碰撞模型 | 合成模型查询已运行证明（独立进程）；完整接入有缺口 | 已核对真实 engine caller；23 类场景/122 查询、101 创建/释放调用；严格 allsolid 几何反例保留 | 真实几何/材质、movement 重叠语义、游戏内寿命、完整门洞或内存无泄漏 |
-| C03 movement 覆盖 | 入口部分已运行证明（历史），完整覆盖缺口 | 已装 Hooks 与 server 两个 signature 唯一匹配；双侧 vtable 候选 | 所有 ground/step/stuck/物理纠正均走同一查询 |
-| C04 玩家物理/过滤 | 静态 ABI 与只读采集候选；待游戏证据 | target/controller/shadow 链；solver 六参数来源/子对象/安装；限时采集及解析器 | 自然调用时序、只过滤参与者原墙接触、刷新缓存且不被 shadow 拉回 |
+| C01 原几何提取 | 实测地图局部 brush 子集已运行证明；其他缺口 | C02 首轮复制并查询 7–12 个局部模型，地面/墙面/斜面有命中 | 完整 static prop/displacement、表面数据、换图后缓存均正确 |
+| C02 碰撞模型 | 真实地图 brush-only 内层分组与双域消费者 clear 路径已有运行证据；后续准备失败未解决；正式替换未通过 | 新 455 条分组样本、200 个共同键一致；Position 26/1、Ground 122/122 边界校验通过，见[首轮报告](c02-consumer-round1-analysis.zh-CN.md) | 原生准备失败子步骤/所有权、支撑与重叠阳性、ownership、远端最终获选、TraceEntity/实体过滤、完整几何与物理步寿命 |
+| C03 movement 覆盖 | 基线关联子项通过；完整替代接入面仍待验证 | C02 第二轮 5,728 次 BBox 均关联唯一引擎返回，含 48 次 direct；1,339 对命令中 1,338 对主状态完全一致 | hull direct/列表 fallback、StepMove、重叠、真实预测重放，以及单命令起跳输入历史差异 |
+| C04 玩家物理/过滤 | 当前配置的无代理基线已运行证明；启用/过滤未验证 | 176 个有效空代理样本、开关 1/0；1299 次 PostThink 无目标更新；静态 solver/代理链证据 | 完整生命周期、代理启用后的反馈、只过滤参与者原墙接触、接触刷新 |
 | C05 远端实体阻挡 | 缺口 | 官方 transformed collideable 语义和现有实体访问基础 | 出口感染者/prop 的真实阻挡、响应及预测一致性 |
 | C06 提交/预测/历史 | BSP 已知粘滞根因及 signed fall 适配已运行证明；新路径接入缺口 | 第 27 轮同门位 A/B、第 28/29 轮回归；原生通知→存储→读回和同 cmd 状态关联 | 新碰撞路径已通过、任意朝向完整连续，或可安全改写全部 native history |
 | C07 身体/武器 | 现有门景基线；完整表示缺口 | 现有 renderer、第三人称 workaround、参考 ghost 筛选 | 手持枪 worldmodel、双侧裁切和 viewmodel 连续均已实现 |
@@ -35,9 +61,19 @@
 
 ## C02：碰撞模型、查询与销毁
 
+2026-10-25 首轮实测完成：上述有限范围已获得运行证据，详见 [分组首轮分析](c02-group-round1-analysis.zh-CN.md)。真实非重叠命中 1,015 条均有兼容来源候选，含 118 条多解；16 份背墙记录与 1,148 次元数据回填有效。模型创建/销毁 18/18，门位失效→保存→重新 start 已观察。仍不能用此关闭 C04、批准实际 trace 回写或将 clear 视为已排除出口所有实体。
+
+2026-10-25：[真实地图分组只读候选](c02-group-shadow.zh-CN.md) 已接线，表面来源/组内几何候选/自有模型生命周期有明确日志。隔离 C++ 实验通过，游戏里的创建、查询、门位失效和换图释放仍待实测；不改变正式替代与 C04 门槛。
+
+**2026-10-24 官方分组结果：** [薄边框构建与分组实验](c02-official-groups.zh-CN.md)通过合成场景的真实原生查询；planes 近似的 12 个 tube 漏检已以官方 polyhedron 构建入口解决。保留失败对照和 allsolid；没有接管玩家返回、修改 BSP 或启用代理。下文为此前记录。
+
+**2026-10-24 离线重放结果：** [离线重放与官方合同](c02-offline-replay-and-contract.zh-CN.md)完成本轮研究范围：原生输出可精确重现，冻结引擎一般hull区间规则与元数据来源已静态核对，官方选择/ground字段行为已固定。保留15条world/local主差异和allsolid反例；仍未构造正式分组门洞、回写查询或启用玩家代理。下文为此前阶段记录。
+
+**2026-10-23 最新结果：** [第一轮真实查询分析](c02-round1-analysis.zh-CN.md)完成只读接入验证。832 个局部对照含 BBox 280、辅助 hull 504、位置检查 46、其他 2，地面分区没有有效对照；所有范围排除可由真实 Ray 重放。原返回与 world-only 逐字节一致，局部几何主字段误差很小，但 564 次命中的 plane.dist/surface.flags 全不同、surfaceProps 有 498 次不同，同一命令双端 contents 选择不同。只能提升真实 brush 几何基线证据，不能升级为完整 movement 结果等价。下一步按首轮报告补逐调用点覆盖、并列命中/元数据来源和重叠语义；C04 不由本轮自有对象释放代替。
+
 **2026-10-18 当前结果：** [完整验证报告](c02-local-query-validation.zh-CN.md)确认 engine `0x178e21/0x17918a` 调用接口 slot36；slot37 为默认 mask 包装，接受编译后的 CPhysCollide wrapper。旧 slot34 属于另一模型表示。保持原 0.002 fraction 容差后，原六项断言全通过；扩展覆盖点/完整 AABB hull/平移/非轴对齐模型/contents/compound，共 23 类、122 次查询通过原生契约检查，101 次创建/销毁调用平衡。未知模块在加载前拒绝。
 
-内部起点到外部终点的 sweep 返回 `startsolid=1/allsolid=1`，与解析 allsolid 含义不等价；静态标志写入和终点无碰撞的独立查询共同支持此观察。严格模式仍 exit 8，不把原生契约通过写成 movement 等价。游戏自然调用、实际几何/材质及回调/引用寿命未验证。下一步随 C04/C03 做这些有界接入检查，不再扫槽或重复已解决的纯盒体问题。
+内部起点到外部终点的 sweep 返回 `startsolid=1/allsolid=1`，与解析 allsolid 含义不等价；静态标志写入和终点无碰撞的独立查询共同支持此观察。严格模式仍 exit 8，不把原生契约通过写成 movement 等价。第二轮游戏自然调用已有样本，但玩家查询归属、实际几何/材质及回调/引用寿命仍缺失。下一步随 C03/C04 做这些有界接入检查，不再扫槽或重复已解决的纯盒体问题。
 
 ### 2026-10-11 历史实验（以下不是当前查询结论）
 
@@ -74,11 +110,14 @@
 - **ABI/布局：** 现有 `CCSGameMovement.h` 将 TracePlayerBBox 表达为 ECX this、start/end 引用、mask、collisionGroup、trace*；TryPlayerMove 返回 int 并收可选首段目的地/trace；StepMove 接 destination/trace 引用。Hook 的 fastcall 壳用于承接原 thiscall，不能据其声明推断未核验的栈布局。CMoveData、player、命令状态仍归引擎。
 - **已有运行范围：** 原日志和旧测试支持已装入口；当前 client Categorize/Try/Step 的安装在 `CCSGameMovement.cpp:1119` 附近被禁用，不能看到头文件就算覆盖。
 - **帧阶段：** server usercmd movement 与 client prediction/replay 分开记录，同命令内调用可多次；frameCount 不足以唯一标识提交。
-- **下一实验/失败信号：** 普通步行、落地、蹲伏、台阶/zero-length stuck，观察每个查询 caller+mask+player+command+result，列出绕过 TracePlayerBBox 的调用者；如果 client/server 使用不同碰撞表示或 shadow update 走原世界，则覆盖失败。对应 M3/M5/M6。
+- **已完成的基线实验：** 第二轮普通走跳／蹲伏／贴墙的全部 BBox 已有 slot8 后代；自定义 hull、四象限地面和零长度位置测试的独立路径已见实际调用与二进制分派，见 [辅助路径](evidence/c03-round2-auxiliary-query-research.zh-CN.md)。这不把同一 helper 的所有调用命名为同一移动阶段。
+- **下一实验/失败信号：** C02 使用实际 hull/mask/filter 及各辅助类型做同调用生命周期只读对照，补初始重叠与 ground 语义；入口列表不能直接用于出口空间。如果正式接入漏掉独立位置测试、返回原世界结果或 shadow update 拉回，则尚不能通过 M3/M5/M6。
 
 ## C04：玩家物理代理、过滤和接触
 
-**2026-10-18 更新：** 已核实 solver caller `vphysics+8c64d` 六个参数的来源，末两个是两侧对象虚函数 `+160` 的返回原值，语义名称仍不确定。env slot33 的 setter、solver 实例 `server+7fcfec`、controller 子对象 this、PostThink/Update/Shadow 链均有静态证据。只读探针及解析器已准备，等待游戏普通移动与阻挡日志；没有启用过滤或物理接管。详见 [C04 本轮报告](c04-readonly-probe.zh-CN.md)。
+**2026-10-21 更新：** 第二轮三份日志均正常保存，数据完整但指定回调覆盖不足（解析器 exit 3）。当前玩家有效空 controller、stand/crouch/active object，开关为 `sv_turbophysics=1 / sv_turbophysics_shadow=0`；活动过程中 PostThink 仍无代理目标更新。没有启用过滤或物理接管。详见[第二轮分析](c04-round2-analysis.zh-CN.md)。
+
+10 月 18 日已核实 solver caller `vphysics+8c64d` 六个参数来源，末两个是两侧对象虚函数 `+160` 的返回原值，语义名称仍不确定。env slot33 setter、solver 实例 `server+7fcfec`、controller 子对象 this、PostThink/Update/Shadow 链的静态证据继续适用。
 
 以下为 **10 月 11 日历史调查与仍适用的验证门槛**，其中“caller/参数来源未定”和“setter 未验证”已由上面的静态证据推进；运行可用性仍待确认。
 
@@ -133,6 +172,9 @@
 
 ## 本轮决策
 
-可以继续投入的是**范围明确的能力验证**，还不是大规模替换主循环。最新连续性资产和 C02 合成查询子项已承接/验证；下一步优先 C04 solver ABI 与 player shadow 反馈，同步保留 C02 实际几何/重叠语义/寿命接入门槛，然后 C05 角色/prop 对照。C06 改为贯穿新接入的状态一致性与体验回归约束，不再从 test18 重走已知根因调查。C01 特殊几何、C03 查询覆盖、C07/C08 随对应小实验补齐。
+可以继续投入的是**范围明确的能力验证**，还不是大规模替换主循环。最新连续性资产和 C02 合成查询子项已承接/验证；C03 第二轮基线关联收口后，下一步用真实输入推进 C02 同调用生命周期只读对照，纳入辅助查询及候选列表空间，保留 C04 启用／生命周期／shadow 反馈门槛，然后 C05 角色／prop 对照。C06 贯穿新接入的状态一致性与体验回归，不再从 test18 重走已知根因调查。C01 特殊几何、C07/C08 随对应小实验补齐。
 
 如果最终无法限定参与者的原世界接触或无法提供出口实体约束，应明确判定当前注入接入方式不能满足目标，再讨论所需引擎改动；不能默默回退 BSP 清空、广域忽略 trace 或传送后解卡。
+
+
+2026-10-23 C02 后续：新增[真实查询 world-brush 只读对照](c02-live-query-comparison.zh-CN.md)采集候选，覆盖 C03 发现的辅助路径；未实测，能力状态不提升为等价或正式替代可用。C04 生命周期保持独立。

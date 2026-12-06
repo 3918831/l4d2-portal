@@ -1,0 +1,20 @@
+{
+  "schema": "c02-replay-comparison-1",
+  "bundleSha": "239a08ac623c7d21ee7aa23d8f769fecb934e1f3ea4c3410f464d7f11a84e199",
+  "nativeQueries": 6546,
+  "models": 19,
+  "fpState": {
+    "fpControl": 589855,
+    "mxcsr": 8096
+  },
+  "byteExact": true,
+  "differingQueries": 0,
+  "differences": [],
+  "replacementApproved": false,
+  "limits": [
+    "isolated native replay, not an engine BSP replay",
+    "capture has no FP control state",
+    "pointer fields are process-specific; raw differences are retained",
+    "no surface/entity adaptation; C04 lifecycle not tested"
+  ]
+}

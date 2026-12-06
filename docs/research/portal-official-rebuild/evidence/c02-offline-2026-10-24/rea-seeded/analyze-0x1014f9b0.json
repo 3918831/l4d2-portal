@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"error\":{\"code\":\"execution_failure\",\"category\":\"execution_failure\",\"message\":\"Analysis could not complete. Run `rea doctor` and review the reported details; repeating the unchanged request is not expected to succeed.\",\"retryable\":false,\"remediation\":{\"action\":\"Analysis could not complete. Run `rea doctor` and review the reported details; repeating the unchanged request is not expected to succeed.\"},\"details\":{\"provider_id\":\"ghidra\",\"operation\":\"analyze_function\",\"diagnostics\":{\"target_path\":\"J:\\\\Games\\\\Left 4 Dead 2 v2.2.4.3\\\\bin\\\\engine.dll\",\"target_sha256\":\"677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f\",\"transport\":\"authenticated-loopback-tcp\",\"provider_version\":\"12.1.4\",\"profile_digest\":\"70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15\",\"runtime_root\":\"C:\\\\Users\\\\Administration\\\\AppData\\\\Local\\\\Packages\\\\sandbox.{11663de0-763b-4053-85a3-2e020c3ad77b}\\\\AC\\\\Temp\\\\rea-ghidra-b6f89d370e6f9745c16b6c97dec81854\",\"endpoint_path\":\"C:\\\\Users\\\\Administration\\\\AppData\\\\Local\\\\Packages\\\\sandbox.{11663de0-763b-4053-85a3-2e020c3ad77b}\\\\AC\\\\Temp\\\\rea-ghidra-b6f89d370e6f9745c16b6c97dec81854\\\\bridge-endpoint.json\",\"failure_cause\":{\"name\":\"Error\",\"message\":\"Create private object relative to its admitted parent failed [C:\\\\Users\\\\Administration\\\\AppData\\\\Local\\\\Packages\\\\sandbox.{11663de0-763b-4053-85a3-2e020c3ad77b}\\\\AC\\\\Temp\\\\rea-ghidra-b6f89d370e6f9745c16b6c97dec81854\\\\target-677bbdc34308.dll] (Win32 5): 拒绝访问。\\r\\n\",\"code\":\"EACCES\"},\"failure_kind\":\"start\",\"failure_message\":\"Ghidra target snapshot failed admission\"}}}}"
+    }
+  ],
+  "isError": true
+}

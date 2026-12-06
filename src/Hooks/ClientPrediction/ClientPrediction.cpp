@@ -1,4 +1,6 @@
 #include "ClientPrediction.h"
+#include "../../Portal/PortalMovementProbe.h"
+#include <intrin.h>
 #include "../ServerPlayer/ServerPlayerRunCommand.h"
 #include "../../Portal/L4D2_Portal.h"
 #include "../../Portal/PortalTransform.h"
@@ -447,7 +449,10 @@ void __fastcall ClientPrediction::RunCommand::Detour(void* ecx, void* edx, C_Bas
 	g_activePredictionCommand = ucmd;
 	ClientPrediction::LogTransactionBoundary(
 		"runcommand-pre-original", player, ucmd, nullptr);
-	Table.Original<FN>(Index)(ecx, edx, player, ucmd, moveHelper);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::Command, player, _ReturnAddress(), ucmd, player);
+		Table.Original<FN>(Index)(ecx, edx, player, ucmd, moveHelper);
+	}
 	ClientPrediction::LogTransactionBoundary(
 		"runcommand-post-original", player, ucmd, nullptr);
 	g_activePredictionCommand = previousActiveCommand;
@@ -457,7 +462,10 @@ void __fastcall ClientPrediction::SetupMove::Detour(void* ecx, void* edx, C_Base
 {
 	ClientPrediction::LogTransactionBoundary(
 		"setupmove-pre-original", player, ucmd, move);
-	Table.Original<FN>(Index)(ecx, edx, player, ucmd, pHelper, move);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::SetupMove, player, _ReturnAddress(), nullptr, player, move);
+		Table.Original<FN>(Index)(ecx, edx, player, ucmd, pHelper, move);
+	}
 	ClientPrediction::LogTransactionBoundary(
 		"setupmove-post-original", player, ucmd, move);
 	TrySyncCommittedAnglesAtPredictionSetup(ucmd, move);
@@ -476,7 +484,10 @@ void __fastcall ClientPrediction::FinishMove::Detour(void* ecx, void* edx, C_Bas
 		G::G_L4D2Portal.m_PortalTransitionSimulator);
 	const std::uint32_t continuityTransactionId =
 		CaptureCommittedMoveAtPredictionFinish(ucmd, move);
-	Table.Original<FN>(Index)(ecx, edx, player, ucmd, move);
+	{
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Client, PortalMovementProbe::Kind::FinishMove, player, _ReturnAddress(), nullptr, player, move);
+		Table.Original<FN>(Index)(ecx, edx, player, ucmd, move);
+	}
 	ClientPrediction::LogTransactionBoundary(
 		"finishmove-post-original", player, ucmd, move);
 	if (continuityTransactionId != 0 && player && move)

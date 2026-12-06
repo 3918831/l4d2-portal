@@ -1,0 +1,802 @@
+{
+  "inputDirectory": "TestLog/官方原理复刻测试/C04/2",
+  "parserSha256": "01162a8d5141bf33196188c7e3fa3f44e8c93d058b40c5e09b5860b44add5f53",
+  "inputs": [
+    {
+      "file": "portal_l4d2_traversal.log",
+      "bytes": 570010,
+      "sha256": "1148161c593ef8d0096d17ad09e4632ec11541ea201a59baa675b9dc42d89b09"
+    },
+    {
+      "file": "portal_physics_probe_20261021_151325_30468_1.jsonl",
+      "bytes": 523204,
+      "sha256": "aeabba226b62a3ff431ce80b1391f15059c866acb91be0c2e2089eef431e98b3"
+    },
+    {
+      "file": "portal_physics_probe_20261021_151401_30468_2.jsonl",
+      "bytes": 314829,
+      "sha256": "165ced76870a348521d29a786485830ba336b67e505097f9832b0b448c1ae5a0"
+    },
+    {
+      "file": "portal_physics_probe_20261021_151436_30468_3.jsonl",
+      "bytes": 232453,
+      "sha256": "52f0eb0cfcc5bbc89c3608659a25fd30abda3750674d2297d35180ff918cb9bf"
+    }
+  ],
+  "timeline": [
+    {
+      "line": 368,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] active=0 installed=0 pending=0 events=0 baselineSamples=0 usage=portal_physics_probe <start|stop|status>."
+    },
+    {
+      "line": 369,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 370,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] starting: validating readonly probe bindings."
+    },
+    {
+      "line": 371,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] start player=6BE90010 controller=00000000 controllerState=absent readMask=FFFB bindingValid=1 sv_turbophysics=1 sv_turbophysics_shadow=0."
+    },
+    {
+      "line": 372,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] started epoch=1 duration=15s readonly=true path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_physics_probe_20261021_151325_30468_1.jsonl."
+    },
+    {
+      "line": 502,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_physics_probe_20261021_151325_30468_1.jsonl events=1052 reason=timeout."
+    },
+    {
+      "line": 687,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] starting: validating readonly probe bindings."
+    },
+    {
+      "line": 688,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] start player=6BE90010 controller=00000000 controllerState=absent readMask=FFFB bindingValid=1 sv_turbophysics=1 sv_turbophysics_shadow=0."
+    },
+    {
+      "line": 689,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] started epoch=2 duration=15s readonly=true path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_physics_probe_20261021_151401_30468_2.jsonl."
+    },
+    {
+      "line": 853,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_physics_probe_20261021_151401_30468_2.jsonl events=607 reason=timeout."
+    },
+    {
+      "line": 905,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 1033,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] starting: validating readonly probe bindings."
+    },
+    {
+      "line": 1034,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] start player=6BE90010 controller=00000000 controllerState=absent readMask=FFFB bindingValid=1 sv_turbophysics=1 sv_turbophysics_shadow=0."
+    },
+    {
+      "line": 1035,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] started epoch=3 duration=15s readonly=true path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_physics_probe_20261021_151436_30468_3.jsonl."
+    },
+    {
+      "line": 1164,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_physics_probe_20261021_151436_30468_3.jsonl events=471 reason=console."
+    },
+    {
+      "line": 1365,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] active=0 installed=1 pending=0 events=471 baselineSamples=55 usage=portal_physics_probe <start|stop|status>."
+    },
+    {
+      "line": 1366,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] status player=6BE90010 controller=00000000 controllerState=absent readMask=FFFB bindingValid=1 sv_turbophysics=1 sv_turbophysics_shadow=0."
+    },
+    {
+      "line": 1367,
+      "text": "[Portal of L4D2] [PortalPhysicsProbe] idle: no active capture or pending data."
+    }
+  ],
+  "captures": [
+    {
+      "file": "portal_physics_probe_20261021_151325_30468_1.jsonl",
+      "header": {
+        "schema": 2,
+        "epoch": 1,
+        "server": 2039349248,
+        "vphysics": 1479409664,
+        "player": 1810432016,
+        "frequency": 10000000,
+        "reason": "timeout",
+        "serverSha": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+        "physicsSha": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+        "build": "pe-6AD8D016"
+      },
+      "sampleSpanSeconds": 15.0355798,
+      "recordCount": 1052,
+      "dataQuality": "complete",
+      "parserExitCode": 3,
+      "counts": {
+        "postthink": 451,
+        "update_position": 0,
+        "shadow_update": 0,
+        "solver": 0,
+        "controller_update": 0,
+        "shadow_position": 0,
+        "shadow_velocity": 0,
+        "trace_box": 540,
+        "destroy_collide": 0,
+        "baseline": 61
+      },
+      "unavailable": {},
+      "dropped": {
+        "postthink": 0,
+        "update_position": 0,
+        "shadow_update": 0,
+        "solver": 0,
+        "controller_update": 0,
+        "shadow_position": 0,
+        "shadow_velocity": 0,
+        "trace_box": 0,
+        "destroy_collide": 0,
+        "baseline": 0
+      },
+      "contention": 0,
+      "missingCoreKinds": [
+        "update_position",
+        "shadow_update",
+        "controller_update",
+        "shadow_position",
+        "shadow_velocity"
+      ],
+      "missingCollisionObservations": [
+        "solver"
+      ],
+      "sequenceGapsInsideRecordedRange": 0,
+      "threads": {
+        "35632": 1052
+      },
+      "baseline": {
+        "states": {
+          "absent": 61
+        },
+        "validMasks": {
+          "0xfffb": 61
+        },
+        "allWordsIdentical": true,
+        "firstWordsHex": [
+          "0x79f773b4",
+          "0x00000000",
+          "0x00000000",
+          "0x05785950",
+          "0x5843fa30",
+          "0x05794870",
+          "0x7a0dcfec",
+          "0x79f049b8",
+          "0x79a17130",
+          "0x00000000",
+          "0x00000000",
+          "0x00000000",
+          "0x796f0d78",
+          "0x00000001",
+          "0x7a12de50",
+          "0x00000000"
+        ],
+        "sourceCounts": {
+          "0": 1,
+          "1": 60
+        },
+        "sv_turbophysics": {
+          "1": 61
+        },
+        "sv_turbophysics_shadow": {
+          "0": 61
+        },
+        "stand": {
+          "0": 61
+        },
+        "crouch": {
+          "0": 61
+        },
+        "activeObject": {
+          "0": 61
+        }
+      },
+      "postthink": {
+        "callerRvasInServer": {
+          "0x17d85e": 451
+        },
+        "commandZero": 0,
+        "allProxyWordsZeroBeforeAndAfter": true,
+        "allTargetWordsZeroBeforeAndAfter": true,
+        "targetChangedWithinCall": 0,
+        "originChangedWithinCall": 0,
+        "velocityChangedWithinCall": 0,
+        "originBounds": {
+          "min": [
+            33.74029541015625,
+            -1127.8687744140625,
+            -119.96875
+          ],
+          "max": [
+            33.74029541015625,
+            -1127.8687744140625,
+            -119.96875
+          ]
+        },
+        "velocityBounds": {
+          "min": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "flagsBefore": {
+          "0x10081": 451
+        },
+        "flagsAfter": {
+          "0x10081": 451
+        }
+      },
+      "trace": {
+        "callerAddresses": {
+          "0x58bb918c": 540
+        },
+        "callerRvasInEngine": {
+          "0x17918c": 540
+        },
+        "actors": {
+          "0x5845d24c": 540
+        },
+        "commandZero": 540,
+        "nonzeroParents": 0,
+        "parentKinds": {
+          "none": 540
+        },
+        "modelAddresses": {
+          "0x05fe0a20": 60,
+          "0x05f779e0": 480
+        },
+        "masks": {
+          "0x02004001": 540
+        },
+        "callbackAddresses": {
+          "0x00becd74": 540
+        },
+        "extents": {
+          "(0.0, 0.0, 0.0)": 540
+        },
+        "modelOrigins": {
+          "(210.8782196044922, -1229.36572265625, -116.60175323486328)": 30,
+          "(232.0924530029297, -1233.571533203125, -109.05648803710938)": 30,
+          "(280.0, -1253.0, -72.0)": 120,
+          "(280.0, -1252.6875, -60.34375)": 120,
+          "(298.0, -1252.6875, -60.34375)": 120,
+          "(298.0, -1253.0, -72.0)": 120
+        },
+        "modelAngles": {
+          "(-89.84932708740234, -146.56947326660156, 143.60577392578125)": 30,
+          "(0.48253506422042847, 47.865150451660156, 0.00018477522826287895)": 30,
+          "(0.0, 0.0, 0.0)": 480
+        },
+        "startsolid": {
+          "0": 540
+        },
+        "allsolid": {
+          "0": 540
+        },
+        "fractionBounds": [
+          0.9444487690925598,
+          1.0
+        ],
+        "hitFractionsBelowOne": 60,
+        "contents": {
+          "0x1": 60,
+          "0x0": 480
+        },
+        "surfacePropsRaw": {
+          "0": 540
+        },
+        "surfaceFlagsRaw": {
+          "0": 540
+        },
+        "hitEntityRaw": {
+          "0x0": 540
+        },
+        "axisMatrixNonNull": 0,
+        "inputChangedQueries": 0,
+        "rayIsRay": {
+          "1": 540
+        },
+        "rayIsSwept": {
+          "1": 540
+        }
+      },
+      "destroyEvents": 0,
+      "officialMechanismValidated": false
+    },
+    {
+      "file": "portal_physics_probe_20261021_151401_30468_2.jsonl",
+      "header": {
+        "schema": 2,
+        "epoch": 2,
+        "server": 2039349248,
+        "vphysics": 1479409664,
+        "player": 1810432016,
+        "frequency": 10000000,
+        "reason": "timeout",
+        "serverSha": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+        "physicsSha": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+        "build": "pe-6AD8D016"
+      },
+      "sampleSpanSeconds": 14.9718899,
+      "recordCount": 607,
+      "dataQuality": "complete",
+      "parserExitCode": 3,
+      "counts": {
+        "postthink": 442,
+        "update_position": 0,
+        "shadow_update": 0,
+        "solver": 0,
+        "controller_update": 0,
+        "shadow_position": 0,
+        "shadow_velocity": 0,
+        "trace_box": 105,
+        "destroy_collide": 0,
+        "baseline": 60
+      },
+      "unavailable": {},
+      "dropped": {
+        "postthink": 0,
+        "update_position": 0,
+        "shadow_update": 0,
+        "solver": 0,
+        "controller_update": 0,
+        "shadow_position": 0,
+        "shadow_velocity": 0,
+        "trace_box": 0,
+        "destroy_collide": 0,
+        "baseline": 0
+      },
+      "contention": 0,
+      "missingCoreKinds": [
+        "update_position",
+        "shadow_update",
+        "controller_update",
+        "shadow_position",
+        "shadow_velocity"
+      ],
+      "missingCollisionObservations": [
+        "solver"
+      ],
+      "sequenceGapsInsideRecordedRange": 0,
+      "threads": {
+        "35632": 607
+      },
+      "baseline": {
+        "states": {
+          "absent": 60
+        },
+        "validMasks": {
+          "0xfffb": 60
+        },
+        "allWordsIdentical": true,
+        "firstWordsHex": [
+          "0x79f773b4",
+          "0x00000000",
+          "0x00000000",
+          "0x05785950",
+          "0x5843fa30",
+          "0x05794870",
+          "0x7a0dcfec",
+          "0x79f049b8",
+          "0x79a17130",
+          "0x00000000",
+          "0x00000000",
+          "0x00000000",
+          "0x796f0d78",
+          "0x00000001",
+          "0x7a12de50",
+          "0x00000000"
+        ],
+        "sourceCounts": {
+          "0": 1,
+          "1": 59
+        },
+        "sv_turbophysics": {
+          "1": 60
+        },
+        "sv_turbophysics_shadow": {
+          "0": 60
+        },
+        "stand": {
+          "0": 60
+        },
+        "crouch": {
+          "0": 60
+        },
+        "activeObject": {
+          "0": 60
+        }
+      },
+      "postthink": {
+        "callerRvasInServer": {
+          "0x17d85e": 442
+        },
+        "commandZero": 0,
+        "allProxyWordsZeroBeforeAndAfter": true,
+        "allTargetWordsZeroBeforeAndAfter": true,
+        "targetChangedWithinCall": 0,
+        "originChangedWithinCall": 0,
+        "velocityChangedWithinCall": 0,
+        "originBounds": {
+          "min": [
+            -483.91607666015625,
+            -1365.134521484375,
+            -119.96875
+          ],
+          "max": [
+            -76.69038391113281,
+            -849.22998046875,
+            -63.02875900268555
+          ]
+        },
+        "velocityBounds": {
+          "min": [
+            -216.2209930419922,
+            -219.98655700683594,
+            -230.2000274658203
+          ],
+          "max": [
+            209.7573699951172,
+            219.88401794433594,
+            223.13327026367188
+          ]
+        },
+        "flagsBefore": {
+          "0x10081": 316,
+          "0x10082": 119,
+          "0x10080": 7
+        },
+        "flagsAfter": {
+          "0x10081": 316,
+          "0x10082": 119,
+          "0x10080": 7
+        }
+      },
+      "trace": {
+        "callerAddresses": {
+          "0x58bb918c": 105
+        },
+        "callerRvasInEngine": {
+          "0x17918c": 105
+        },
+        "actors": {
+          "0x5845d24c": 105
+        },
+        "commandZero": 105,
+        "nonzeroParents": 0,
+        "parentKinds": {
+          "none": 105
+        },
+        "modelAddresses": {
+          "0x05fe0a20": 16,
+          "0x05f779e0": 80,
+          "0x05f76a60": 5,
+          "0x05fe0b80": 4
+        },
+        "masks": {
+          "0x02004001": 97,
+          "0x020060ab": 5,
+          "0x0200608b": 3
+        },
+        "callbackAddresses": {
+          "0x00becd74": 97,
+          "0x00bec3c4": 5,
+          "0x00bec0a4": 3
+        },
+        "extents": {
+          "(0.0, 0.0, 0.0)": 100,
+          "(1.5, 1.5, 1.5)": 5
+        },
+        "modelOrigins": {
+          "(210.8782196044922, -1229.36572265625, -116.60175323486328)": 7,
+          "(232.0924530029297, -1233.571533203125, -109.05648803710938)": 6,
+          "(280.0, -1253.0, -72.0)": 20,
+          "(280.0, -1252.6875, -60.34375)": 20,
+          "(298.0, -1252.6875, -60.34375)": 20,
+          "(298.0, -1253.0, -72.0)": 20,
+          "(-190.5625, -953.4375, -118.9375)": 5,
+          "(-681.03125, -1430.71875, -116.8125)": 1,
+          "(210.875, -1229.375, -116.625)": 3,
+          "(-716.5625, -1431.9375, -110.96875)": 2,
+          "(-713.53125, -1431.40625, -116.84375)": 1
+        },
+        "modelAngles": {
+          "(-89.84932708740234, -146.56947326660156, 143.60577392578125)": 7,
+          "(0.48253506422042847, 47.865150451660156, 0.00018477522826287895)": 6,
+          "(0.0, 0.0, 0.0)": 80,
+          "(0.52734375, 54.6240234375, 89.12109375)": 5,
+          "(0.0439453125, 222.71484375, 359.9560546875)": 1,
+          "(-89.82421875, -146.5576171875, 143.61328125)": 3,
+          "(0.0439453125, 252.158203125, 0.0439453125)": 2,
+          "(0.0439453125, 257.431640625, 359.8681640625)": 1
+        },
+        "startsolid": {
+          "0": 105
+        },
+        "allsolid": {
+          "0": 105
+        },
+        "fractionBounds": [
+          0.9623087048530579,
+          1.0
+        ],
+        "hitFractionsBelowOne": 16,
+        "contents": {
+          "0x1": 16,
+          "0x0": 89
+        },
+        "surfacePropsRaw": {
+          "0": 105
+        },
+        "surfaceFlagsRaw": {
+          "0": 105
+        },
+        "hitEntityRaw": {
+          "0x0": 105
+        },
+        "axisMatrixNonNull": 0,
+        "inputChangedQueries": 0,
+        "rayIsRay": {
+          "1": 100,
+          "0": 5
+        },
+        "rayIsSwept": {
+          "1": 105
+        }
+      },
+      "destroyEvents": 0,
+      "officialMechanismValidated": false
+    },
+    {
+      "file": "portal_physics_probe_20261021_151436_30468_3.jsonl",
+      "header": {
+        "schema": 2,
+        "epoch": 3,
+        "server": 2039349248,
+        "vphysics": 1479409664,
+        "player": 1810432016,
+        "frequency": 10000000,
+        "reason": "console",
+        "serverSha": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+        "physicsSha": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+        "build": "pe-6AD8D016"
+      },
+      "sampleSpanSeconds": 13.5265934,
+      "recordCount": 471,
+      "dataQuality": "complete",
+      "parserExitCode": 3,
+      "counts": {
+        "postthink": 406,
+        "update_position": 0,
+        "shadow_update": 0,
+        "solver": 0,
+        "controller_update": 0,
+        "shadow_position": 0,
+        "shadow_velocity": 0,
+        "trace_box": 10,
+        "destroy_collide": 0,
+        "baseline": 55
+      },
+      "unavailable": {},
+      "dropped": {
+        "postthink": 0,
+        "update_position": 0,
+        "shadow_update": 0,
+        "solver": 0,
+        "controller_update": 0,
+        "shadow_position": 0,
+        "shadow_velocity": 0,
+        "trace_box": 0,
+        "destroy_collide": 0,
+        "baseline": 0
+      },
+      "contention": 0,
+      "missingCoreKinds": [
+        "update_position",
+        "shadow_update",
+        "controller_update",
+        "shadow_position",
+        "shadow_velocity"
+      ],
+      "missingCollisionObservations": [
+        "solver"
+      ],
+      "sequenceGapsInsideRecordedRange": 0,
+      "threads": {
+        "35632": 471
+      },
+      "baseline": {
+        "states": {
+          "absent": 55
+        },
+        "validMasks": {
+          "0xfffb": 55
+        },
+        "allWordsIdentical": true,
+        "firstWordsHex": [
+          "0x79f773b4",
+          "0x00000000",
+          "0x00000000",
+          "0x05785950",
+          "0x5843fa30",
+          "0x05794870",
+          "0x7a0dcfec",
+          "0x79f049b8",
+          "0x79a17130",
+          "0x00000000",
+          "0x00000000",
+          "0x00000000",
+          "0x796f0d78",
+          "0x00000001",
+          "0x7a12de50",
+          "0x00000000"
+        ],
+        "sourceCounts": {
+          "0": 1,
+          "1": 54
+        },
+        "sv_turbophysics": {
+          "1": 55
+        },
+        "sv_turbophysics_shadow": {
+          "0": 55
+        },
+        "stand": {
+          "0": 55
+        },
+        "crouch": {
+          "0": 55
+        },
+        "activeObject": {
+          "0": 55
+        }
+      },
+      "postthink": {
+        "callerRvasInServer": {
+          "0x17d85e": 406
+        },
+        "commandZero": 0,
+        "allProxyWordsZeroBeforeAndAfter": true,
+        "allTargetWordsZeroBeforeAndAfter": true,
+        "targetChangedWithinCall": 0,
+        "originChangedWithinCall": 0,
+        "velocityChangedWithinCall": 0,
+        "originBounds": {
+          "min": [
+            -764.978515625,
+            -1106.2816162109375,
+            -119.96875
+          ],
+          "max": [
+            -424.33221435546875,
+            -498.5743408203125,
+            -63.00368881225586
+          ]
+        },
+        "velocityBounds": {
+          "min": [
+            -219.99937438964844,
+            -117.11425018310547,
+            -284.67327880859375
+          ],
+          "max": [
+            42.077632904052734,
+            219.81077575683594,
+            275.3266906738281
+          ]
+        },
+        "flagsBefore": {
+          "0x10081": 239,
+          "0x10083": 101,
+          "0x10082": 66
+        },
+        "flagsAfter": {
+          "0x10081": 239,
+          "0x10083": 101,
+          "0x10082": 66
+        }
+      },
+      "trace": {
+        "callerAddresses": {
+          "0x58bb918c": 10
+        },
+        "callerRvasInEngine": {
+          "0x17918c": 10
+        },
+        "actors": {
+          "0x5845d24c": 10
+        },
+        "commandZero": 10,
+        "nonzeroParents": 0,
+        "parentKinds": {
+          "none": 10
+        },
+        "modelAddresses": {
+          "0x05fe0b80": 10
+        },
+        "masks": {
+          "0x02004001": 10
+        },
+        "callbackAddresses": {
+          "0x00becd74": 10
+        },
+        "extents": {
+          "(0.0, 0.0, 0.0)": 10
+        },
+        "modelOrigins": {
+          "(-733.90625, -1429.125, -116.8125)": 4,
+          "(-739.0, -1455.78125, -116.84375)": 3,
+          "(-716.5625, -1431.9375, -110.96875)": 1,
+          "(-741.125, -1463.09375, -111.0)": 1,
+          "(-755.1875, -1491.78125, -116.84375)": 1
+        },
+        "modelAngles": {
+          "(0.087890625, 262.5732421875, 0.0)": 4,
+          "(0.0, 256.552734375, 359.9560546875)": 3,
+          "(0.0439453125, 252.158203125, 0.0439453125)": 1,
+          "(359.9560546875, 238.18359375, 360.0)": 1,
+          "(0.2197265625, 56.689453125, 180.0)": 1
+        },
+        "startsolid": {
+          "0": 10
+        },
+        "allsolid": {
+          "0": 10
+        },
+        "fractionBounds": [
+          0.9533208608627319,
+          1.0
+        ],
+        "hitFractionsBelowOne": 8,
+        "contents": {
+          "0x1": 8,
+          "0x0": 2
+        },
+        "surfacePropsRaw": {
+          "0": 10
+        },
+        "surfaceFlagsRaw": {
+          "0": 10
+        },
+        "hitEntityRaw": {
+          "0x0": 10
+        },
+        "axisMatrixNonNull": 0,
+        "inputChangedQueries": 0,
+        "rayIsRay": {
+          "1": 10
+        },
+        "rayIsSwept": {
+          "1": 10
+        }
+      },
+      "destroyEvents": 0,
+      "officialMechanismValidated": false
+    }
+  ],
+  "totals": {
+    "events": 2130,
+    "counts": {
+      "postthink": 1299,
+      "trace_box": 655,
+      "baseline": 176
+    }
+  }
+}

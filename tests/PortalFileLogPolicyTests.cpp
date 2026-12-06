@@ -17,9 +17,33 @@ namespace
 
 int main()
 {
+    Expect(U::PortalFileLog::ShouldCapture("[PortalGroupProbe] prepared ownedModels=5."), "official group command outcomes reach the file");
+    Expect(!U::PortalFileLog::ShouldSuppressConsole("[PortalGroupProbe] saved reason=portal-pair-changed."), "official group outcomes remain visible");
+    for(const char* message : {
+        "[PortalQueryProbe] refused: unchanged world-brush snapshot unavailable.",
+        "[PortalQueryProbe] prepared ownedModels=10.",
+        "[PortalQueryProbe] started epoch=1.",
+        "[PortalQueryProbe] saved=capture.jsonl samples=8.",
+        "[PortalQueryProbe] active=0 pending=0." })
+    {
+        Expect(U::PortalFileLog::ShouldCapture(message), "C02 command outcomes reach the file");
+        Expect(!U::PortalFileLog::ShouldSuppressConsole(message), "C02 command outcomes remain visible");
+    }
+    Expect(U::PortalFileLog::ShouldCapture("[PortalMovementProbe] started readonly=true."), "C03 command outcomes reach the file");
+    Expect(!U::PortalFileLog::ShouldSuppressConsole("[PortalMovementProbe] saved reason=console."), "C03 command outcomes remain visible");
     using U::PortalFileLog::ShouldCapture;
     using U::PortalFileLog::ShouldSuppressConsole;
     using namespace U::PortalFileLog;
+    for (const char* message : {
+        "[PortalPhysicsProbe] active=0 installed=0 pending=0.",
+        "[PortalPhysicsProbe] refused: binding unavailable controller=00000000.",
+        "[PortalPhysicsProbe] started epoch=1 readonly=true.",
+        "[PortalPhysicsProbe] idle: no active capture or pending data.",
+        "[PortalPhysicsProbe] saved=capture.jsonl events=30." })
+    {
+        Expect(ShouldCapture(message), "probe command outcomes must reach the file");
+        Expect(!ShouldSuppressConsole(message), "probe command outcomes must be visible to the tester");
+    }
     Expect(!ShouldCollectNativeDiagnostics(true,true), "heavy probes must not run by default");
     Expect(!ShouldCapture("[PortalNativeFallState] phase=server-pre."), "compact mode omits high-rate detail");
     Expect(ShouldSuppressConsole("[PortalNativeFallState] phase=server-pre."), "omitted file detail must not leak to console");

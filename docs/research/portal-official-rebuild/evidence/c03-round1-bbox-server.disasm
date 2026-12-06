@@ -1,0 +1,91 @@
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\left4dead2\bin\server.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+100f5630 <.text+0xf4630>:
+100f5630:	53                   	push   ebx
+100f5631:	8b dc                	mov    ebx,esp
+100f5633:	83 ec 08             	sub    esp,0x8
+100f5636:	83 e4 f0             	and    esp,0xfffffff0
+100f5639:	83 c4 04             	add    esp,0x4
+100f563c:	55                   	push   ebp
+100f563d:	8b 6b 04             	mov    ebp,DWORD PTR [ebx+0x4]
+100f5640:	89 6c 24 04          	mov    DWORD PTR [esp+0x4],ebp
+100f5644:	8b ec                	mov    ebp,esp
+100f5646:	83 ec 6c             	sub    esp,0x6c
+100f5649:	56                   	push   esi
+100f564a:	8b f1                	mov    esi,ecx
+100f564c:	8b 06                	mov    eax,DWORD PTR [esi]
+100f564e:	8b 50 38             	mov    edx,DWORD PTR [eax+0x38]
+100f5651:	ff 86 d0 07 00 00    	inc    DWORD PTR [esi+0x7d0]
+100f5657:	ff d2                	call   edx
+100f5659:	50                   	push   eax
+100f565a:	8b 06                	mov    eax,DWORD PTR [esi]
+100f565c:	8b 50 34             	mov    edx,DWORD PTR [eax+0x34]
+100f565f:	8b ce                	mov    ecx,esi
+100f5661:	ff d2                	call   edx
+100f5663:	8b 4b 08             	mov    ecx,DWORD PTR [ebx+0x8]
+100f5666:	50                   	push   eax
+100f5667:	8b 43 0c             	mov    eax,DWORD PTR [ebx+0xc]
+100f566a:	50                   	push   eax
+100f566b:	51                   	push   ecx
+100f566c:	8d 4d a0             	lea    ecx,[ebp-0x60]
+100f566f:	e8 bc ac f3 ff       	call   0x10030330
+100f5674:	8b 16                	mov    edx,DWORD PTR [esi]
+100f5676:	8b 43 14             	mov    eax,DWORD PTR [ebx+0x14]
+100f5679:	8b 92 04 01 00 00    	mov    edx,DWORD PTR [edx+0x104]
+100f567f:	50                   	push   eax
+100f5680:	8b ce                	mov    ecx,esi
+100f5682:	ff d2                	call   edx
+100f5684:	8b 8e cc 07 00 00    	mov    ecx,DWORD PTR [esi+0x7cc]
+100f568a:	89 45 fc             	mov    DWORD PTR [ebp-0x4],eax
+100f568d:	85 c9                	test   ecx,ecx
+100f568f:	74 35                	je     0x100f56c6
+100f5691:	8b 01                	mov    eax,DWORD PTR [ecx]
+100f5693:	8b 40 0c             	mov    eax,DWORD PTR [eax+0xc]
+100f5696:	8d 55 a0             	lea    edx,[ebp-0x60]
+100f5699:	52                   	push   edx
+100f569a:	ff d0                	call   eax
+100f569c:	84 c0                	test   al,al
+100f569e:	74 26                	je     0x100f56c6
+100f56a0:	8b 43 18             	mov    eax,DWORD PTR [ebx+0x18]
+100f56a3:	8b 0d bc 76 7f 10    	mov    ecx,DWORD PTR ds:0x107f76bc
+100f56a9:	8b 11                	mov    edx,DWORD PTR [ecx]
+100f56ab:	8b 52 20             	mov    edx,DWORD PTR [edx+0x20]
+100f56ae:	50                   	push   eax
+100f56af:	8b 45 fc             	mov    eax,DWORD PTR [ebp-0x4]
+100f56b2:	50                   	push   eax
+100f56b3:	8b 43 10             	mov    eax,DWORD PTR [ebx+0x10]
+100f56b6:	50                   	push   eax
+100f56b7:	8b 86 cc 07 00 00    	mov    eax,DWORD PTR [esi+0x7cc]
+100f56bd:	50                   	push   eax
+100f56be:	8d 45 a0             	lea    eax,[ebp-0x60]
+100f56c1:	50                   	push   eax
+100f56c2:	ff d2                	call   edx
+100f56c4:	eb 1d                	jmp    0x100f56e3
+100f56c6:	8b 53 18             	mov    edx,DWORD PTR [ebx+0x18]
+100f56c9:	8b 0d bc 76 7f 10    	mov    ecx,DWORD PTR ds:0x107f76bc
+100f56cf:	8b 01                	mov    eax,DWORD PTR [ecx]
+100f56d1:	8b 40 14             	mov    eax,DWORD PTR [eax+0x14]
+100f56d4:	52                   	push   edx
+100f56d5:	8b 55 fc             	mov    edx,DWORD PTR [ebp-0x4]
+100f56d8:	52                   	push   edx
+100f56d9:	8b 53 10             	mov    edx,DWORD PTR [ebx+0x10]
+100f56dc:	52                   	push   edx
+100f56dd:	8d 55 a0             	lea    edx,[ebp-0x60]
+100f56e0:	52                   	push   edx
+100f56e1:	ff d0                	call   eax
+100f56e3:	8b 16                	mov    edx,DWORD PTR [esi]
+100f56e5:	8b 92 08 01 00 00    	mov    edx,DWORD PTR [edx+0x108]
+100f56eb:	8d 45 fc             	lea    eax,[ebp-0x4]
+100f56ee:	50                   	push   eax
+100f56ef:	8b ce                	mov    ecx,esi
+100f56f1:	ff d2                	call   edx
+100f56f3:	5e                   	pop    esi
+100f56f4:	8b e5                	mov    esp,ebp
+100f56f6:	5d                   	pop    ebp
+100f56f7:	8b e3                	mov    esp,ebx
+100f56f9:	5b                   	pop    ebx
+100f56fa:	c2 14 00             	ret    0x14

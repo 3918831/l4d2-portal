@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Project-wide reverse-engineering and official-mechanism workflow policy is maintained in [AGENTS.md](AGENTS.md#project-wide-research-policy-2026-10-24). Read and follow that section: use installed REA for required binary analysis instead of writing replacement analysis tooling; preserve the BSP branch and use semicolon-terminated game test commands.
+
 ## Project Overview
 
 This is a DLL injection-based game mod for Left 4 Dead 2 that implements a Portal gun feature along with various game modifications (ESP, EnginePrediction, NoSpread). The DLL injects into the L4D2 process and uses function hooking to modify game behavior.

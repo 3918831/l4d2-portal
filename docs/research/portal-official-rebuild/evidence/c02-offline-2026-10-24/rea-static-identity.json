@@ -1,0 +1,161 @@
+{
+  "target": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+  "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+  "machine": "0x14c",
+  "image_base": "0x10000000",
+  "sections": [
+    {
+      "name": ".text",
+      "virtual_size": 3460346,
+      "rva": 4096,
+      "raw_size": 3460608,
+      "raw": 1024
+    },
+    {
+      "name": ".rdata",
+      "virtual_size": 869859,
+      "rva": 3465216,
+      "raw_size": 869888,
+      "raw": 3461632
+    },
+    {
+      "name": ".data",
+      "virtual_size": 2907204,
+      "rva": 4337664,
+      "raw_size": 115712,
+      "raw": 4331520
+    },
+    {
+      "name": ".rsrc",
+      "virtual_size": 16,
+      "rva": 7245824,
+      "raw_size": 512,
+      "raw": 4447232
+    },
+    {
+      "name": ".reloc",
+      "virtual_size": 346492,
+      "rva": 7249920,
+      "raw_size": 346624,
+      "raw": 4447744
+    }
+  ],
+  "constants": [
+    {
+      "va": "0x103727d4",
+      "rva": "0x3727d4",
+      "file_offset": "0x3719d4",
+      "hex": "0000003d",
+      "uint32": 1023410176,
+      "float32": 0.03125
+    },
+    {
+      "va": "0x1034ff24",
+      "rva": "0x34ff24",
+      "file_offset": "0x34f124",
+      "hex": "0000803f",
+      "uint32": 1065353216,
+      "float32": 1.0
+    },
+    {
+      "va": "0x1034ffb4",
+      "rva": "0x34ffb4",
+      "file_offset": "0x34f1b4",
+      "hex": "00000000",
+      "uint32": 0,
+      "float32": 0.0
+    },
+    {
+      "va": "0x103751d0",
+      "rva": "0x3751d0",
+      "file_offset": "0x3743d0",
+      "hex": "804fc3c7",
+      "uint32": 3351465856,
+      "float32": -99999.0
+    }
+  ],
+  "vtable_entries": [
+    {
+      "va": "0x10387410",
+      "rva": "0x387410",
+      "file_offset": "0x386610",
+      "hex": "60971710",
+      "uint32": 269981536,
+      "float32": 2.989611423022584e-29
+    },
+    {
+      "va": "0x1038741c",
+      "rva": "0x38741c",
+      "file_offset": "0x38661c",
+      "hex": "40a21710",
+      "uint32": 269984320,
+      "float32": 2.990449202548393e-29
+    },
+    {
+      "va": "0x10387488",
+      "rva": "0x387488",
+      "file_offset": "0x386688",
+      "hex": "60971710",
+      "uint32": 269981536,
+      "float32": 2.989611423022584e-29
+    },
+    {
+      "va": "0x10387494",
+      "rva": "0x387494",
+      "file_offset": "0x386694",
+      "hex": "40a21710",
+      "uint32": 269984320,
+      "float32": 2.990449202548393e-29
+    }
+  ],
+  "entries": [
+    {
+      "va": "0x10179760",
+      "rva": "0x179760",
+      "file_offset": "0x178b60",
+      "hex": "538bdc83ec0883e4f083c404558b6b04",
+      "uint32": null,
+      "float32": null
+    },
+    {
+      "va": "0x1017a240",
+      "rva": "0x17a240",
+      "file_offset": "0x179640",
+      "hex": "538bdc83ec0883e4f083c404558b6b04",
+      "uint32": null,
+      "float32": null
+    },
+    {
+      "va": "0x1014f9b0",
+      "rva": "0x14f9b0",
+      "file_offset": "0x14edb0",
+      "hex": "558bec83ec345657e853fcffff8bf06a",
+      "uint32": null,
+      "float32": null
+    },
+    {
+      "va": "0x10150410",
+      "rva": "0x150410",
+      "file_offset": "0x14f810",
+      "hex": "558bec535657e8f5f1ffff8bf06a548d",
+      "uint32": null,
+      "float32": null
+    },
+    {
+      "va": "0x1014d5f0",
+      "rva": "0x14d5f0",
+      "file_offset": "0x14c9f0",
+      "hex": "558bec83ec18538bda0fb74304568bf1",
+      "uint32": null,
+      "float32": null
+    },
+    {
+      "va": "0x1014d8e0",
+      "rva": "0x14d8e0",
+      "file_offset": "0x14cce0",
+      "hex": "558bec83ec34538bda0fb74304568bf1",
+      "uint32": null,
+      "float32": null
+    }
+  ]
+}

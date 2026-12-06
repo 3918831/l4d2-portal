@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-10-18T16:59:02.006Z",
+  "reaVersion": "6.7.0",
+  "nodeVersion": "v24.14.0",
+  "originalConfigBytes": 10278,
+  "unrelatedConfigSemanticallyPreserved": true,
+  "registration": {
+    "command": "C:\\Program Files\\nodejs\\node.exe",
+    "args": [
+      "C:\\Users\\Administration\\AppData\\Roaming\\npm\\node_modules\\rea-agents\\scripts\\rea.mjs",
+      "mcp"
+    ],
+    "startup_timeout_sec": 30,
+    "tool_timeout_sec": 1020,
+    "env": {
+      "GHIDRA_INSTALL_DIR": "C:\\Users\\Administration\\AppData\\Local\\Programs\\ghidra_12.1.4_PUBLIC",
+      "JAVA_HOME": "C:\\Program Files\\Java\\jdk-21.0.12.1",
+      "REA_ANALYSIS_PROVIDER": "ghidra",
+      "REA_GHIDRA_STARTUP_TIMEOUT_MS": "900000"
+    }
+  },
+  "nativeArtifactMatchesManifest": true,
+  "nativeArtifactSha256": "28e0a01f74b30232db559bf98f574be82e5c71ad36a86e4c38fe7fb448029856",
+  "target": {
+    "sha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "snapshotSha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "bytes": 9130176,
+    "machine": "0x14c",
+    "imageBase": "0x10000000",
+    "isDll": true
+  }
+}

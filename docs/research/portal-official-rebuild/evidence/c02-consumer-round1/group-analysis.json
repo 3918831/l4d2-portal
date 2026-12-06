@@ -1,0 +1,4294 @@
+{
+  "file": "portal_movement_probe_20261025_104304_115828_1.groups.jsonl",
+  "header": {
+    "schema": "c02-group-shadow-1",
+    "build": "pe-6ADD8BD1",
+    "map": "maps/ssv1.bsp",
+    "movementFile": "portal_movement_probe_20261025_104304_115828_1.jsonl",
+    "reason": "console",
+    "epoch": 1,
+    "generation": 5,
+    "thread": 110996,
+    "entrySide": 0,
+    "frequency": 10000000,
+    "readonly": true,
+    "replacementApproved": false,
+    "constructor": "polyhedron8",
+    "traceSlot": 37,
+    "scope": "world-brush-only",
+    "unsupported": [
+      "displacement",
+      "static-prop",
+      "dynamic-entity",
+      "C04-proxy-lifecycle"
+    ],
+    "metadataOrigin": "entry-back-surface-engine-trace",
+    "attribution": "geometric-candidates-tolerance-0.125",
+    "half": [
+      96,
+      96,
+      96
+    ],
+    "moduleSha": [
+      "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+      "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+      "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+      "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf"
+    ],
+    "renderFrames": [
+      {
+        "center": [
+          -385.375,
+          -1520.46875,
+          -65.96875
+        ],
+        "angles": [
+          0,
+          90,
+          0
+        ]
+      },
+      {
+        "center": [
+          -780.46875,
+          -1190.71875,
+          -65.96875
+        ],
+        "angles": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "collisionFrames": [
+      {
+        "center": [
+          -385.375,
+          -1520.96875,
+          -65.96875
+        ],
+        "angles": [
+          0,
+          90,
+          0
+        ]
+      },
+      {
+        "center": [
+          -780.96875,
+          -1190.71875,
+          -65.96875
+        ],
+        "angles": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "schema": "c02-group-shadow-1",
+    "build": "pe-6ADD8BD1",
+    "epoch": 1,
+    "reason": "console",
+    "quality": "complete",
+    "issues": [],
+    "realSamples": {
+      "1": 255,
+      "2": 200
+    },
+    "diagnosticSamples": 22,
+    "models": 5,
+    "lifecycle": {
+      "created": 5,
+      "destroyed": 5
+    },
+    "provenance": {
+      "unavailable": 2067,
+      "candidate": 288,
+      "ambiguous": 30
+    },
+    "surfaces": [
+      {
+        "side": 0,
+        "domain": 1,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 6,
+        "candidates": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "side": 0,
+        "domain": 2,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 6,
+        "candidates": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "side": 1,
+        "domain": 1,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 4,
+        "candidates": [
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "side": 1,
+        "domain": 2,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 4,
+        "candidates": [
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    "spatiallyUnproven": 0,
+    "unsupported": [
+      "displacement",
+      "static-prop",
+      "dynamic-entity",
+      "C04-proxy-lifecycle"
+    ],
+    "replacementApproved": false
+  },
+  "movement": {
+    "quality": "complete",
+    "issues": [],
+    "missingCoverage": [],
+    "footer": {
+      "complete": true,
+      "events": 29544,
+      "dropped": 0,
+      "contention": 0,
+      "incomplete": 0,
+      "unscopedQueries": 57416
+    },
+    "eventKinds": {
+      "command": 1444,
+      "process-movement": 1444,
+      "player-move": 1444,
+      "categorize": 722,
+      "full-walk-move": 1444,
+      "walk-move": 1102,
+      "solid-mask": 5514,
+      "list-ray": 9118,
+      "setup-move": 722,
+      "finish-move": 722,
+      "engine-ray": 1782,
+      "position": 27,
+      "player-bbox": 3644,
+      "try-player-move": 171,
+      "ground": 244
+    }
+  },
+  "real": {
+    "n": 455,
+    "groups": {
+      "world": {
+        "states": {
+          "clear": 325,
+          "hit": 130
+        },
+        "selected": 443,
+        "selectedStates": {
+          "clear": 313,
+          "hit": 130
+        },
+        "attributionByState": {
+          "clear:none": 325,
+          "hit:single": 130
+        },
+        "sourceCandidateCuts": {
+          "original": 130
+        },
+        "overflow": 0
+      },
+      "wall": {
+        "states": {
+          "clear": 413,
+          "hit": 42
+        },
+        "selected": 2,
+        "selectedStates": {
+          "hit": 2
+        },
+        "attributionByState": {
+          "clear:none": 413,
+          "hit:single": 30,
+          "hit:multiple": 12
+        },
+        "sourceCandidateCuts": {
+          "lower": 12,
+          "original": 30,
+          "wall-back": 12
+        },
+        "overflow": 0
+      },
+      "tube": {
+        "states": {
+          "clear": 423,
+          "hit": 32
+        },
+        "selected": 10,
+        "selectedStates": {
+          "hit": 10
+        },
+        "attributionByState": {
+          "clear:none": 423,
+          "hit:single": 18,
+          "hit:multiple": 14
+        },
+        "sourceCandidateCuts": {
+          "tube": 46
+        },
+        "overflow": 0
+      },
+      "hole": {
+        "states": {
+          "clear": 409,
+          "hit": 46
+        },
+        "selected": 0,
+        "selectedStates": {},
+        "attributionByState": {
+          "clear:none": 409,
+          "hit:single": 46
+        },
+        "sourceCandidateCuts": {
+          "hole": 46
+        },
+        "overflow": 0
+      },
+      "remote": {
+        "states": {
+          "clear": 425,
+          "hit": 30
+        },
+        "selected": 0,
+        "selectedStates": {},
+        "attributionByState": {
+          "clear:none": 425,
+          "hit:single": 30
+        },
+        "sourceCandidateCuts": {
+          "world-front": 24,
+          "original": 6
+        },
+        "overflow": 0
+      }
+    },
+    "transitions": {
+      "clear->clear": 295,
+      "hit->hit": 125,
+      "hit->clear": 18,
+      "clear->hit": 17
+    },
+    "worldCandidateDifferenceFields": {
+      "contents": 312,
+      "fraction": 18,
+      "end": 18,
+      "normal": 30
+    },
+    "geometricDifferenceQueries": 48,
+    "inHole": 46,
+    "spatialUnproven": 0,
+    "metadataAvailable": 455,
+    "remoteHitSelection": {
+      "later": 20,
+      "tie": 2,
+      "hole-miss": 8
+    }
+  },
+  "diagnosticSummary": {
+    "n": 22,
+    "groups": {
+      "world": {
+        "states": {
+          "clear": 18,
+          "overlap": 4
+        },
+        "selected": 10,
+        "selectedStates": {
+          "clear": 6,
+          "overlap": 4
+        },
+        "attributionByState": {
+          "clear:none": 18,
+          "overlap:none": 4
+        },
+        "sourceCandidateCuts": {},
+        "overflow": 0
+      },
+      "wall": {
+        "states": {
+          "clear": 14,
+          "hit": 8
+        },
+        "selected": 0,
+        "selectedStates": {},
+        "attributionByState": {
+          "clear:none": 14,
+          "hit:single": 6,
+          "hit:multiple": 2
+        },
+        "sourceCandidateCuts": {
+          "original": 6,
+          "wall-back": 4
+        },
+        "overflow": 0
+      },
+      "tube": {
+        "states": {
+          "clear": 6,
+          "hit": 16
+        },
+        "selected": 12,
+        "selectedStates": {
+          "hit": 12
+        },
+        "attributionByState": {
+          "clear:none": 6,
+          "hit:single": 16
+        },
+        "sourceCandidateCuts": {
+          "tube": 16
+        },
+        "overflow": 0
+      },
+      "hole": {
+        "states": {
+          "hit": 10,
+          "overlap": 4,
+          "clear": 8
+        },
+        "selected": 0,
+        "selectedStates": {},
+        "attributionByState": {
+          "hit:single": 10,
+          "overlap:none": 4,
+          "clear:none": 8
+        },
+        "sourceCandidateCuts": {
+          "hole": 10
+        },
+        "overflow": 0
+      },
+      "remote": {
+        "states": {
+          "clear": 18,
+          "hit": 4
+        },
+        "selected": 0,
+        "selectedStates": {},
+        "attributionByState": {
+          "clear:none": 18,
+          "hit:multiple": 2,
+          "hit:single": 2
+        },
+        "sourceCandidateCuts": {
+          "world-front": 6
+        },
+        "overflow": 0
+      }
+    },
+    "transitions": {
+      "hit->clear": 2,
+      "overlap->clear": 4,
+      "hit->hit": 12,
+      "overlap->overlap": 4
+    },
+    "worldCandidateDifferenceFields": {
+      "fraction": 10,
+      "end": 2,
+      "startsolid": 4,
+      "allsolid": 2,
+      "left": 6,
+      "start": 4
+    },
+    "geometricDifferenceQueries": 14,
+    "inHole": 14,
+    "spatialUnproven": 0,
+    "metadataAvailable": 22,
+    "remoteHitSelection": {
+      "later": 2,
+      "hole-miss": 2
+    }
+  },
+  "diagnostics": [
+    {
+      "name": "center",
+      "line": 13,
+      "ray": [
+        -385.375,
+        -1460.96875,
+        -65.96875,
+        0.0,
+        -120.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.36666667461395264,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "clear",
+        "fraction": 1.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "world",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "hole": {
+          "state": "hit",
+          "fraction": 0.37057292461395264,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "hold",
+      "line": 14,
+      "ray": [
+        -385.375,
+        -1520.96875,
+        -65.96875,
+        0.0,
+        0.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "overlap",
+        "fraction": 0.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": true,
+        "allsolid": true,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "clear",
+        "fraction": 1.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "world",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "hole": {
+          "state": "overlap",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": true,
+          "allsolid": true,
+          "contents": 1
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "withdraw",
+      "line": 15,
+      "ray": [
+        -385.375,
+        -1520.96875,
+        -65.96875,
+        0.0,
+        60.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "overlap",
+        "fraction": 1.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": true,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "clear",
+        "fraction": 1.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "world",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "hole": {
+          "state": "overlap",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": true,
+          "allsolid": true,
+          "contents": 1
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "rim-left",
+      "line": 16,
+      "ray": [
+        -425.375,
+        -1460.96875,
+        -65.96875,
+        0.0,
+        -120.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.36666667461395264,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "hit",
+        "fraction": 0.36648866534233093,
+        "normal": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "tube",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "hit",
+          "fraction": 0.36666667461395264,
+          "normal": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.36648866534233093,
+          "normal": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "hit",
+          "fraction": 0.37057292461395264,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "rim-right",
+      "line": 17,
+      "ray": [
+        -345.375,
+        -1460.96875,
+        -65.96875,
+        0.0,
+        -120.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.36666667461395264,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "hit",
+        "fraction": 0.36648866534233093,
+        "normal": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "tube",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "hit",
+          "fraction": 0.36666667461395264,
+          "normal": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.36648866534233093,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "hit",
+          "fraction": 0.37057292461395264,
+          "normal": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "rim-top",
+      "line": 18,
+      "ray": [
+        -385.375,
+        -1460.96875,
+        -1.96875,
+        0.0,
+        -120.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.36666667461395264,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "hit",
+        "fraction": 0.36648866534233093,
+        "normal": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "tube",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "hit",
+          "fraction": 0.36666667461395264,
+          "normal": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.36648866534233093,
+          "normal": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "hit",
+          "fraction": 0.37057292461395264,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "rim-bottom",
+      "line": 19,
+      "ray": [
+        -385.375,
+        -1460.96875,
+        -129.96875,
+        0.0,
+        -120.0,
+        0.0,
+        16.0,
+        16.0,
+        36.0
+      ],
+      "world": {
+        "state": "overlap",
+        "fraction": 0.0,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": true,
+        "allsolid": true,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "overlap",
+        "fraction": 0.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": true,
+        "allsolid": true,
+        "contents": 1
+      },
+      "selected": "world",
+      "inHole": true,
+      "groups": {
+        "world": {
+          "state": "overlap",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": true,
+          "allsolid": true,
+          "contents": 1
+        },
+        "wall": {
+          "state": "hit",
+          "fraction": 0.36648866534233093,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.36648866534233093,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "hit",
+          "fraction": 0.37057292461395264,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "remote": {
+          "state": "hit",
+          "fraction": 0.3672390282154083,
+          "normal": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "tube-left",
+      "line": 20,
+      "ray": [
+        -417.5249938964844,
+        -1518.96875,
+        -65.96875,
+        0.0,
+        -4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.5,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "hit",
+        "fraction": 0.494659423828125,
+        "normal": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "tube",
+      "inHole": false,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.494659423828125,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "tube-right",
+      "line": 21,
+      "ray": [
+        -353.2250061035156,
+        -1518.96875,
+        -65.96875,
+        0.0,
+        -4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.5,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "hit",
+        "fraction": 0.494659423828125,
+        "normal": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "tube",
+      "inHole": false,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.494659423828125,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "tube-top",
+      "line": 22,
+      "ray": [
+        -385.375,
+        -1518.96875,
+        -11.818750381469727,
+        0.0,
+        -4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world": {
+        "state": "hit",
+        "fraction": 0.5,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "hit",
+        "fraction": 0.494659423828125,
+        "normal": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "startsolid": false,
+        "allsolid": false,
+        "contents": 1
+      },
+      "selected": "tube",
+      "inHole": false,
+      "groups": {
+        "world": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.494659423828125,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "remote": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        }
+      },
+      "domainsEqual": true
+    },
+    {
+      "name": "tube-bottom",
+      "line": 23,
+      "ray": [
+        -385.375,
+        -1518.96875,
+        -120.1187515258789,
+        0.0,
+        -4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world": {
+        "state": "overlap",
+        "fraction": 0.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": true,
+        "allsolid": true,
+        "contents": 1
+      },
+      "candidate": {
+        "state": "overlap",
+        "fraction": 0.0,
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "startsolid": true,
+        "allsolid": true,
+        "contents": 1
+      },
+      "selected": "world",
+      "inHole": false,
+      "groups": {
+        "world": {
+          "state": "overlap",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": true,
+          "allsolid": true,
+          "contents": 1
+        },
+        "wall": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "tube": {
+          "state": "hit",
+          "fraction": 0.494659423828125,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "hole": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 0
+        },
+        "remote": {
+          "state": "hit",
+          "fraction": 0.5171701908111572,
+          "normal": [
+            4.418035359776695e-08,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        }
+      },
+      "domainsEqual": true
+    }
+  ],
+  "nativeQueries": 2385,
+  "geometricAttributionChecks": 2389,
+  "models": [
+    {
+      "group": "world",
+      "pieces": 2,
+      "brushes": [
+        0,
+        48
+      ],
+      "empty": false,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "wall",
+      "pieces": 10,
+      "brushes": [
+        0,
+        6,
+        8,
+        48
+      ],
+      "empty": false,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "tube",
+      "pieces": 4,
+      "brushes": [
+        -1
+      ],
+      "empty": false,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "hole",
+      "pieces": 1,
+      "brushes": [
+        -1
+      ],
+      "empty": false,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "angles": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": "remote",
+      "pieces": 2,
+      "brushes": [
+        0,
+        48
+      ],
+      "empty": false,
+      "origin": [
+        805.34375,
+        -2301.9375,
+        0.0
+      ],
+      "angles": [
+        -0.0,
+        -90.0,
+        0.0
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "side": 0,
+      "domain": 1,
+      "brush": 6,
+      "name": "BRICK/BRICKWALL053E",
+      "line": 3,
+      "sourceFaces": [
+        [
+          6,
+          -1,
+          -1,
+          2,
+          0
+        ]
+      ],
+      "trace": {
+        "start": [
+          -385.375,
+          -1512.46875,
+          -65.96875
+        ],
+        "end": [
+          -385.375,
+          -1520.96875,
+          -65.96875
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "distance": -1521.0,
+        "fraction": 0.21250000596046448,
+        "contents": 1,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "disp": 0,
+        "surfaceProps": "2900",
+        "surfaceFlags": "0000",
+        "surfacePropsIndex": 41,
+        "surfaceFlagsBits": 0,
+        "entity": 75164928
+      }
+    },
+    {
+      "side": 0,
+      "domain": 2,
+      "brush": 6,
+      "name": "BRICK/BRICKWALL053E",
+      "line": 4,
+      "sourceFaces": [
+        [
+          6,
+          -1,
+          -1,
+          2,
+          0
+        ]
+      ],
+      "trace": {
+        "start": [
+          -385.375,
+          -1512.46875,
+          -65.96875
+        ],
+        "end": [
+          -385.375,
+          -1520.96875,
+          -65.96875
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "distance": -1521.0,
+        "fraction": 0.21250000596046448,
+        "contents": 1,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "disp": 0,
+        "surfaceProps": "2900",
+        "surfaceFlags": "0000",
+        "surfacePropsIndex": 41,
+        "surfaceFlagsBits": 0,
+        "entity": 74418176
+      }
+    },
+    {
+      "side": 1,
+      "domain": 1,
+      "brush": 4,
+      "name": "BRICK/BRICKWALL053E",
+      "line": 6,
+      "sourceFaces": [
+        [
+          4,
+          -1,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "trace": {
+        "start": [
+          -772.46875,
+          -1190.71875,
+          -65.96875
+        ],
+        "end": [
+          -780.96875,
+          -1190.71875,
+          -65.96875
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "distance": -781.0,
+        "fraction": 0.21250000596046448,
+        "contents": 1,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "disp": 0,
+        "surfaceProps": "2900",
+        "surfaceFlags": "0000",
+        "surfacePropsIndex": 41,
+        "surfaceFlagsBits": 0,
+        "entity": 75164928
+      }
+    },
+    {
+      "side": 1,
+      "domain": 2,
+      "brush": 4,
+      "name": "BRICK/BRICKWALL053E",
+      "line": 7,
+      "sourceFaces": [
+        [
+          4,
+          -1,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "trace": {
+        "start": [
+          -772.46875,
+          -1190.71875,
+          -65.96875
+        ],
+        "end": [
+          -780.96875,
+          -1190.71875,
+          -65.96875
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "distance": -781.0,
+        "fraction": 0.21250000596046448,
+        "contents": 1,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "disp": 0,
+        "surfaceProps": "2900",
+        "surfaceFlags": "0000",
+        "surfacePropsIndex": 41,
+        "surfaceFlagsBits": 0,
+        "entity": 74418176
+      }
+    }
+  ],
+  "sites": [
+    {
+      "domain": 1,
+      "name": "bbox-list",
+      "counters": {
+        "domain": 1,
+        "site": 0,
+        "seen": 1822,
+        "inside": 1748,
+        "sampled": 64,
+        "outside": 74,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 441,
+        "limit": 1243
+      },
+      "worldStates": {
+        "clear": 28,
+        "hit": 36
+      },
+      "candidateStates": {
+        "clear": 28,
+        "hit": 36
+      },
+      "candidateUpwardHits": 36,
+      "zeroLength": 1
+    },
+    {
+      "domain": 1,
+      "name": "bbox-direct",
+      "counters": {
+        "domain": 1,
+        "site": 1,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "hull-list",
+      "counters": {
+        "domain": 1,
+        "site": 2,
+        "seen": 2249,
+        "inside": 2164,
+        "sampled": 64,
+        "outside": 85,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 441,
+        "limit": 1659
+      },
+      "worldStates": {
+        "hit": 33,
+        "clear": 31
+      },
+      "candidateStates": {
+        "hit": 32,
+        "clear": 32
+      },
+      "candidateUpwardHits": 26,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "hull-direct",
+      "counters": {
+        "domain": 1,
+        "site": 3,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "ground-0",
+      "counters": {
+        "domain": 1,
+        "site": 4,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "ground-1",
+      "counters": {
+        "domain": 1,
+        "site": 5,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "ground-2",
+      "counters": {
+        "domain": 1,
+        "site": 6,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "ground-3",
+      "counters": {
+        "domain": 1,
+        "site": 7,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "position",
+      "counters": {
+        "domain": 1,
+        "site": 8,
+        "seen": 26,
+        "inside": 24,
+        "sampled": 24,
+        "outside": 2,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 24
+      },
+      "candidateStates": {
+        "clear": 24
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 24
+    },
+    {
+      "domain": 1,
+      "name": "utility-hull",
+      "counters": {
+        "domain": 1,
+        "site": 9,
+        "seen": 51,
+        "inside": 51,
+        "sampled": 7,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 44,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 6,
+        "hit": 1
+      },
+      "candidateStates": {
+        "clear": 6,
+        "hit": 1
+      },
+      "candidateUpwardHits": 1,
+      "zeroLength": 4
+    },
+    {
+      "domain": 1,
+      "name": "server-loop",
+      "counters": {
+        "domain": 1,
+        "site": 10,
+        "seen": 732,
+        "inside": 732,
+        "sampled": 32,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 217,
+        "limit": 483
+      },
+      "worldStates": {
+        "clear": 29,
+        "hit": 3
+      },
+      "candidateStates": {
+        "clear": 28,
+        "hit": 4
+      },
+      "candidateUpwardHits": 4,
+      "zeroLength": 0
+    },
+    {
+      "domain": 1,
+      "name": "other",
+      "counters": {
+        "domain": 1,
+        "site": 11,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "bbox-list",
+      "counters": {
+        "domain": 2,
+        "site": 0,
+        "seen": 1822,
+        "inside": 1748,
+        "sampled": 64,
+        "outside": 74,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 441,
+        "limit": 1243
+      },
+      "worldStates": {
+        "clear": 28,
+        "hit": 36
+      },
+      "candidateStates": {
+        "clear": 28,
+        "hit": 36
+      },
+      "candidateUpwardHits": 36,
+      "zeroLength": 1
+    },
+    {
+      "domain": 2,
+      "name": "bbox-direct",
+      "counters": {
+        "domain": 2,
+        "site": 1,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "hull-list",
+      "counters": {
+        "domain": 2,
+        "site": 2,
+        "seen": 2249,
+        "inside": 2164,
+        "sampled": 64,
+        "outside": 85,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 441,
+        "limit": 1659
+      },
+      "worldStates": {
+        "hit": 33,
+        "clear": 31
+      },
+      "candidateStates": {
+        "hit": 32,
+        "clear": 32
+      },
+      "candidateUpwardHits": 26,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "hull-direct",
+      "counters": {
+        "domain": 2,
+        "site": 3,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "ground-0",
+      "counters": {
+        "domain": 2,
+        "site": 4,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "ground-1",
+      "counters": {
+        "domain": 2,
+        "site": 5,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "ground-2",
+      "counters": {
+        "domain": 2,
+        "site": 6,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "ground-3",
+      "counters": {
+        "domain": 2,
+        "site": 7,
+        "seen": 122,
+        "inside": 122,
+        "sampled": 16,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 106,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 16
+      },
+      "candidateStates": {
+        "clear": 16
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "position",
+      "counters": {
+        "domain": 2,
+        "site": 8,
+        "seen": 1,
+        "inside": 1,
+        "sampled": 1,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 1
+      },
+      "candidateStates": {
+        "clear": 1
+      },
+      "candidateUpwardHits": 0,
+      "zeroLength": 1
+    },
+    {
+      "domain": 2,
+      "name": "utility-hull",
+      "counters": {
+        "domain": 2,
+        "site": 9,
+        "seen": 51,
+        "inside": 51,
+        "sampled": 7,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 44,
+        "limit": 0
+      },
+      "worldStates": {
+        "clear": 6,
+        "hit": 1
+      },
+      "candidateStates": {
+        "clear": 6,
+        "hit": 1
+      },
+      "candidateUpwardHits": 1,
+      "zeroLength": 4
+    },
+    {
+      "domain": 2,
+      "name": "server-loop",
+      "counters": {
+        "domain": 2,
+        "site": 10,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    },
+    {
+      "domain": 2,
+      "name": "other",
+      "counters": {
+        "domain": 2,
+        "site": 11,
+        "seen": 0,
+        "inside": 0,
+        "sampled": 0,
+        "outside": 0,
+        "unsupported": 0,
+        "invalid": 0,
+        "stride": 0,
+        "limit": 0
+      },
+      "worldStates": {},
+      "candidateStates": {},
+      "candidateUpwardHits": 0,
+      "zeroLength": 0
+    }
+  ],
+  "pairedReal": {
+    "keys": 200,
+    "unequal": []
+  },
+  "originalWorldRawEqual": 455,
+  "runtime": {
+    "created": 5,
+    "destroyed": 5,
+    "errors": 0,
+    "restartRequired": false,
+    "wrongThread": 0,
+    "contention": 0
+  },
+  "elapsedMs": {
+    "real": {
+      "n": 455,
+      "min": 0.0184,
+      "max": 0.1766,
+      "total": 16.3268,
+      "p50": 0.0314,
+      "p95": 0.0793,
+      "p99": 0.1095
+    },
+    "diagnostics": {
+      "n": 22,
+      "min": 0.022,
+      "max": 0.1013,
+      "total": 0.7943,
+      "p50": 0.0329,
+      "p95": 0.0759,
+      "p99": 0.1013
+    }
+  },
+  "examples": {
+    "wall-hit-candidate-clear": [
+      {
+        "seq": 1947,
+        "line": 51,
+        "domain": 1,
+        "site": "hull-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070404,
+              3300666880,
+              3268145152,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1053056847,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          }
+        ]
+      },
+      {
+        "seq": 1971,
+        "line": 53,
+        "domain": 2,
+        "site": "hull-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070404,
+              3300666880,
+              3268145152,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1053056847,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3284070409,
+              3300663040,
+              3268145152,
+              3284070397,
+              3300673052,
+              3268145152,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          }
+        ]
+      },
+      {
+        "seq": 2189,
+        "line": 63,
+        "domain": 1,
+        "site": "hull-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "clear",
+          "fraction": 1.0,
+          "normal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3284070229,
+              3300663040,
+              3270504448,
+              3284070157,
+              3300673052,
+              3270504448,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3284070229,
+              3300663040,
+              3270504448,
+              3284070157,
+              3300673052,
+              3270504448,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3284070229,
+              3300663040,
+              3270504448,
+              3284070157,
+              3300673052,
+              3270504448,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3284070229,
+              3300663040,
+              3270504448,
+              3284070201,
+              3300666880,
+              3270504448,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1053056851,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3284070229,
+              3300663040,
+              3270504448,
+              3284070157,
+              3300673052,
+              3270504448,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          }
+        ]
+      }
+    ],
+    "remote-contact": [
+      {
+        "seq": 2234,
+        "line": 65,
+        "domain": 1,
+        "site": "bbox-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070157,
+              3300663040,
+              3270504448,
+              0,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070153,
+              3300666161,
+              3270526566,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270526566,
+              0,
+              1045780513,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  3,
+                  5
+                ]
+              ]
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070155,
+              3300664312,
+              3270513459,
+              2147483648,
+              0,
+              1065353216,
+              3270513459,
+              0,
+              1034802654,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070152,
+              3300666880,
+              3270531662,
+              0,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1048788799,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070156,
+              3300663603,
+              3270508435,
+              2147483648,
+              1065353216,
+              0,
+              3300663603,
+              0,
+              1025103814,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  5
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "seq": 2260,
+        "line": 67,
+        "domain": 2,
+        "site": "bbox-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070157,
+              3300663040,
+              3270504448,
+              0,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070153,
+              3300666161,
+              3270526566,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270526566,
+              0,
+              1045780513,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  3,
+                  5
+                ]
+              ]
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070155,
+              3300664312,
+              3270513459,
+              2147483648,
+              0,
+              1065353216,
+              3270513459,
+              0,
+              1034802654,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070152,
+              3300666880,
+              3270531662,
+              0,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1048788799,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3284070157,
+              3300663040,
+              3270504448,
+              3284070156,
+              3300663603,
+              3270508435,
+              2147483648,
+              1065353216,
+              0,
+              3300663603,
+              0,
+              1025103814,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  5
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "seq": 2484,
+        "line": 79,
+        "domain": 1,
+        "site": "bbox-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3284069737,
+              3300663040,
+              3270504448,
+              3284069737,
+              3300663040,
+              3270504448,
+              0,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3284069737,
+              3300663040,
+              3270504448,
+              3284069733,
+              3300666161,
+              3270526566,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270526566,
+              0,
+              1045780513,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  3,
+                  5
+                ]
+              ]
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3284069737,
+              3300663040,
+              3270504448,
+              3284069735,
+              3300664312,
+              3270513459,
+              2147483648,
+              0,
+              1065353216,
+              3270513459,
+              0,
+              1034802654,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3284069737,
+              3300663040,
+              3270504448,
+              3284069732,
+              3300666880,
+              3270531662,
+              0,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1048788799,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3284069737,
+              3300663040,
+              3270504448,
+              3284069736,
+              3300663603,
+              3270508435,
+              2147483648,
+              1065353216,
+              0,
+              3300663603,
+              0,
+              1025103814,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  5
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "ambiguous-source": [
+      {
+        "seq": 5059,
+        "line": 184,
+        "domain": 1,
+        "site": "bbox-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              0,
+              0,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  9,
+                  2
+                ]
+              ]
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300663040,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283351430,
+              3300666880,
+              3270523045,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1049421233,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "seq": 5084,
+        "line": 186,
+        "domain": 2,
+        "site": "bbox-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 0,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              0,
+              0,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  9,
+                  2
+                ]
+              ]
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300663040,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283351430,
+              3300666880,
+              3270523045,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1049421233,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3283359660,
+              3300663040,
+              3270504448,
+              3283359660,
+              3300663040,
+              3270504448,
+              2147483648,
+              2147483648,
+              1065353216,
+              3270504448,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "seq": 5217,
+        "line": 192,
+        "domain": 1,
+        "site": "hull-list",
+        "world": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "candidate": {
+          "state": "hit",
+          "fraction": 0.0,
+          "normal": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "startsolid": false,
+          "allsolid": false,
+          "contents": 1
+        },
+        "selected": 2,
+        "inHole": true,
+        "groups": [
+          {
+            "group": 0,
+            "trace": [
+              3283007158,
+              3300663040,
+              3270504448,
+              3282889079,
+              3300672290,
+              3270504448,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          },
+          {
+            "group": 1,
+            "trace": [
+              3283007158,
+              3300663040,
+              3270504448,
+              3283007158,
+              3300663040,
+              3270504448,
+              2147483648,
+              1065353216,
+              0,
+              3300663040,
+              0,
+              862243931,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  7,
+                  1
+                ],
+                [
+                  9,
+                  3
+                ]
+              ]
+            }
+          },
+          {
+            "group": 2,
+            "trace": [
+              3283007158,
+              3300663040,
+              3270504448,
+              3283007158,
+              3300663040,
+              3270504448,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300663040,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 3,
+            "trace": [
+              3283007158,
+              3300663040,
+              3270504448,
+              3282958139,
+              3300666880,
+              3270504448,
+              2147483648,
+              1065353216,
+              2147483648,
+              3300666880,
+              0,
+              1054117018,
+              1,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "group": 4,
+            "trace": [
+              3283007158,
+              3300663040,
+              3270504448,
+              3282889079,
+              3300672290,
+              3270504448,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1065353216,
+              0,
+              0,
+              0,
+              1423446472,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "sources": {
+              "overflow": false,
+              "candidates": []
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

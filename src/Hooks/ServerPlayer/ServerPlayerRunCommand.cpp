@@ -1,4 +1,6 @@
 #include "ServerPlayerRunCommand.h"
+#include "../../Portal/PortalMovementProbe.h"
+#include <intrin.h>
 
 #include "../../Portal/L4D2_Portal.h"
 #include "../../Portal/PortalPlayerTeleport.h"
@@ -890,7 +892,10 @@ void __fastcall ServerPlayerRunCommand::PlayerRunCommand::Detour(
 
     CUserCmd* previousActiveCommand = g_activeServerCommand;
     g_activeServerCommand = isLocalServerPlayer ? command : nullptr;
-    Func.Original<FN>()(ecx, edx, command, moveHelper);
+    {
+		PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::Server, PortalMovementProbe::Kind::Command, ecx, _ReturnAddress(), command, ecx);
+		Func.Original<FN>()(ecx, edx, command, moveHelper);
+	}
     g_activeServerCommand = previousActiveCommand;
 
     if (shouldLog && command)

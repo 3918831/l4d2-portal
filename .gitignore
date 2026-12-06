@@ -26,3 +26,11 @@ Reference Code.zip
 .superpowers/
 .claude/settings.local.json
 /TestLog/
+
+# Local verification/build output; research evidence remains tracked.
+__pycache__/
+*.py[cod]
+/tests/obj/
+/tests/bin/
+/src/Debug*/
+/src/Launcher/Debug*/

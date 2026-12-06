@@ -1,0 +1,461 @@
+{
+  "records": [
+    {
+      "file": "analyze-0x1014d5f0.json",
+      "evidence_id": "ev_6e44799699778fd801b144a44b1b462ef6ed1d3381353bb7c11c09677b022ee6",
+      "subject": {
+        "name": "engine.dll",
+        "digest": {
+          "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+        },
+        "local_path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "profile": "70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15",
+      "parameters": {
+        "procedure": "0x1014d5f0"
+      },
+      "unresolved_calls": [],
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+        "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+        "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+        "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+        "Ghidra Listing reports a terminal call at 0x1014d629 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014d6a1 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.",
+        "Ghidra analysis was seeded before auto-analysis from G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-engine-seeds.tsv (sha256 99dccf390790a973e4443e543b331a3a56750cd4189e28cd4d25deab2b047c6c: 6 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.",
+        "Seed outcome: 6 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+        "The Ghidra Program references PDB engine.pdb (GUID 74953c8e-a15b-43d9-bbf3-6fb8f0a85876, age (hex) f, signature unknown, version RSDS); Ghidra reports load state unknown. Original names and types may be missing; an empty name search does not prove a procedure is absent. Use list_procedures and address-based analysis to inspect recovered functions. REA does not admit a caller-selected PDB companion."
+      ]
+    },
+    {
+      "file": "analyze-0x1014d8e0.json",
+      "evidence_id": "ev_eba199c0dd3a857890187d5f5694e0bdfcbd93e6b8e9fefcae29ce84cbbcfe2a",
+      "subject": {
+        "name": "engine.dll",
+        "digest": {
+          "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+        },
+        "local_path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "profile": "70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15",
+      "parameters": {
+        "procedure": "0x1014d8e0"
+      },
+      "unresolved_calls": [],
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+        "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+        "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+        "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+        "Ghidra Listing reports a terminal call at 0x1014d919 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014d991 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.",
+        "Ghidra analysis was seeded before auto-analysis from G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-engine-seeds.tsv (sha256 99dccf390790a973e4443e543b331a3a56750cd4189e28cd4d25deab2b047c6c: 6 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.",
+        "Seed outcome: 6 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+        "The Ghidra Program references PDB engine.pdb (GUID 74953c8e-a15b-43d9-bbf3-6fb8f0a85876, age (hex) f, signature unknown, version RSDS); Ghidra reports load state unknown. Original names and types may be missing; an empty name search does not prove a procedure is absent. Use list_procedures and address-based analysis to inspect recovered functions. REA does not admit a caller-selected PDB companion."
+      ]
+    },
+    {
+      "file": "analyze-0x1014f9b0.json",
+      "evidence_id": "ev_19431c733dc4e1021da5455f8775f5f458c4f79f46db4b1838ff0ca305258fde",
+      "subject": {
+        "name": "engine.dll",
+        "digest": {
+          "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+        },
+        "local_path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "profile": "70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15",
+      "parameters": {
+        "procedure": "0x1014f9b0"
+      },
+      "unresolved_calls": [],
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+        "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+        "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+        "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+        "Ghidra Listing reports a terminal call at 0x1014fb77 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014fc7e to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014fcec to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014fd3e to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014fd9b to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014fdf6 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014fe9d to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014ff08 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014ff5e to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1014ffb5 to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Ghidra Listing reports a terminal call at 0x1015000e to EXTERNAL:0xbf TIER0.DLL::Error (external=true, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+        "Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.",
+        "Ghidra analysis was seeded before auto-analysis from G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-engine-seeds.tsv (sha256 99dccf390790a973e4443e543b331a3a56750cd4189e28cd4d25deab2b047c6c: 6 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.",
+        "Seed outcome: 6 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+        "The Ghidra Program references PDB engine.pdb (GUID 74953c8e-a15b-43d9-bbf3-6fb8f0a85876, age (hex) f, signature unknown, version RSDS); Ghidra reports load state unknown. Original names and types may be missing; an empty name search does not prove a procedure is absent. Use list_procedures and address-based analysis to inspect recovered functions. REA does not admit a caller-selected PDB companion."
+      ]
+    },
+    {
+      "file": "analyze-0x10150410.json",
+      "evidence_id": "ev_638ddd2ce0ef172b1f95f1bbf5969dd93a49270c4db298de0079665289fbcf06",
+      "subject": {
+        "name": "engine.dll",
+        "digest": {
+          "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+        },
+        "local_path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "profile": "70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15",
+      "parameters": {
+        "procedure": "0x10150410"
+      },
+      "unresolved_calls": [],
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+        "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+        "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+        "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+        "Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.",
+        "Ghidra analysis was seeded before auto-analysis from G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-engine-seeds.tsv (sha256 99dccf390790a973e4443e543b331a3a56750cd4189e28cd4d25deab2b047c6c: 6 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.",
+        "Seed outcome: 6 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+        "The Ghidra Program references PDB engine.pdb (GUID 74953c8e-a15b-43d9-bbf3-6fb8f0a85876, age (hex) f, signature unknown, version RSDS); Ghidra reports load state unknown. Original names and types may be missing; an empty name search does not prove a procedure is absent. Use list_procedures and address-based analysis to inspect recovered functions. REA does not admit a caller-selected PDB companion."
+      ]
+    },
+    {
+      "file": "analyze-0x10179760.json",
+      "evidence_id": "ev_bd6cdf1a15b9cac6ee83c35013d93fdabdb5a844c1bbdc4de0546e514ec7ebce",
+      "subject": {
+        "name": "engine.dll",
+        "digest": {
+          "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+        },
+        "local_path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "profile": "70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15",
+      "parameters": {
+        "procedure": "0x10179760"
+      },
+      "unresolved_calls": [
+        {
+          "address": "0x10179949",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179976",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179afd",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179b47",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179b53",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179bc8",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179bdd",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179c41",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x10179cbe",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        }
+      ],
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+        "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+        "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+        "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+        "Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.",
+        "Ghidra analysis was seeded before auto-analysis from G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-engine-seeds.tsv (sha256 99dccf390790a973e4443e543b331a3a56750cd4189e28cd4d25deab2b047c6c: 6 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.",
+        "Seed outcome: 6 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+        "The Ghidra Program references PDB engine.pdb (GUID 74953c8e-a15b-43d9-bbf3-6fb8f0a85876, age (hex) f, signature unknown, version RSDS); Ghidra reports load state unknown. Original names and types may be missing; an empty name search does not prove a procedure is absent. Use list_procedures and address-based analysis to inspect recovered functions. REA does not admit a caller-selected PDB companion."
+      ]
+    },
+    {
+      "file": "analyze-0x1017a240.json",
+      "evidence_id": "ev_162c931c839ca66bffa623889f286966b7dde01e9fbd8ba2f7976d9769a25f5a",
+      "subject": {
+        "name": "engine.dll",
+        "digest": {
+          "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f"
+        },
+        "local_path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "profile": "70926416f3755d52b55b3cd40464df8e61d5a35f372b997fa31e2bbd878a7a15",
+      "parameters": {
+        "procedure": "0x1017a240"
+      },
+      "unresolved_calls": [
+        {
+          "address": "0x1017a323",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x1017a35a",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x1017a37e",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x1017a581",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x1017a5c3",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x1017a645",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        },
+        {
+          "address": "0x1017a687",
+          "reason": "Instruction decoder identifies a call but ReferenceManager supplies no call destination"
+        }
+      ],
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+        "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+        "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+        "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+        "Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.",
+        "Ghidra analysis was seeded before auto-analysis from G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\rea-engine-seeds.tsv (sha256 99dccf390790a973e4443e543b331a3a56750cd4189e28cd4d25deab2b047c6c: 6 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.",
+        "Seed outcome: 6 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+        "The Ghidra Program references PDB engine.pdb (GUID 74953c8e-a15b-43d9-bbf3-6fb8f0a85876, age (hex) f, signature unknown, version RSDS); Ghidra reports load state unknown. Original names and types may be missing; an empty name search does not prove a procedure is absent. Use list_procedures and address-based analysis to inspect recovered functions. REA does not admit a caller-selected PDB companion."
+      ]
+    }
+  ],
+  "closed": true,
+  "cleanup_pending": false,
+  "files": [
+    {
+      "path": "rea-seeded2\\01-open.json",
+      "bytes": 699,
+      "sha256": "ab481fe680feecb8453afdebb23486b7d5d54edbcba00c43e2e3a67a590a15c1"
+    },
+    {
+      "path": "rea-seeded2\\90-export.json",
+      "bytes": 674,
+      "sha256": "ec991c3c9591e71498db58c0fcb2eb2ca9e12a7e8037560b7dd7928e5487762a"
+    },
+    {
+      "path": "rea-seeded2\\91-close.json",
+      "bytes": 875,
+      "sha256": "420c10ded96e17eb20f412fd577e44dbb9c8e111ea5735c519b08b6f0ab293ce"
+    },
+    {
+      "path": "rea-seeded2\\92-session.json",
+      "bytes": 186037,
+      "sha256": "2560c0f14a92c4983fc8e8210c94217810d90b1adf4faa40753bec0b6cd86799"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1014d5f0.json",
+      "bytes": 1582140,
+      "sha256": "a2dab4e7c3e912aec457181802b72fa6846b3a9a52d5b4d24055eb1194762c4b"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1014d5f0.pseudo.txt",
+      "bytes": 3751,
+      "sha256": "b3f74f04c1c08b175a2b558c2b98754557e5c02ffa48c93e6386a18979fa05e5"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1014d8e0.json",
+      "bytes": 1678840,
+      "sha256": "10ced2fdd2ed091b5cba5cc2b45d3a068e9baef26786aa1bb98a0b99c61e22b9"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1014d8e0.pseudo.txt",
+      "bytes": 3804,
+      "sha256": "ea89e4a851065d00956c3b780d6c686e3ec019b7ce0471e287aabf228aa84781"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1014f9b0.json",
+      "bytes": 8524688,
+      "sha256": "0c666a1a7c29436a7f73c401f616a1008f2350837796d8d4acb63358a70a26cb"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1014f9b0.pseudo.txt",
+      "bytes": 13905,
+      "sha256": "769e077fa1165f9ea4fba83745a9ffed5c2cc05d3343230fb28ed934cb7a05b7"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x10150410.json",
+      "bytes": 1657201,
+      "sha256": "9b2448b2cab80f6fffcbb0eb8a3323e96fa96ae06f1d06f1b433acdcfd7ef8c1"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x10150410.pseudo.txt",
+      "bytes": 3307,
+      "sha256": "508d0512241b62ffadae3b8313e0eb21552a6982759a5dc5432180d605911bf3"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x10179760.json",
+      "bytes": 7658569,
+      "sha256": "57d3c5dbeb06793c8f6846a7e974eed424fb06f778036d3bb0d6c9fa6b2a7812"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x10179760.pseudo.txt",
+      "bytes": 7842,
+      "sha256": "09867fdf6dd0408170b0f1f3fd30fa90c2269cf4c13c5c0727118f7bc10ef800"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1017a240.json",
+      "bytes": 4113179,
+      "sha256": "0dee3daedb0c46c7bef078c9363ab2ab961a3f9adcd9fb6e38e26e3983a23a10"
+    },
+    {
+      "path": "rea-seeded2\\analyze-0x1017a240.pseudo.txt",
+      "bytes": 5319,
+      "sha256": "398d9d85e43aae6319f259fea2ec16717b4e97edf3c517a46ba135995330fac6"
+    },
+    {
+      "path": "rea-seeded2\\evidence.json",
+      "bytes": 7782268,
+      "sha256": "05e5139f8fc3f1805c73704b6e1e15ac4a21a24b85cfd63c5fe6453aea1b1c89"
+    },
+    {
+      "path": "rea-seeded2\\registration-under-test.json",
+      "bytes": 501,
+      "sha256": "e6bbb654868d455aee9c1f8c71d6f97df95e4033e9dc516e887ceb00b4144772"
+    },
+    {
+      "path": "rea-seeded2\\server.stderr.log",
+      "bytes": 1443,
+      "sha256": "b80c4fc4d71f9fcd6d49597b720465306d79fae375f23e57faae36db6e5e30ea"
+    },
+    {
+      "path": "rea-seeded2\\snapshot.json",
+      "bytes": 15552420,
+      "sha256": "1c4e58bf0cc78b21fd36b3944df6a9e90afa541e04dad34d983dbd33f17710a7"
+    },
+    {
+      "path": "rea-seeded2\\steps.json",
+      "bytes": 1797,
+      "sha256": "f6cf55ffc292903e50f77ef449b567c62b5971b4a66832eb3545906f94396586"
+    },
+    {
+      "path": "rea-seeded2\\tools.json",
+      "bytes": 9074306,
+      "sha256": "d80ee064b0af7fe47ce86fdf836f7138ad5f7da1449d639dd8824ddeb55a5310"
+    }
+  ],
+  "static_files": [
+    {
+      "path": "rea-bsp.disasm",
+      "bytes": 330499,
+      "sha256": "80c15c6f357bc79b3d8c0e578cf5a65416bc53407fb37ff6ac0980f49435caf1"
+    },
+    {
+      "path": "rea-default-evidence.json",
+      "bytes": 105,
+      "sha256": "000bef2a45fbd4b17adc4e2ab0acd65b076ef5c25f0d8479244c8088730de9cd"
+    },
+    {
+      "path": "rea-engine-seeds.tsv",
+      "bytes": 126,
+      "sha256": "54606d8dbc86839b3ae72e921237756405ceaa520462a6157ff02621175ae7d1"
+    },
+    {
+      "path": "rea-enginetrace.disasm",
+      "bytes": 64653,
+      "sha256": "d8b0f3f788021527ab907c3a05f414e09d34af18520d5c7db413917bb9514520"
+    },
+    {
+      "path": "rea-fullbsp.disasm",
+      "bytes": 28622,
+      "sha256": "7f05cafee9742a5c25a2c6b1fc368acedbec8eb97a7866d6dd9118cbfcd4ec55"
+    },
+    {
+      "path": "rea-plan.json",
+      "bytes": 1835,
+      "sha256": "53321549d7ea6dc6b656336113e00b9a72e85984ff946179c272d2f8fa0b0ce0"
+    },
+    {
+      "path": "rea-plan2.json",
+      "bytes": 1839,
+      "sha256": "e9737ceac5e25ad5299fa13c6b1b4ef4b070e9d7321326ba78eff78a39d7951d"
+    },
+    {
+      "path": "rea-plane-copy.disasm",
+      "bytes": 1525,
+      "sha256": "34860897fb352e4a89cf11fbd2c1f43c571e1c1855891167d4b0c6e168b7990e"
+    },
+    {
+      "path": "rea-read-static.py",
+      "bytes": 2250,
+      "sha256": "daea2d8a3fa53c6d824737989fd6510333c355f581f40d08c75369ae99571a4a"
+    },
+    {
+      "path": "rea-static-identity.json",
+      "bytes": 3689,
+      "sha256": "c72c58b795786ebca140f8584dd978445541974342a3c2945b32af5c1bd3e328"
+    }
+  ]
+}

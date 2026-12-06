@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -196,6 +196,15 @@
     <ClCompile Include="Portal\PortalFallWrite.cpp" />
     <ClCompile Include="Portal\PortalNativeFallProbe.cpp" />
     <ClCompile Include="Portal\PortalPhysicsProbe.cpp" />
+    <ClCompile Include="Portal\PortalQueryComparison.cpp" />
+    <ClCompile Include="Portal\PortalGroupGeometry.cpp" />
+    <ClCompile Include="Portal\PortalGroupPolicy.cpp" />
+    <ClCompile Include="Portal\PortalGroupNative.cpp" />
+    <ClCompile Include="Portal\PortalGroupPreparation.cpp" />
+    <ClCompile Include="Portal\PortalGroupProbe.cpp" />
+    <ClCompile Include="Portal\PortalQueryComparisonPolicy.cpp" />
+    <ClCompile Include="Portal\PortalMovementProbe.cpp" />
+    <ClCompile Include="Portal\PortalConsumerProbe.cpp" />
     <ClCompile Include="Portal\PortalViewReorientation.cpp" />
     <ClCompile Include="Portal\PortalRenderCadenceTracker.cpp" />
     <ClCompile Include="Portal\PortalTransition.cpp" />
@@ -282,7 +291,23 @@
     <ClInclude Include="Portal\PortalFallWriteFingerprint.h" />
     <ClInclude Include="Portal\PortalNativeFallProbe.h" />
     <ClInclude Include="Portal\PortalPhysicsProbe.h" />
+    <ClInclude Include="Portal\PortalQueryComparison.h" />
+    <ClInclude Include="Portal\PortalGroupGeometry.h" />
+    <ClInclude Include="Portal\PortalGroupPolicy.h" />
+    <ClInclude Include="Portal\PortalGroupNative.h" />
+    <ClInclude Include="Portal\PortalGroupPreparation.h" />
+    <ClInclude Include="Portal\PortalGroupProbe.h" />
+    <ClInclude Include="Portal\PortalGroupCapture.h" />
+    <ClInclude Include="Portal\PortalQueryComparisonPolicy.h" />
+    <ClInclude Include="Portal\PortalQueryComparisonCapture.h" />
+    <ClInclude Include="Portal\PortalMovementProbe.h" />
+    <ClInclude Include="Portal\PortalConsumerProbe.h" />
+    <ClInclude Include="Portal\PortalConsumerProbeAbi.h" />
+    <ClInclude Include="Portal\PortalConsumerProbeFingerprint.h" />
+    <ClInclude Include="Portal\PortalMovementProbePolicy.h" />
+    <ClInclude Include="Portal\PortalMovementProbeFingerprint.h" />
     <ClInclude Include="Portal\PortalPhysicsProbeABI.h" />
+    <ClInclude Include="Portal\PortalPhysicsProbeBindings.h" />
     <ClInclude Include="Portal\PortalPhysicsProbePolicy.h" />
     <ClInclude Include="Portal\PortalPhysicsProbeFingerprint.h" />
     <ClInclude Include="Portal\PortalNativeFallPolicy.h" />

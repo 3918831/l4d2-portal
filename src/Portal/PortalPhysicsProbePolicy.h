@@ -3,7 +3,7 @@
 #include <cstdint>
 namespace PortalPhysicsProbePolicy
 {
-    constexpr unsigned kKinds = 9, kPerKind = 2048;
+    constexpr unsigned kHookKinds = 9, kBaselineKind = 9, kKinds = 10, kPerKind = 2048;
     inline bool MatchesEntry(const unsigned char* actual, const unsigned char* expected, const unsigned char* mask)
     {
         for(unsigned i=0;i<16;++i) if((actual[i]&mask[i])!=(expected[i]&mask[i])) return false;
@@ -33,7 +33,7 @@ namespace PortalPhysicsProbePolicy
         bool Relevant(std::uint32_t token, unsigned kind, std::uint32_t actor, std::uint32_t dataA=0, std::uint32_t dataB=0) const
         {
             if(!active || !token || token!=epoch || kind>=kKinds) return false;
-            if(kind<=2) return player && actor==player;
+            if(kind<=2 || kind==kBaselineKind) return player && actor==player;
             if(kind==3) return player && (dataA==player || dataB==player);
             if(kind<=6) return controller && actor==controller;
             return true;

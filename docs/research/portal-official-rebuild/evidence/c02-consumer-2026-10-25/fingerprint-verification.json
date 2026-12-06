@@ -1,0 +1,62 @@
+[
+  {
+    "domain": "server",
+    "boundary": "position",
+    "rva": "0xf57b0",
+    "slot": 61,
+    "entry": "538bdc83ec0883e4f083c404558b6b04",
+    "evidence": "ev_cb4ca0d9baf433f2145f19213455d862805a44b14e222f7eec18034bfca391a7",
+    "subjectSha": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "profile": "11142d54e905996f0f48a40269382cbd639e51ae38e921acdf75af08144ab11c"
+  },
+  {
+    "domain": "server",
+    "boundary": "ground",
+    "rva": "0xf50b0",
+    "slot": -1,
+    "entry": "538bdc83ec0883e4f083c404558b6b04",
+    "evidence": "ev_6a6b099011efd038cb456bba526ed0cc0a1ee5098dbc3300179fbc7cada49486",
+    "subjectSha": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "profile": "11142d54e905996f0f48a40269382cbd639e51ae38e921acdf75af08144ab11c"
+  },
+  {
+    "domain": "server",
+    "boundary": "mask",
+    "rva": "0x2d20f0",
+    "slot": 17,
+    "entry": "558bec53568b750c5733ff85f675078b",
+    "evidence": "ev_f78fa7393e581ef9059fa5d015d4c0c4c230e95358f8561609476a40e5aa84bd",
+    "subjectSha": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+    "profile": "11142d54e905996f0f48a40269382cbd639e51ae38e921acdf75af08144ab11c"
+  },
+  {
+    "domain": "client",
+    "boundary": "position",
+    "rva": "0xff5d0",
+    "slot": 61,
+    "entry": "538bdc83ec0883e4f083c404558b6b04",
+    "evidence": "ev_fd5388fd562e601b191776a0e99bc3a80a9214061ec6fc488b61037b59f8c8da",
+    "subjectSha": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+    "profile": "d1b70696d63167d3636c2fbe4ed078c566d8aff86069e187184d42e232ff0fee"
+  },
+  {
+    "domain": "client",
+    "boundary": "ground",
+    "rva": "0x100f30",
+    "slot": -1,
+    "entry": "538bdc83ec0883e4f083c404558b6b04",
+    "evidence": "ev_9b2ff0f1d42bd328e24a2257d4731d41b2ebbcf687e88f01a9542703789e00a4",
+    "subjectSha": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+    "profile": "d1b70696d63167d3636c2fbe4ed078c566d8aff86069e187184d42e232ff0fee"
+  },
+  {
+    "domain": "client",
+    "boundary": "mask",
+    "rva": "0x276670",
+    "slot": 17,
+    "entry": "558bec53568b750c5733ff85f675078b",
+    "evidence": "ev_bdd1bcc6d773d86e6e068a79cfd8715139cb4b6dbd4a28de05f991b6bbb0a4c0",
+    "subjectSha": "d2553cca3a63bdd844864f5fee2c20a233ab19dee816463a90857b95309982a2",
+    "profile": "d1b70696d63167d3636c2fbe4ed078c566d8aff86069e187184d42e232ff0fee"
+  }
+]

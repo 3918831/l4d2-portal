@@ -1,6 +1,8 @@
 #include "../src/Portal/PortalPhysicsProbePolicy.h"
 #include "../src/Portal/PortalPhysicsProbeABI.h"
 #include "../src/Portal/PortalPhysicsProbeFingerprint.h"
+#include "../src/Portal/PortalPhysicsProbeBindings.h"
+#include <map>
 #include <cstring>
 #include <cassert>
 #include <iostream>
@@ -15,6 +17,35 @@ __declspec(noinline) int __fastcall NativeSolver(void* self, void*, void* a, voi
 }
 int main()
 {
+    {
+        namespace B=PortalPhysicsProbeBindings;
+        constexpr B::Word player=0x1000,server=0x10000000,physics=0x20000000;
+        std::map<B::Word,B::Word> memory={
+            {player,server+0x6973b4},{player+0x1dd8,0x9000},{0x9000,physics+0x1607d0},
+            {server+0x7fe19c,0x4000},{0x4000,physics+0x15fa30},{0x4068,0x5000},{0x500c,server+0x7fcfec},
+            {server+0x7fcfec,server+0x6249b8},{server+0x6249b8,server+0x137130},
+            {player+0x1ddc,0},{player+0x1de0,0},{player+0x224,0},
+            {server+0x802c6c,0x6000},{0x6030,1},{server+0x84de6c,0x7000},{0x7030,0}};
+        const auto read=[&](B::Word at,B::Word& value) { const auto it=memory.find(at); if(it==memory.end()) return false; value=it->second; return true; };
+        auto s=B::Observe(player,server,read);
+        assert(s.Admissible(server,physics) && s.State(physics)==B::ControllerState::Present);
+        memory[player+0x1dd8]=0;
+        s=B::Observe(player,server,read);
+        assert(s.State(physics)==B::ControllerState::Absent && s.Has(B::Controller) && !s.Has(B::ControllerTable));
+        assert(s.Admissible(server,physics)); // the round-1 start gate wrongly rejected this valid baseline
+        assert(s.Has(B::TurboValue) && s.words[B::TurboValue]==1 && s.Has(B::ShadowValue) && s.words[B::ShadowValue]==0);
+        memory.erase(player+0x1dd8); s=B::Observe(player,server,read);
+        assert(!s.Admissible(server,physics) && s.State(physics)==B::ControllerState::ReadFailed);
+        memory[player+0x1dd8]=0x9000; memory[0x9000]=123; s=B::Observe(player,server,read);
+        assert(!s.Admissible(server,physics) && s.State(physics)==B::ControllerState::IdentityMismatch);
+        memory.erase(0x9000); s=B::Observe(player,server,read);
+        assert(!s.Admissible(server,physics) && s.State(physics)==B::ControllerState::ReadFailed);
+        memory[player+0x1dd8]=0; memory[0x4000]=123; s=B::Observe(player,server,read);
+        assert(!s.Admissible(server,physics)); // nullable controller never relaxes environment identity
+        memory[0x4000]=physics+0x15fa30; memory.erase(0x7030); s=B::Observe(player,server,read);
+        assert(s.Admissible(server,physics) && !s.Has(B::ShadowValue)); // unknown cvar must not become observed zero
+        s=B::Observe(0,server,read); assert(!s.Admissible(server,physics));
+    }
     using namespace PortalPhysicsProbePolicy;
     Capture c;
     assert(!c.Accept(1, 0)); // off must never record
@@ -55,6 +86,11 @@ int main()
     assert(identities.Relevant(newEpoch,4,0x5000));
     assert(identities.Relevant(newEpoch,3,0,0x3000,0));
     assert(!identities.Relevant(newEpoch,3,0,0x1000,0));
+    assert(identities.BindController(newEpoch,0x3000,0));
+    assert(identities.Relevant(newEpoch,0,0x3000));
+    assert(!identities.Relevant(newEpoch,4,0));
+    assert(identities.Relevant(newEpoch,9,0x3000)); // baseline survives a genuinely absent controller
+    assert(!identities.Relevant(newEpoch,9,0x1000)); // never sample another player
     for(const auto& target:PortalPhysicsProbeFingerprint::targets)
     {
         unsigned char bytes[16]; std::memcpy(bytes,target.bytes,16);

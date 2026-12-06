@@ -1,0 +1,13 @@
+{
+  "pythonCommand": "C:\\Python314\\python.exe -m unittest discover -s tests -p test_*.py",
+  "pythonTests": 85,
+  "pythonExit": 0,
+  "nativeQueries": 1099,
+  "nativeChecks": 383,
+  "nativeExit": 0,
+  "evaluationExit": 0,
+  "planesControlAllRaw84Equal": true,
+  "constructorABInputDifference": "builder only (digest excluded)",
+  "brokenReportLinks": [],
+  "manifestArtifacts": 68
+}

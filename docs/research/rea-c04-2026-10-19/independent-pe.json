@@ -1,0 +1,79 @@
+{
+  "targetSha256": "278a48dbc2668d6a9e826b3ba47ce798e343b46d4f8b26eda30e8ccc72f1d3dd",
+  "imageBase": "0x10000000",
+  "slots": [
+    {
+      "rva": "0x697af4",
+      "va": "0x10697af4",
+      "fileOffset": "0x696cf4",
+      "hex": "50fe2f10",
+      "name": "CTerrorPlayer slot464",
+      "targetVa": "0x102ffe50",
+      "targetRva": "0x2ffe50"
+    },
+    {
+      "rva": "0x697648",
+      "va": "0x10697648",
+      "fileOffset": "0x696848",
+      "hex": "60aa1610",
+      "name": "CTerrorPlayer slot165",
+      "targetVa": "0x1016aa60",
+      "targetRva": "0x16aa60"
+    }
+  ],
+  "functions": [
+    {
+      "rva": "0x599a50",
+      "va": "0x10599a50",
+      "fileOffset": "0x598e50",
+      "hex": "682cf0681068004000006838615c1068"
+    },
+    {
+      "rva": "0x2ffe50",
+      "va": "0x102ffe50",
+      "fileOffset": "0x2ff250",
+      "hex": "558beca16cde84108378300074065de9"
+    },
+    {
+      "rva": "0x241180",
+      "va": "0x10241180",
+      "fileOffset": "0x240580",
+      "hex": "558bec8b450c568bf18b4d0850518bce"
+    },
+    {
+      "rva": "0x170fb0",
+      "va": "0x10170fb0",
+      "fileOffset": "0x1703b0",
+      "hex": "558bec568bf18b068b909402000057ff"
+    },
+    {
+      "rva": "0x170d60",
+      "va": "0x10170d60",
+      "fileOffset": "0x170160",
+      "hex": "558bec81ec5c060000a1d8db7c1033c5"
+    },
+    {
+      "rva": "0x16aa60",
+      "va": "0x1016aa60",
+      "fileOffset": "0x169e60",
+      "hex": "566a008bf1e8c63ef0ff56e840aafcff"
+    }
+  ],
+  "registrationObjectInstruction": {
+    "rva": "0x599a64",
+    "va": "0x10599a64",
+    "fileOffset": "0x598e64",
+    "hex": "b950de8410"
+  },
+  "compiledDefault": {
+    "rva": "0x5c6138",
+    "va": "0x105c6138",
+    "fileOffset": "0x5c5338",
+    "hex": "3000"
+  },
+  "shadowString": {
+    "fileOffset": "0x68e214",
+    "rva": "0x68f014",
+    "va": "0x1068f014"
+  }
+}

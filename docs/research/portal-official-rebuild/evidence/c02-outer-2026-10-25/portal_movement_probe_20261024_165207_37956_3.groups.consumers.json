@@ -1,0 +1,7102 @@
+{
+  "schema": "c02-consumers-1",
+  "epoch": 3,
+  "quality": "partial",
+  "issues": [
+    "paired-movement-partial"
+  ],
+  "ownershipObserved": false,
+  "forceHistoryReconstructed": false,
+  "replacementApproved": false,
+  "scenarioMeaning": {
+    "unbound": "current handle absent or _With unready; original core trace",
+    "bound-unforced": "hypothetical ready late handle; force=false, allow=false",
+    "bound-forced": "hypothetical ready handle present at movement entry; force=allow=true"
+  },
+  "limits": [
+    "no authoritative ownership/readiness or complete force sequence",
+    "TraceEntity, touch/cvar, clone filters and dynamic entities unobserved",
+    "ground full-hull input/restore bool and consumer return unobserved",
+    "position predicate uses recorded query mask, not the later mask-provider return",
+    "core output complete under a scenario is not gameplay or replacement approval"
+  ],
+  "summary": {
+    "real": 41,
+    "diagnostics": 22,
+    "consumers": {
+      "unmapped-auxiliary": 36,
+      "position-bbox": 5
+    },
+    "positionPredicateMismatches": 5,
+    "scenarioChanges": {
+      "unbound": 0,
+      "bound-unforced": 36,
+      "bound-forced": 41
+    },
+    "unresolvedBBox": {
+      "unbound": 5,
+      "bound-unforced": 5,
+      "bound-forced": 5
+    }
+  },
+  "records": [
+    {
+      "seq": 7,
+      "cmd": 5213,
+      "tick": 5243,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 14,
+      "cmd": 5213,
+      "tick": 5243,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 98,
+      "cmd": 5219,
+      "tick": 5249,
+      "domain": 1,
+      "site": 8,
+      "consumer": "position-bbox",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [
+            "contents",
+            "surface",
+            "entity"
+          ],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": true
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history"
+      ],
+      "positionPredicateMismatch": true
+    },
+    {
+      "seq": 131,
+      "cmd": 5221,
+      "tick": 5251,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 138,
+      "cmd": 5221,
+      "tick": 5251,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 252,
+      "cmd": 5229,
+      "tick": 5259,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 259,
+      "cmd": 5229,
+      "tick": 5259,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 375,
+      "cmd": 5237,
+      "tick": 5267,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 382,
+      "cmd": 5237,
+      "tick": 5267,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 496,
+      "cmd": 5245,
+      "tick": 5275,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 503,
+      "cmd": 5245,
+      "tick": 5275,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 542,
+      "cmd": 5248,
+      "tick": 5278,
+      "domain": 1,
+      "site": 8,
+      "consumer": "position-bbox",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [
+            "contents",
+            "surface",
+            "entity"
+          ],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": true
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history"
+      ],
+      "positionPredicateMismatch": true
+    },
+    {
+      "seq": 620,
+      "cmd": 5253,
+      "tick": 5283,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 628,
+      "cmd": 5253,
+      "tick": 5283,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 742,
+      "cmd": 5261,
+      "tick": 5291,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 750,
+      "cmd": 5261,
+      "tick": 5291,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 865,
+      "cmd": 5269,
+      "tick": 5299,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 872,
+      "cmd": 5269,
+      "tick": 5299,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 986,
+      "cmd": 5277,
+      "tick": 5307,
+      "domain": 1,
+      "site": 8,
+      "consumer": "position-bbox",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [
+            "contents",
+            "surface",
+            "entity"
+          ],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": true
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history"
+      ],
+      "positionPredicateMismatch": true
+    },
+    {
+      "seq": 989,
+      "cmd": 5277,
+      "tick": 5307,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 996,
+      "cmd": 5277,
+      "tick": 5307,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1110,
+      "cmd": 5285,
+      "tick": 5315,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1117,
+      "cmd": 5285,
+      "tick": 5315,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1233,
+      "cmd": 5293,
+      "tick": 5323,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1240,
+      "cmd": 5293,
+      "tick": 5323,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1354,
+      "cmd": 5301,
+      "tick": 5331,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1361,
+      "cmd": 5301,
+      "tick": 5331,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1428,
+      "cmd": 5306,
+      "tick": 5336,
+      "domain": 1,
+      "site": 8,
+      "consumer": "position-bbox",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [
+            "contents",
+            "surface",
+            "entity"
+          ],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": true
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history"
+      ],
+      "positionPredicateMismatch": true
+    },
+    {
+      "seq": 1478,
+      "cmd": 5309,
+      "tick": 5339,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1486,
+      "cmd": 5309,
+      "tick": 5339,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1600,
+      "cmd": 5317,
+      "tick": 5347,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1607,
+      "cmd": 5317,
+      "tick": 5347,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1723,
+      "cmd": 5325,
+      "tick": 5355,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1730,
+      "cmd": 5325,
+      "tick": 5355,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1844,
+      "cmd": 5333,
+      "tick": 5363,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1851,
+      "cmd": 5333,
+      "tick": 5363,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1872,
+      "cmd": 5335,
+      "tick": 5365,
+      "domain": 1,
+      "site": 8,
+      "consumer": "position-bbox",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 0,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:573a30f8",
+              0,
+              0
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": null,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": false
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "touch-or-cvar-unobserved",
+          "changedFields": [
+            "contents",
+            "surface",
+            "entity"
+          ],
+          "portalBlockedBeforeFollowup": false,
+          "l4d2BlockedBeforeFollowup": true
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history"
+      ],
+      "positionPredicateMismatch": true
+    },
+    {
+      "seq": 1968,
+      "cmd": 5341,
+      "tick": 5371,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 1975,
+      "cmd": 5341,
+      "tick": 5371,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 2089,
+      "cmd": 5349,
+      "tick": 5379,
+      "domain": 1,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77819136,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    },
+    {
+      "seq": 2096,
+      "cmd": 5349,
+      "tick": 5379,
+      "domain": 2,
+      "site": 2,
+      "consumer": "unmapped-auxiliary",
+      "scenarios": {
+        "unbound": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -119.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance": -120.0,
+            "plane_meta": 2,
+            "fraction": 0.1666666716337204,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": []
+        },
+        "bound-unforced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": false,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        },
+        "bound-forced": {
+          "trace": {
+            "start": [
+              -256.99578857421875,
+              -1197.310546875,
+              -115.96875
+            ],
+            "end": [
+              -256.99578857421875,
+              -1197.310546875,
+              -139.96875
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "distance": 0.0,
+            "plane_meta": 0,
+            "fraction": 1.0,
+            "contents": 1,
+            "disp_flags": 0,
+            "allsolid": false,
+            "startsolid": false,
+            "left": 0.0,
+            "surface": [
+              "captured-name-pointer:2517a161",
+              35,
+              2048
+            ],
+            "hitgroup": 0,
+            "physics_bone": 0,
+            "world_surface_index": 0,
+            "entity": 77056000,
+            "hitbox": 0
+          },
+          "forceAfter": true,
+          "complete": false,
+          "reason": "consumer-evidence-incomplete",
+          "changedFields": [
+            "end",
+            "normal",
+            "distance",
+            "plane_meta",
+            "fraction"
+          ]
+        }
+      },
+      "unresolved": [
+        "ownership-and-readiness-unobserved",
+        "sampled-query-order-not-force-history",
+        "consumer-route-unmapped"
+      ],
+      "positionPredicateMismatch": false
+    }
+  ],
+  "diagnostics": [
+    {
+      "domain": 1,
+      "diagnostic": 0,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1205.875,
+          -95.96875
+        ],
+        "end": [
+          -254.625,
+          -1205.875,
+          -215.96875
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "plane_meta": 0,
+        "fraction": 1.0,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 1,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1205.875,
+          -155.96875
+        ],
+        "end": [
+          -254.625,
+          -1205.875,
+          -155.96875
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "plane_meta": 0,
+        "fraction": 1.0,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 2,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1205.875,
+          -155.96875
+        ],
+        "end": [
+          -254.625,
+          -1205.875,
+          -95.96875
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "plane_meta": 0,
+        "fraction": 1.0,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 3,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1165.875,
+          -95.96875
+        ],
+        "end": [
+          -254.625,
+          -1165.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.19982294738292694,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 4,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1245.875,
+          -95.96875
+        ],
+        "end": [
+          -254.625,
+          -1245.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.19982294738292694,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 5,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -318.625,
+          -1205.875,
+          -95.96875
+        ],
+        "end": [
+          -318.625,
+          -1205.875,
+          -119.94749450683594
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "distance": -119.94749450683594,
+        "plane_meta": 0,
+        "fraction": 0.19982288777828217,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 6,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -190.625,
+          -1205.875,
+          -95.96875
+        ],
+        "end": [
+          -190.625,
+          -1205.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.19982294738292694,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 7,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1173.7249755859375,
+          -117.96875
+        ],
+        "end": [
+          -254.625,
+          -1173.7249755859375,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          0.9999999403953552
+        ],
+        "distance": -119.94749450683594,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 8,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1238.0250244140625,
+          -117.96875
+        ],
+        "end": [
+          -254.625,
+          -1238.0250244140625,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          0.9999999403953552
+        ],
+        "distance": -119.94749450683594,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 9,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -308.7749938964844,
+          -1205.875,
+          -117.96875
+        ],
+        "end": [
+          -308.7749938964844,
+          -1205.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 1,
+      "diagnostic": 10,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -200.47500610351562,
+          -1205.875,
+          -117.96875
+        ],
+        "end": [
+          -200.47500610351562,
+          -1205.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77819136,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 0,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1205.875,
+          -95.96875
+        ],
+        "end": [
+          -254.625,
+          -1205.875,
+          -215.96875
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "plane_meta": 0,
+        "fraction": 1.0,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 1,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1205.875,
+          -155.96875
+        ],
+        "end": [
+          -254.625,
+          -1205.875,
+          -155.96875
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "plane_meta": 0,
+        "fraction": 1.0,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 2,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1205.875,
+          -155.96875
+        ],
+        "end": [
+          -254.625,
+          -1205.875,
+          -95.96875
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": 0.0,
+        "plane_meta": 0,
+        "fraction": 1.0,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 3,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1165.875,
+          -95.96875
+        ],
+        "end": [
+          -254.625,
+          -1165.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.19982294738292694,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 4,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1245.875,
+          -95.96875
+        ],
+        "end": [
+          -254.625,
+          -1245.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.19982294738292694,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 5,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -318.625,
+          -1205.875,
+          -95.96875
+        ],
+        "end": [
+          -318.625,
+          -1205.875,
+          -119.94749450683594
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "distance": -119.94749450683594,
+        "plane_meta": 0,
+        "fraction": 0.19982288777828217,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 6,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -190.625,
+          -1205.875,
+          -95.96875
+        ],
+        "end": [
+          -190.625,
+          -1205.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.19982294738292694,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 7,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1173.7249755859375,
+          -117.96875
+        ],
+        "end": [
+          -254.625,
+          -1173.7249755859375,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          0.9999999403953552
+        ],
+        "distance": -119.94749450683594,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 8,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -254.625,
+          -1238.0250244140625,
+          -117.96875
+        ],
+        "end": [
+          -254.625,
+          -1238.0250244140625,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          0.9999999403953552
+        ],
+        "distance": -119.94749450683594,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 9,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -308.7749938964844,
+          -1205.875,
+          -117.96875
+        ],
+        "end": [
+          -308.7749938964844,
+          -1205.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    },
+    {
+      "domain": 2,
+      "diagnostic": 10,
+      "observedConsumer": false,
+      "inner": {
+        "start": [
+          -200.47500610351562,
+          -1205.875,
+          -117.96875
+        ],
+        "end": [
+          -200.47500610351562,
+          -1205.875,
+          -119.94750213623047
+        ],
+        "normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "distance": -119.94750213623047,
+        "plane_meta": 0,
+        "fraction": 0.4946880340576172,
+        "contents": 1,
+        "disp_flags": 0,
+        "allsolid": false,
+        "startsolid": false,
+        "left": 0.0,
+        "surface": [
+          "captured-name-pointer:2517a161",
+          35,
+          2048
+        ],
+        "hitgroup": 0,
+        "physics_bone": 0,
+        "world_surface_index": 0,
+        "entity": 77056000,
+        "hitbox": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "schema": "c02-groups-artifacts-1",
+  "artifacts": [
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/build-c02-group-probe.cmd",
+      "sha256": "b29ba7d5e0766fdcffe18f4bb624e067c04ef70e2510f2889341554b2b258769"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/constructors.disasm",
+      "sha256": "3d9ad58a36dd11eeb498ee9d070df7382922913a75c4d54faca2b3a8f49d3bb2"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-builder.disasm",
+      "sha256": "b26bb32b8f0fec0f11e5f47fe71db59f1497e282689388e956c399079151cd82"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/build.log",
+      "sha256": "53bb0f0c5c22119a944af944f2126693ff7384797b16a080a412f182f7c2eb84"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/evaluation.txt",
+      "sha256": "7d8923e98f87ce389d868d97f42a51fd60e9ea87dd2f58f15e144353b39e2fea"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/group-input.json",
+      "sha256": "2736c39ec8dbecbc4d652508676383c53b3f8ce7b04ae4e2fe83d87b32fd4fec"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/native.jsonl",
+      "sha256": "d7744079e32f127fdbc08ea281fb958e6b538df4c3b429dd4613c71a6d0c8b60"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/native.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/native.stdout.txt",
+      "sha256": "79174abf7720035fa49dda7133ba222be92f96a0e0712cf2e070ad91956a48bb"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/receipt.json",
+      "sha256": "365fec68b8e0859701e5ca91f99205fb98c8ea241009b63de03c859d2d8396ce"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/planes-control/result.json",
+      "sha256": "f3e867bd3ff907666203131f7d7d99d7f36486aac87f4e705f8a7915d9485ded"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/build.log",
+      "sha256": "53bb0f0c5c22119a944af944f2126693ff7384797b16a080a412f182f7c2eb84"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/evaluation.txt",
+      "sha256": "849859c9068452ba1b445d6410d9bf6deeb94a5aea16ebc37e4e50efa3509fe7"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/group-input.json",
+      "sha256": "248b042c6a9d757115ad5fc1396f152f1c05110f5c45388b42d37a1af9445fca"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/native.jsonl",
+      "sha256": "d7a335f18041d6af5d1066ceb14e6ec3557e572f14e0de8218ff6ead4809e159"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/native.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/native.stdout.txt",
+      "sha256": "79174abf7720035fa49dda7133ba222be92f96a0e0712cf2e070ad91956a48bb"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/receipt.json",
+      "sha256": "3efb0a54a08fd488f8b432edd908670cafbecd6dbec7b85837ae360431019f42"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron01/result.json",
+      "sha256": "cdd0c879259fda1950d44ea35c8fb0f75f46a049997be80920b5f493580a1b21"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/build.log",
+      "sha256": "53bb0f0c5c22119a944af944f2126693ff7384797b16a080a412f182f7c2eb84"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/evaluation.txt",
+      "sha256": "fa32fa007f03c82a9335d3ea9c44b3529e06e80f49a1b7da8e946b574a48f257"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/group-input.json",
+      "sha256": "cd19d4de1aaafb49791ad4d524ec9db37815122e355d86d2b8a9e3fe31f56fb5"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/native.jsonl",
+      "sha256": "a01db86fe1a2c6d5213455e4fdfa80731392f2f543d680dcff28512c2b3fe6b5"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/native.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/native.stdout.txt",
+      "sha256": "79174abf7720035fa49dda7133ba222be92f96a0e0712cf2e070ad91956a48bb"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/receipt.json",
+      "sha256": "dc5fa640c6423e9cfdb26eb7becba9c4258909c9956a9a0dea14ad973f0a0470"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/polyhedron02/result.json",
+      "sha256": "b12125176d836befd9a50af0125fef5efabccb14a78e2b9c7675bdc77a26369d"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/preservation.json",
+      "sha256": "0091b3dad007db5cb1e22ec724d872d777a4cd2e87edd0c793f4b4e071481b23"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-plan.json",
+      "sha256": "2b9fa3d2ec81ae8ffa735e4d2bf602b93b1e8b9cd2db3b3dcb3f12e4c9f2eb75"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/00-open.json",
+      "sha256": "08d525f06ca2a655fef4fe42b3756798427cddd4485c877bb80fbf8b3cd8d38c"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/1-0x10081af0.json",
+      "sha256": "b30a9bf9de7f83814af7f0ec65eb6a3b46d088b5e025c36835d595bbb02b007d"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/2-0x10081be0.json",
+      "sha256": "ce812af5f2c1a05efc11125f82ee447dd2a2517ee65a79d6d10bdd8d6070db39"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/3-0x100c08a0.json",
+      "sha256": "4cbadef8426b12a754257661411e9914144f3f75b2ef3f47fab66b1b9b7245b0"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/4-0x100c10a0.json",
+      "sha256": "16537b93db51e9bfb5c4b152307df729d278bdb14d897799e9adb81e3817dee8"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/90-export.json",
+      "sha256": "0f4d4f7ba846f5440663985f5e3cda353d61142adc59f66869248e1310fdc111"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/91-close.json",
+      "sha256": "052cc72acfb75907e9ff703ebd805df08cd7d770bdebc4c2da17cf9d10cd8447"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/evidence.json",
+      "sha256": "13f7287c6d896875d16f7ca1768f5fa1e16a7ac0fcec89f997361f8edd69d021"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/index.json",
+      "sha256": "60e11311dff49a3ee40b54ef69b6c9f910c4af4cf2caa6c0292e6e3807ef759b"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-seeded/steps.json",
+      "sha256": "5d7ab7e100fd560d05c5734ac049e2eabfb29aa511c0010911eb58626c5bc207"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/rea-vphysics-seeds.tsv",
+      "sha256": "d8e226d86b3c1859677ecdf88638f77e3d43d17597490cfa7c2a087259b053e0"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/read-vphysics-identity.py",
+      "sha256": "e9286072a42ca2df980d67e103f7599393ed2952fdb3f449701c92e91ef39d8c"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/build.log",
+      "sha256": "7b8df06f54fea4cefee7028ee8b893a79e75e07ca7f0cbd7c7430e15abb18a8f"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/evaluation.txt",
+      "sha256": "7d8923e98f87ce389d868d97f42a51fd60e9ea87dd2f58f15e144353b39e2fea"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/group-input.json",
+      "sha256": "2736c39ec8dbecbc4d652508676383c53b3f8ce7b04ae4e2fe83d87b32fd4fec"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/native.jsonl",
+      "sha256": "d7744079e32f127fdbc08ea281fb958e6b538df4c3b429dd4613c71a6d0c8b60"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/native.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/native.stdout.txt",
+      "sha256": "79174abf7720035fa49dda7133ba222be92f96a0e0712cf2e070ad91956a48bb"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/receipt.json",
+      "sha256": "5fd50248c67276dcd2031b662c9fdfc1dab2d2e3b6b846b04bf33f6b7e980ab0"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/run01/result.json",
+      "sha256": "f3e867bd3ff907666203131f7d7d99d7f36486aac87f4e705f8a7915d9485ded"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/build.log",
+      "sha256": "7b8df06f54fea4cefee7028ee8b893a79e75e07ca7f0cbd7c7430e15abb18a8f"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/evaluation.txt",
+      "sha256": "ac6042ad250d154310fe9fd9df53a46e68d558ec2913c73ce9f9601306cc80a8"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/group-input.json",
+      "sha256": "67d5fa62dcc3e631396e1fe1897a180dffcae1df58383fdfd2d7a5c71f3d7ca5"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/native.jsonl",
+      "sha256": "fcaf5a8f502703dbe92e8a8e9c9bd0ba7a5bdb2028c2f1cbb1aa835d94dffeab"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/native.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/native.stdout.txt",
+      "sha256": "79174abf7720035fa49dda7133ba222be92f96a0e0712cf2e070ad91956a48bb"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/receipt.json",
+      "sha256": "3f4f16e72063141151bdb2b1793c1c494f6e503b202b7c582d0a24df54892739"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter/result.json",
+      "sha256": "ed0870db7faa138bf82d78a362c17bb6d1c4afd374744306f3834f93d2232632"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/tube-recenter-input.json",
+      "sha256": "67d5fa62dcc3e631396e1fe1897a180dffcae1df58383fdfd2d7a5c71f3d7ca5"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/vphysics-identity.json",
+      "sha256": "7795851efa47c891a1bae262814271ee4a0a5171331b0dbdb8f2032ec52f56e5"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/collision_group_probe.cpp",
+      "sha256": "3cb4f4e66f00838007f451d3058f71f4a90cf18e0ba8904bf703be3773653523"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/run-c02-group-probe.ps1",
+      "sha256": "5b7c93cebb182b5e49cf60b6eb4b04f13953961a2541fc1a97682b7d377f78ed"
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/mathlib/polyhedron.cpp",
+      "sha256": "7e0d13ae98f9b9169abcd9b3814dd97d66659fc740d9e8d609bc40286bb54c17"
+    },
+    {
+      "path": "Reference Code/portal-sdk-2013/src/public/mathlib/polyhedron.h",
+      "sha256": "69282eacd147ec608ed3646620d134aeba739f7b628c3573cc56407d52325617"
+    },
+    {
+      "path": "tests/test_portal_group_experiment.py",
+      "sha256": "271999b3d8729ceae58b6f1b2bbbec9f6281860b83ef09fe6a911115c483b25c"
+    },
+    {
+      "path": "tests/test_portal_group_geometry.py",
+      "sha256": "1a92bd507fbd1c6f5aa939e2899db800387619e88f5a8254acc1f027fc47c85f"
+    },
+    {
+      "path": "tests/test_portal_group_polyhedron.py",
+      "sha256": "958db728ed34c1f88cf93b0756fe28f1c28e1eda0f9667ddbea6c0c64c22a962"
+    },
+    {
+      "path": "tools/portal_group_experiment.py",
+      "sha256": "cf6a51ce3612fff01e020f7915f4a827f96fe0832824d000d22449139e97ecb0"
+    },
+    {
+      "path": "tools/portal_group_geometry.py",
+      "sha256": "f5c67ad3e049877130cf1fae3a4c596c8d7937acb71709200140e93d610171da"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/final-review.md",
+      "sha256": "9f331e85881e1c5cfafe0cd6efc85d37b8d72639af81bdbd8d0e733d76b5370d"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/evidence/c02-groups-2026-10-24/verification.json",
+      "sha256": "ac744eeef46499d403344ba8fd7f8da1747d32880d801c6e558c2d3972980de6"
+    },
+    {
+      "path": "docs/research/portal-official-rebuild/c02-official-groups.zh-CN.md",
+      "sha256": "f41da48411d58e216b05e2034449bdfc6daa1edb0eda317babfdadc3975f7c75"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-24-c02-official-groups.zh-CN.md",
+      "sha256": "8771c2350a369ff467d046213a4d9ea020bd1cf9ce7783e4a6bb123b8bef6524"
+    }
+  ]
+}

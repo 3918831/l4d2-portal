@@ -1,0 +1,32 @@
+
+J:\Games\Left 4 Dead 2 v2.2.4.3\bin\engine.dll:     file format pei-i386
+
+
+Disassembly of section .text:
+
+100ee6c0 <.text+0xed6c0>:
+100ee6c0:	55                   	push   ebp
+100ee6c1:	8b ec                	mov    ebp,esp
+100ee6c3:	8b c1                	mov    eax,ecx
+100ee6c5:	8b 4d 08             	mov    ecx,DWORD PTR [ebp+0x8]
+100ee6c8:	d9 01                	fld    DWORD PTR [ecx]
+100ee6ca:	d9 18                	fstp   DWORD PTR [eax]
+100ee6cc:	d9 41 04             	fld    DWORD PTR [ecx+0x4]
+100ee6cf:	d9 58 04             	fstp   DWORD PTR [eax+0x4]
+100ee6d2:	d9 41 08             	fld    DWORD PTR [ecx+0x8]
+100ee6d5:	d9 58 08             	fstp   DWORD PTR [eax+0x8]
+100ee6d8:	d9 41 0c             	fld    DWORD PTR [ecx+0xc]
+100ee6db:	d9 58 0c             	fstp   DWORD PTR [eax+0xc]
+100ee6de:	0f b6 51 10          	movzx  edx,BYTE PTR [ecx+0x10]
+100ee6e2:	88 50 10             	mov    BYTE PTR [eax+0x10],dl
+100ee6e5:	0f b6 51 11          	movzx  edx,BYTE PTR [ecx+0x11]
+100ee6e9:	88 50 11             	mov    BYTE PTR [eax+0x11],dl
+100ee6ec:	0f b6 51 12          	movzx  edx,BYTE PTR [ecx+0x12]
+100ee6f0:	88 50 12             	mov    BYTE PTR [eax+0x12],dl
+100ee6f3:	8a 49 13             	mov    cl,BYTE PTR [ecx+0x13]
+100ee6f6:	88 48 13             	mov    BYTE PTR [eax+0x13],cl
+100ee6f9:	5d                   	pop    ebp
+100ee6fa:	c2 04 00             	ret    0x4
+100ee6fd:	cc                   	int3
+100ee6fe:	cc                   	int3
+100ee6ff:	cc                   	int3

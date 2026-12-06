@@ -1,7 +1,9 @@
 #include "PortalPhysicsProbe.h"
+#include "PortalMovementProbe.h"
 #include "PortalPhysicsProbePolicy.h"
 #include "PortalPhysicsProbeFingerprint.h"
 #include "PortalPhysicsProbeABI.h"
+#include "PortalPhysicsProbeBindings.h"
 #include "PortalPlayerTeleport.h"
 #include "PortalBspCollisionCarver.h"
 #include "../SDK/SDK.h"
@@ -23,6 +25,7 @@ namespace
 {
     namespace P = PortalPhysicsProbePolicy;
     namespace F = PortalPhysicsProbeFingerprint;
+    namespace B = PortalPhysicsProbeBindings;
     using Word = std::uint32_t;
     static_assert(sizeof(void*) == 4, "The researched ABI is x86 only");
     struct Event
@@ -37,8 +40,9 @@ namespace
     std::mutex g_mutex;
     std::atomic<Word> g_epoch{0}, g_local{0}, g_frame{0}, g_sequence{0}, g_contention{0};
     thread_local Word g_parent=0, g_parentEpoch=0;
-    Word g_base[2]{}, g_started=0, g_capturePlayer=0;
-    void* g_original[P::kKinds]{};
+    Word g_base[2]{}, g_started=0, g_capturePlayer=0, g_sampledAt=0;
+    B::Snapshot g_lastBaseline;
+    void* g_original[P::kHookKinds]{};
     bool g_installed=false, g_pending=false, g_installFailed=false;
     char g_path[MAX_PATH]{};
     const char* g_reason="none";
@@ -156,6 +160,9 @@ namespace
     }
     void __fastcall TraceBox(void* self, void*, const void* ray, Word mask, void* info, void* model, const void* origin, const void* angles, void* trace)
     {
+        PortalMovementProbe::Scope scope(PortalMovementProbe::Domain::None,PortalMovementProbe::Kind::NativeRay,self,_ReturnAddress());
+        scope.Ray(ray,mask,info); scope.Value(22,Address(model));
+        scope.Read(23,origin,12,1); scope.Read(26,angles,12,2);
         auto e=Begin(7,self,_ReturnAddress());
         if(e.epoch)
         {
@@ -164,6 +171,7 @@ namespace
             if(e.data[16]) Copy(e,52,reinterpret_cast<void*>(e.data[16]),48,4);
         }
         reinterpret_cast<void(__thiscall*)(void*,const void*,Word,void*,void*,const void*,const void*,void*)>(g_original[7])(self,ray,mask,info,model,origin,angles,trace);
+        scope.Trace(trace,ray);
         if(e.epoch)
         {
             Copy(e,29,trace,84,3); Word after[20]{};
@@ -227,15 +235,18 @@ namespace
         // a FreeLibrary cannot leave callbacks pointing into an unmapped DLL.
         HMODULE owner=nullptr;
         if(!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS|GET_MODULE_HANDLE_EX_FLAG_PIN,
-            reinterpret_cast<LPCWSTR>(&Command),&owner)) return false;
+            reinterpret_cast<LPCWSTR>(&Command),&owner))
+        { U::LogError("[PortalPhysicsProbe] refused: unable to pin diagnostic module.\n"); return false; }
         void* detours[]={PostThink,UpdatePosition,ShadowUpdate,ShouldCollide,ControllerUpdate,ShadowPosition,ShadowVelocity,TraceBox,DestroyCollide};
+        static_assert(sizeof(F::targets)/sizeof(F::targets[0])==P::kHookKinds,"hook fingerprints must match detours");
+        static_assert(sizeof(detours)/sizeof(detours[0])==P::kHookKinds,"baseline events are not hooks");
         unsigned made=0;
-        for(;made<P::kKinds;++made)
+        for(;made<P::kHookKinds;++made)
         {
             const auto& t=F::targets[made]; auto* target=reinterpret_cast<void*>(g_base[t.module]+t.rva);
             if(MH_CreateHook(target,detours[made],&g_original[made])!=MH_OK) break;
         }
-        bool ok=made==P::kKinds;
+        bool ok=made==P::kHookKinds;
         if(!ok)
         {
             for(unsigned i=0;i<made;++i)
@@ -270,20 +281,37 @@ namespace
         auto* client=I::ClientEntityList->GetClientEntity(I::EngineClient->GetLocalPlayer());
         return Address(PortalPlayerTeleport::ResolveServerLocalPlayer(reinterpret_cast<C_TerrorPlayer*>(client)));
     }
-    bool Bindings(Word player)
+    B::Snapshot ObserveBindings(Word player)
     {
-        const Word env=Pointer(g_base[0]+0x7fe19c), helper=env ? Pointer(env+0x68):0;
-        const Word controller=player ? Pointer(player+0x1dd8):0;
-        return player && Pointer(player)==g_base[0]+0x6973b4 && controller && Pointer(controller)==g_base[1]+0x1607d0
-            && env && Pointer(env)==g_base[1]+0x15fa30 && helper && Pointer(helper+0xc)==g_base[0]+0x7fcfec
-            && Pointer(g_base[0]+0x7fcfec)==g_base[0]+0x6249b8 && Pointer(g_base[0]+0x6249b8)==g_base[0]+0x137130;
+        return B::Observe(player,g_base[0],[](Word at,Word& value) { return Read(at,&value,sizeof(value)); });
+    }
+    void PrintBindings(const char* phase, Word player, const B::Snapshot& s)
+    {
+        char turbo[24]="unknown",shadow[24]="unknown";
+        if(s.Has(B::TurboValue)) sprintf_s(turbo,"%d",static_cast<int>(s.words[B::TurboValue]));
+        if(s.Has(B::ShadowValue)) sprintf_s(shadow,"%d",static_cast<int>(s.words[B::ShadowValue]));
+        U::LogInfo("[PortalPhysicsProbe] %s player=%08X controller=%08X controllerState=%s readMask=%04X bindingValid=%u sv_turbophysics=%s sv_turbophysics_shadow=%s.\n",
+            phase,player,s.words[B::Controller],B::StateName(s.State(g_base[1])),s.valid,s.Admissible(g_base[0],g_base[1]),turbo,shadow);
+        if(!s.Admissible(g_base[0],g_base[1]))
+            U::LogWarning("[PortalPhysicsProbe] binding-detail server=%08X physics=%08X playerTable=%08X controllerTable=%08X env=%08X envTable=%08X helper=%08X solver=%08X solverTable=%08X solverFunction=%08X.\n",
+                g_base[0],g_base[1],s.words[B::PlayerTable],s.words[B::ControllerTable],s.words[B::Environment],s.words[B::EnvironmentTable],
+                s.words[B::Helper],s.words[B::Solver],s.words[B::SolverTable],s.words[B::SolverFunction]);
+    }
+    void Baseline(Word player, const B::Snapshot& s, Word source)
+    {
+        auto e=Begin(P::kBaselineKind,reinterpret_cast<void*>(player),nullptr);
+        e.valid=s.valid; e.result=static_cast<Word>(s.State(g_base[1]));
+        std::memcpy(e.data,s.words,sizeof(s.words));
+        e.data[16]=s.Admissible(g_base[0],g_base[1]); e.data[17]=source; // 0 start, 1 ordinary frame
+        Emit(e);
+        g_lastBaseline=s; g_sampledAt=GetTickCount();
     }
     void Save()
     {
         if(!g_pending) return;
         FILE* f=nullptr;
         if(fopen_s(&f,g_path,"wb") || !f) { U::LogError("[PortalPhysicsProbe] write failed; buffer retained, retry stop.\n"); return; }
-        fprintf(f,"{\"schema\":1,\"epoch\":%u,\"server\":%u,\"vphysics\":%u,\"player\":%u,\"frequency\":%lld,\"reason\":\"%s\",\"serverSha\":\"%s\",\"physicsSha\":\"%s\",\"build\":\"%s\"}\n",
+        fprintf(f,"{\"schema\":2,\"epoch\":%u,\"server\":%u,\"vphysics\":%u,\"player\":%u,\"frequency\":%lld,\"reason\":\"%s\",\"serverSha\":\"%s\",\"physicsSha\":\"%s\",\"build\":\"%s\"}\n",
             g_capture.epoch,g_base[0],g_base[1],g_capturePlayer,g_frequency,g_reason,F::modules[0].sha,F::modules[1].sha,U::PortalFileLog::GetBuildId());
         for(unsigned i=0;i<g_capture.total;++i)
         {
@@ -306,39 +334,67 @@ namespace
     {
         g_epoch.store(0,std::memory_order_release);
         std::lock_guard<std::mutex> lock(g_mutex);
+        if(!g_capture.active && !g_pending)
+        {
+            if(!std::strcmp(reason,"console")) U::LogInfo("[PortalPhysicsProbe] idle: no active capture or pending data.\n");
+            return;
+        }
         if(g_capture.active) { g_capture.Stop(); g_reason=reason; g_pending=true; }
         Save();
     }
+}
+bool Busy() { return g_epoch.load()!=0 || g_pending; }
+bool PrepareReadOnlyHooks() { return Install(); }
+bool ValidateModule(const char* name,const char* sha,unsigned timestamp,unsigned size)
+{
+    const auto module=GetModuleHandleA(name); const Word base=Address(module);
+    IMAGE_DOS_HEADER dos{}; IMAGE_NT_HEADERS32 nt{};
+    return module && FileHash(module,sha) && Read(base,&dos,sizeof(dos)) && dos.e_magic==IMAGE_DOS_SIGNATURE
+        && dos.e_lfanew>=0 && dos.e_lfanew<=4096 && Read(base+dos.e_lfanew,&nt,sizeof(nt))
+        && nt.Signature==IMAGE_NT_SIGNATURE && nt.FileHeader.Machine==IMAGE_FILE_MACHINE_I386
+        && nt.OptionalHeader.Magic==IMAGE_NT_OPTIONAL_HDR32_MAGIC
+        && nt.FileHeader.TimeDateStamp==timestamp && nt.OptionalHeader.SizeOfImage==size;
 }
 void Command(const char* action)
 {
     if(!std::strcmp(action,"stop")) { Stop("console"); return; }
     if(std::strcmp(action,"start"))
     {
-        U::LogInfo("[PortalPhysicsProbe] active=%u installed=%u pending=%u usage=portal_physics_probe <start|stop|status>.\n",g_epoch.load()!=0,g_installed,g_pending); return;
-    }
-    if(g_epoch || g_pending) { U::LogWarning("[PortalPhysicsProbe] stop/save the current capture before starting another.\n"); return; }
-    if(G::PortalBspCollisionCarver.IsPhase1Enabled() || G::PortalBspCollisionCarver.IsCarvingActive())
-    { U::LogWarning("[PortalPhysicsProbe] refused: run portal_bsp_phase1 0 before baseline capture.\n"); return; }
-    if(!Install()) return;
-    const Word player=Resolve();
-    if(!Bindings(player))
-    {
-        const Word env=Pointer(g_base[0]+0x7fe19c), helper=env?Pointer(env+0x68):0, controller=player?Pointer(player+0x1dd8):0;
-        U::LogWarning("[PortalPhysicsProbe] refused: binding unavailable server=%08X physics=%08X player=%08X playerTable=%08X controller=%08X controllerTable=%08X env=%08X envTable=%08X helper=%08X solver=%08X.\n",
-            g_base[0],g_base[1],player,Pointer(player),controller,Pointer(controller),env,Pointer(env),helper,helper?Pointer(helper+0xc):0);
+        {
+            std::lock_guard<std::mutex> lock(g_mutex);
+            U::LogInfo("[PortalPhysicsProbe] active=%u installed=%u pending=%u events=%u baselineSamples=%u usage=portal_physics_probe <start|stop|status>.\n",
+                g_epoch.load()!=0,g_installed,g_pending,g_capture.total,g_capture.kept[P::kBaselineKind]);
+        }
+        if(g_installed) { const Word player=Resolve(); PrintBindings("status",player,ObserveBindings(player)); }
         return;
     }
-    std::lock_guard<std::mutex> lock(g_mutex);
+    if(Busy() || PortalMovementProbe::Busy()) { U::LogWarning("[PortalPhysicsProbe] stop/save the current C03 or C04 capture before starting another.\n"); return; }
+    if(G::PortalBspCollisionCarver.IsPhase1Enabled() || G::PortalBspCollisionCarver.IsCarvingActive())
+    { U::LogWarning("[PortalPhysicsProbe] refused: run portal_bsp_phase1 0 before baseline capture.\n"); return; }
+    U::LogInfo("[PortalPhysicsProbe] starting: validating readonly probe bindings.\n");
+    if(!Install()) return;
+    const Word player=Resolve();
+    const auto bindings=ObserveBindings(player);
+    PrintBindings("start",player,bindings);
+    if(!bindings.Admissible(g_base[0],g_base[1]))
+    {
+        U::LogWarning("[PortalPhysicsProbe] refused: binding read/identity failed. A valid absent controller is allowed; run portal_log_flush and provide the log.\n");
+        return;
+    }
     const char* module=U::PortalFileLog::GetLoadedModulePath();
     const char* slash=std::strrchr(module,'\\');
     if(!slash || slash-module>MAX_PATH-90) { U::LogError("[PortalPhysicsProbe] refused: output directory unavailable.\n"); return; }
-    const unsigned epoch=g_capture.Start(player,Pointer(player+0x1dd8)); SYSTEMTIME time{}; GetSystemTime(&time);
-    sprintf_s(g_path,"%.*s\\portal_physics_probe_%04u%02u%02u_%02u%02u%02u_%u_%u.jsonl",int(slash-module),module,
-        time.wYear,time.wMonth,time.wDay,time.wHour,time.wMinute,time.wSecond,GetCurrentProcessId(),epoch);
-    LARGE_INTEGER frequency{}; QueryPerformanceFrequency(&frequency); g_frequency=frequency.QuadPart;
-    g_local=player; g_capturePlayer=player; g_contention=0; g_sequence=0; g_started=GetTickCount();
-    g_epoch.store(epoch,std::memory_order_release);
+    unsigned epoch=0;
+    {
+        std::lock_guard<std::mutex> lock(g_mutex);
+        epoch=g_capture.Start(player,bindings.words[B::Controller]); SYSTEMTIME time{}; GetSystemTime(&time);
+        sprintf_s(g_path,"%.*s\\portal_physics_probe_%04u%02u%02u_%02u%02u%02u_%u_%u.jsonl",int(slash-module),module,
+            time.wYear,time.wMonth,time.wDay,time.wHour,time.wMinute,time.wSecond,GetCurrentProcessId(),epoch);
+        LARGE_INTEGER frequency{}; QueryPerformanceFrequency(&frequency); g_frequency=frequency.QuadPart;
+        g_local=player; g_capturePlayer=player; g_contention=0; g_sequence=0; g_started=GetTickCount();
+        g_epoch.store(epoch,std::memory_order_release);
+    }
+    Baseline(player,bindings,0);
     U::LogInfo("[PortalPhysicsProbe] started epoch=%u duration=15s readonly=true path=%s.\n",epoch,g_path);
 }
 void Frame()
@@ -348,10 +404,14 @@ void Frame()
     if(!token) return;
     const Word player=Resolve();
     if(player!=g_local) { Stop("local-player-changed"); g_local=0; return; }
-    if(!Bindings(player)) { Stop("binding-changed"); return; }
+    const auto bindings=ObserveBindings(player);
+    if(GetTickCount()-g_sampledAt>=250 || bindings.valid!=g_lastBaseline.valid
+        || std::memcmp(bindings.words,g_lastBaseline.words,sizeof(bindings.words))) Baseline(player,bindings,1);
+    if(!bindings.Admissible(g_base[0],g_base[1]))
+    { PrintBindings("binding-changed",player,bindings); Stop("binding-changed"); return; }
     {
         std::lock_guard<std::mutex> lock(g_mutex);
-        g_capture.BindController(token,player,Pointer(player+0x1dd8));
+        g_capture.BindController(token,player,bindings.words[B::Controller]);
     }
     if(G::PortalBspCollisionCarver.IsPhase1Enabled() || G::PortalBspCollisionCarver.IsCarvingActive()) { Stop("bsp-state-changed"); return; }
     if(GetTickCount()-g_started>=15000) Stop("timeout");

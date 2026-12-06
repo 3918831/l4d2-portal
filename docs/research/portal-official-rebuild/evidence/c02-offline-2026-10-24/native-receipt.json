@@ -1,0 +1,74 @@
+{
+  "schema": "c02-native-receipt-1",
+  "utc": "2026-10-23T17:55:19.6675120Z",
+  "modules": [
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\engine.dll",
+      "sha256": "677bbdc3430879a3c2bf25bd3a181791f2286e540260c946425746456cd3ce2f",
+      "executed": false
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+      "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+      "executed": true
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\tier0.dll",
+      "sha256": "b8455bc87953bccbcb83e84e6226412f73f4b570a00ae7d6a9eec0b1162dbae6",
+      "executed": true
+    },
+    {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vstdlib.dll",
+      "sha256": "c61c2bcf4f3d66187d5950ffb188221442799c6cc6a677c0f7e0ab71de759904",
+      "executed": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\sdd\\2026-10-24-c02-offline-replay-and-contract.zh-CN\\native\\collision_capture_replay.exe",
+      "sha256": "78a0ec9e9c4f13ecfafa1c94ec513db70cf510e645e57fdacf34bab439507f04"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\sdd\\2026-10-24-c02-offline-replay-and-contract.zh-CN\\native\\replay_inputs.h",
+      "sha256": "4dc571c84ca543449b4855c4e5952059e40a8a135fe92370a3542a679a151ce9"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\.superpowers\\sdd\\2026-10-24-c02-offline-replay-and-contract.zh-CN\\native\\replay-input.json",
+      "sha256": "51a933623c900750315bdb844659bb065cd6e48951a2ba99f659c5f3e8d426f5"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\collision_capture_replay.cpp",
+      "sha256": "2ca4c06a05d8de5c5312db13c81a43914aa723b53f24f41aed4b5b72e732dfaa"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\tools\\portal_c02_replay.py",
+      "sha256": "cea39094896352a4d1842cc8f3a85c064e161af90f58be5d4e88e2232bd625c7"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\build-c02-capture-replay.cmd",
+      "sha256": "bcb71492e60f50c1f96e46361e107e843ee7a0bf5955fb7528d114a1007bea4e"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\run-c02-capture-replay.ps1",
+      "sha256": "cdf9b529efe79a33bd086fe424291de8095cfafd568c85fe92d1f9d263114619"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\Portal\\PortalQueryComparisonPolicy.h",
+      "sha256": "b4200f00ffe1a811254505be6feef4d39861693a9ed705ebae6290f0d13ff476"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\src\\Portal\\PortalBspQuery.h",
+      "sha256": "be733c92b511590af1462eee18fe32e75043827bfb3bf8d8298ba0b112394787"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\native-replay.jsonl",
+      "sha256": "4957d3bd52b8b40ce30ba6bd07d854c69b62c819e9312251a42b7f48568fed39"
+    },
+    {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-offline-2026-10-24\\native-comparison.json",
+      "sha256": "3dae9e9c957c44ef8b4866e3dc1196b5e62b3fb3228c76c6e794e34932971c8d"
+    }
+  ],
+  "nativeExit": 0,
+  "gameAttached": false
+}

@@ -1,0 +1,474 @@
+{
+  "schema": "c02-consumer-round1-summary-1",
+  "inputs": {
+    "portal_l4d2_traversal.log": "9a96830a65f78031fefaaa9bfd33e10acce10f9989b62f89771b4eea2081e04f",
+    "portal_movement_probe_20261025_104304_115828_1.groups.jsonl": "2e5366ee976dffeb0a817b391e0603bb363876dab7576c7564f1ac58ff7614c9",
+    "portal_movement_probe_20261025_104304_115828_1.jsonl": "305f00fcbba1fe28f62736c080e6d4545175ae215a86b1719151a65162398f17"
+  },
+  "build": "pe-6ADD8BD1",
+  "map": "maps/ssv1.bsp",
+  "captureWindowSeconds": 23.9654349,
+  "movement": {
+    "schema": "c03-movement-3",
+    "build": "pe-6ADD8BD1",
+    "epoch": 1,
+    "reason": "console",
+    "quality": "complete",
+    "issues": [],
+    "missingCoverage": [],
+    "stateGaps": [],
+    "events": 29544,
+    "counts": {
+      "server": {
+        "command": 722,
+        "process-movement": 722,
+        "player-move": 722,
+        "categorize": 722,
+        "full-walk-move": 722,
+        "walk-move": 551,
+        "solid-mask": 2782,
+        "list-ray": 4559,
+        "engine-ray": 1682,
+        "position": 26,
+        "player-bbox": 1822,
+        "try-player-move": 171,
+        "ground": 122
+      },
+      "client": {
+        "command": 722,
+        "setup-move": 722,
+        "process-movement": 722,
+        "player-move": 722,
+        "full-walk-move": 722,
+        "walk-move": 551,
+        "solid-mask": 2732,
+        "list-ray": 4559,
+        "finish-move": 722,
+        "engine-ray": 100,
+        "player-bbox": 1822,
+        "ground": 122,
+        "position": 1
+      }
+    },
+    "losses": {
+      "dropped": 0,
+      "contention": 0,
+      "incomplete": 0
+    },
+    "unscopedQueries": 57416,
+    "sharedCommands": 722,
+    "bboxCoverage": {
+      "server": {
+        "total": 1822,
+        "covered": 1822,
+        "missing": 0,
+        "multiple": 0,
+        "direct": 0,
+        "list": 1822,
+        "listWithFallback": 0
+      },
+      "client": {
+        "total": 1822,
+        "covered": 1822,
+        "missing": 0,
+        "multiple": 0,
+        "direct": 0,
+        "list": 1822,
+        "listWithFallback": 0
+      }
+    },
+    "unverifiedStages": [
+      "client-categorize",
+      "client-try",
+      "client-step",
+      "check-stuck-label"
+    ]
+  },
+  "movementComparison": {
+    "keys": 722,
+    "singleInvocationPairs": 722,
+    "unpairedOrReplayed": 0,
+    "before": {
+      "rawDifferences": {
+        "origin": 0,
+        "velocity": 0,
+        "buttons": 39,
+        "oldButtons": 39,
+        "groundHandle": 559,
+        "stepHeight": 0
+      },
+      "rawGroundPairs": {
+        "04a3c000/0023c000": 559,
+        "ffffffff/ffffffff": 163
+      },
+      "buttonXors": {
+        "0": 683,
+        "2": 39
+      },
+      "oldButtonXors": {
+        "0": 683,
+        "2": 39
+      }
+    },
+    "after": {
+      "rawDifferences": {
+        "origin": 0,
+        "velocity": 0,
+        "buttons": 39,
+        "oldButtons": 39,
+        "groundHandle": 559,
+        "stepHeight": 0
+      },
+      "rawGroundPairs": {
+        "04a3c000/0023c000": 559,
+        "ffffffff/ffffffff": 163
+      },
+      "buttonXors": {
+        "0": 683,
+        "2": 39
+      },
+      "oldButtonXors": {
+        "0": 683,
+        "2": 39
+      }
+    },
+    "groundHandleInterpretation": "Raw domain-local handles differ. Per current SDK entry mask 0xfff both noninvalid values identify entry 0; this is not raw handle equality or a new native ABI proof."
+  },
+  "consumerQuality": "complete",
+  "originalQuality": "complete",
+  "consumerIssues": [],
+  "consumers": {
+    "server": {
+      "position": {
+        "count": 26,
+        "originalBlocked": 0,
+        "rawTraceStates": {
+          "clear": 26
+        },
+        "maskPairs": {
+          "02014a0b/02014a0b": 26
+        },
+        "returnedHandles": {
+          "ffffffff": 26
+        },
+        "candidates": {
+          "partial": 26
+        },
+        "candidateGaps": {
+          "position-query-or-return-mask-unobserved": 2,
+          "touch-or-cvar-unobserved": 24
+        },
+        "conditionalPredicateMismatchByScenario": {
+          "unbound": 0,
+          "bound-unforced": 0,
+          "bound-forced": 24
+        }
+      },
+      "ground": {
+        "count": 122,
+        "quadrants": {
+          "4": 122
+        },
+        "restoreRawWords": {
+          "1": 122
+        },
+        "originalFullHullInputStates": {
+          "clear": 122
+        },
+        "originalQuadrantStates": {
+          "clear": 488
+        },
+        "boundaryGroundPairs": {
+          "ffffffff/ffffffff": 122
+        },
+        "candidates": {
+          "conditional": 16,
+          "partial": 106
+        },
+        "candidateGaps": {
+          "sampled-quadrant-unavailable": 106
+        },
+        "candidateStates": {
+          "clear": 16
+        },
+        "candidateFinalNormals": {
+          "[0.0, 0.0, 0.0]": 16
+        },
+        "candidateEntityNonzero": 16,
+        "interpretation": "A nonzero copied candidate entity (legacy report field supportEntity) does not prove support; normal and the later consumer still decide."
+      }
+    },
+    "client": {
+      "position": {
+        "count": 1,
+        "originalBlocked": 0,
+        "rawTraceStates": {
+          "clear": 1
+        },
+        "maskPairs": {
+          "02014a0b/02014a0b": 1
+        },
+        "returnedHandles": {
+          "ffffffff": 1
+        },
+        "candidates": {
+          "partial": 1
+        },
+        "candidateGaps": {
+          "touch-or-cvar-unobserved": 1
+        },
+        "conditionalPredicateMismatchByScenario": {
+          "unbound": 0,
+          "bound-unforced": 0,
+          "bound-forced": 1
+        }
+      },
+      "ground": {
+        "count": 122,
+        "quadrants": {
+          "4": 122
+        },
+        "restoreRawWords": {
+          "1": 122
+        },
+        "originalFullHullInputStates": {
+          "clear": 122
+        },
+        "originalQuadrantStates": {
+          "clear": 488
+        },
+        "boundaryGroundPairs": {
+          "ffffffff/ffffffff": 122
+        },
+        "candidates": {
+          "conditional": 16,
+          "partial": 106
+        },
+        "candidateGaps": {
+          "sampled-quadrant-unavailable": 106
+        },
+        "candidateStates": {
+          "clear": 16
+        },
+        "candidateFinalNormals": {
+          "[0.0, 0.0, 0.0]": 16
+        },
+        "candidateEntityNonzero": 16,
+        "interpretation": "A nonzero copied candidate entity (legacy report field supportEntity) does not prove support; normal and the later consumer still decide."
+      }
+    }
+  },
+  "groupValidation": {
+    "schema": "c02-group-shadow-1",
+    "build": "pe-6ADD8BD1",
+    "epoch": 1,
+    "reason": "console",
+    "quality": "complete",
+    "issues": [],
+    "realSamples": {
+      "1": 255,
+      "2": 200
+    },
+    "diagnosticSamples": 22,
+    "models": 5,
+    "lifecycle": {
+      "created": 5,
+      "destroyed": 5
+    },
+    "provenance": {
+      "unavailable": 2067,
+      "candidate": 288,
+      "ambiguous": 30
+    },
+    "surfaces": [
+      {
+        "side": 0,
+        "domain": 1,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 6,
+        "candidates": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "side": 0,
+        "domain": 2,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 6,
+        "candidates": [
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "side": 1,
+        "domain": 1,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 4,
+        "candidates": [
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "side": 1,
+        "domain": 2,
+        "name": "BRICK/BRICKWALL053E",
+        "brush": 4,
+        "candidates": [
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    "spatiallyUnproven": 0,
+    "unsupported": [
+      "displacement",
+      "static-prop",
+      "dynamic-entity",
+      "C04-proxy-lifecycle"
+    ],
+    "replacementApproved": false
+  },
+  "commandTimeline": [
+    {
+      "line": 2151,
+      "text": "[Portal of L4D2] [PortalMovementProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 2154,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=0 pending=0 entry=blue generation=0 samples=0 realServer=0 realClient=0 created=0 destroyed=0 errors=0 restartRequired=0 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 2155,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=2 consumers=0 active=0 installed=0 pending=0 events=0 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 2650,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 2652,
+      "text": "[Portal of L4D2] [PortalGroupProbe] prepared entry=blue generation=5 ownedModels=5 geometry=polyhedron8 surfaces=engine-values readonly=true."
+    },
+    {
+      "line": 2653,
+      "text": "[Portal of L4D2] [PortalGroupProbe] started epoch=1 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261025_104304_115828_1.groups.jsonl diagnostics=22; real movement is still blocked by original map collision."
+    },
+    {
+      "line": 2654,
+      "text": "[Portal of L4D2] [PortalMovementProbe] started schema=3 consumers=1 epoch=1 duration=30s capacity=65536 readonly=true listQuery=installed oldButtons=enabled groundOffsets=244/13C traceServer=557AFA40 traceClient=557AFA5C serverPlayer=3DBA9240 clientPlayer=48384020 path=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261025_104304_115828_1.jsonl."
+    },
+    {
+      "line": 3036,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=1 pending=0 entry=blue generation=5 samples=477 realServer=255 realClient=200 created=5 destroyed=0 errors=0 restartRequired=0 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 3037,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=3 consumers=1 active=1 installed=1 pending=0 events=29544 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 3038,
+      "text": "[Portal of L4D2] [PortalGroupProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261025_104304_115828_1.groups.jsonl records=477 created=5 destroyed=5 errors=0 reason=console restartRequired=0 readonly=true."
+    },
+    {
+      "line": 3039,
+      "text": "[Portal of L4D2] [PortalMovementProbe] saved=J:\\Games\\Left 4 Dead 2 v2.2.4.3\\portal_movement_probe_20261025_104304_115828_1.jsonl events=29544 reason=console incomplete=0 dropped=0."
+    },
+    {
+      "line": 3040,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=0 pending=0 entry=blue generation=5 samples=477 realServer=255 realClient=200 created=5 destroyed=5 errors=0 restartRequired=0 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 3041,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=3 consumers=1 active=0 installed=1 pending=0 events=29544 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 4270,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 4271,
+      "text": "[Portal of L4D2] [PortalGroupProbe] refused: preparation incomplete created=1 destroyed=0 errors=1 restartRequired=1; no query replacement."
+    },
+    {
+      "line": 4397,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 4717,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=0 pending=0 entry=blue generation=5 samples=0 realServer=0 realClient=0 created=1 destroyed=0 errors=1 restartRequired=1 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 4718,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=3 consumers=1 active=0 installed=1 pending=0 events=29544 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 4719,
+      "text": "[Portal of L4D2] [PortalMovementProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 4720,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=0 pending=0 entry=blue generation=5 samples=0 realServer=0 realClient=0 created=1 destroyed=0 errors=1 restartRequired=1 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 4721,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=3 consumers=1 active=0 installed=1 pending=0 events=29544 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 5047,
+      "text": "[Portal of L4D2] [PortalMovementProbe] starting: validating read-only query hooks."
+    },
+    {
+      "line": 5210,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=0 pending=0 entry=blue generation=5 samples=0 realServer=0 realClient=0 created=1 destroyed=0 errors=1 restartRequired=1 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 5211,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=3 consumers=1 active=0 installed=1 pending=0 events=29544 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    },
+    {
+      "line": 5212,
+      "text": "[Portal of L4D2] [PortalMovementProbe] idle: no active capture or pending data."
+    },
+    {
+      "line": 5213,
+      "text": "[Portal of L4D2] [PortalGroupProbe] active=0 pending=0 entry=blue generation=5 samples=0 realServer=0 realClient=0 created=1 destroyed=0 errors=1 restartRequired=1 usage=portal_group_probe start <blue|orange>; / stop; / status;."
+    },
+    {
+      "line": 5214,
+      "text": "[Portal of L4D2] [PortalMovementProbe] schema=3 consumers=1 active=0 installed=1 pending=0 events=29544 dropped=0 contention=0 usage=portal_movement_probe <start|stop|status>."
+    }
+  ],
+  "startAttempts": 4,
+  "successfulStarts": 1,
+  "failureLine": 4271,
+  "lastPlacementBeforeFailure": {
+    "blue": {
+      "line": 4115,
+      "hit": "291.969,-178.625,-65.969",
+      "normal": "-1.000000,-0.000000,-0.000000"
+    },
+    "orange": {
+      "line": 3938,
+      "hit": "623.969,-1140.656,-65.969",
+      "normal": "-1.000000,-0.000000,-0.000000"
+    }
+  },
+  "replacementApproved": false,
+  "limits": [
+    "one successful wall capture only",
+    "failed preparation has no dumped mesh or native failure stage",
+    "no real supporting quadrant, position overlap or remote final winner",
+    "C04 unchanged"
+  ]
+}

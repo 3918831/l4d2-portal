@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"J:\\\\Games\\\\Left 4 Dead 2 v2.2.4.3\\\\bin\\\\vphysics.dll\",\"format\":\"pe\",\"kind\":\"executable\",\"sha256\":\"fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf\",\"architecture\":\"x86\"}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "J:\\Games\\Left 4 Dead 2 v2.2.4.3\\bin\\vphysics.dll",
+      "format": "pe",
+      "kind": "executable",
+      "sha256": "fb67731de574e015cfcbd5c2544098f4a2305695bbcd3c529356bc22890323bf",
+      "architecture": "x86"
+    }
+  }
+}

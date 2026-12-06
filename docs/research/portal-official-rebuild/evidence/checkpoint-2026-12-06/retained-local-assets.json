@@ -1,0 +1,3672 @@
+[
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第一轮/0x177760源码和伪代码.txt",
+    "bytes": 1094,
+    "sha256": "d2a457aa3f1cd0bd6e12339e029e92f407a064b4778de5020af8253ae7fa163a"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第一轮/0x17AD90源码和伪代码.txt",
+    "bytes": 13465,
+    "sha256": "44aac248ee76a44fc0d3d22ff849a3c4d585bdf85d7faf254395991b55898c41"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第一轮/0x17AF30源码和伪代码.txt",
+    "bytes": 12690,
+    "sha256": "241d67a78627fbfdf020e99bcd40780be4d28fee327e9b1ea9a76fe7d2418f62"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第一轮/1-portal_l4d2_traversal.log",
+    "bytes": 56218,
+    "sha256": "8fb51cc805d7f8724f821279aec3a71fa8e95cf742f605830b0efc2ba929a895"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第一轮/2-portal_l4d2_traversal.log",
+    "bytes": 49583,
+    "sha256": "9bf7fbf5216e6e5c336efc10b5ee646e11a65f1e59818b6a8bc44983a606cfb6"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第七轮/portal_l4d2_traversal.log",
+    "bytes": 3113396,
+    "sha256": "8ba09f34b5849fcfd1859176f922acde137a55515b39dac1a79e210edbf8755e"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第三轮/portal_l4d2_traversal.log",
+    "bytes": 305457,
+    "sha256": "fba39c72b233d2793d4d414dec3cd2dcced49dd24286cafaed3009d26cff7495"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第三轮/sub_14B0B0.txt",
+    "bytes": 4899,
+    "sha256": "e3c9e70cc868bdf49b083ba3c9ff195d3a03c2973ef625b5cc63dd4de8022155"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第三轮/sub_14B2E0.txt",
+    "bytes": 10345,
+    "sha256": "1f70f685d8c783d7af089addda4c952ecf43f926c668c41e49dd19bae14ac6fc"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第三轮/交叉引用情况汇总.txt",
+    "bytes": 1648,
+    "sha256": "fa49fe9cba80f5373406a2c352f15d2510ffdd82554ff6f7530708e13d2b4366"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第九轮/portal_l4d2_traversal.log",
+    "bytes": 2543323,
+    "sha256": "a41e6b7ada8646d521e238fb9088a3acc76bc19caa17d812e3cdda671bdf234c"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/c1m2_streets-portal_l4d2_traversal.log",
+    "bytes": 118769,
+    "sha256": "5a946e1d0a4e55986a71bbc8929786a374d071239e53fbf28719c694e52ad9fc"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/ssv1-portal_l4d2_traversal.log",
+    "bytes": 50183,
+    "sha256": "75df80650d7f670ac5ba8547a7b0759d53f1638b624e0fe80d5b51de386041f3"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/sub_14B130.txt",
+    "bytes": 3235,
+    "sha256": "1bf067959430050b38a9613bdeddb7072bdbdbb39e72228a9b229e0117539efb"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/sub_14C3F0.txt",
+    "bytes": 5918,
+    "sha256": "cbcd7773f28f8d3f9616389dfbbd261bd1750ea09b02b06c90477931811a1462"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/sub_17A980.txt",
+    "bytes": 14575,
+    "sha256": "72cddd4fd98db5b4502eea7b506a0b9625ab2daf89b4757d5d6a55518a33635d"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/sub_A4720.txt",
+    "bytes": 2101,
+    "sha256": "67392a41bacd6216be7f45fd8e28d96e8282498644a1c1ad958c95346ac50aa3"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第二轮/交叉引用情况汇总.txt",
+    "bytes": 5111,
+    "sha256": "f621471ed5e850bce6ee5f0f96af40a49186fe99c324808c1c5910eb17b34dc0"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第五轮/portal_l4d2_traversal.log",
+    "bytes": 396052,
+    "sha256": "1bf1d993cc29d2eca577fcdd3865cbc543458850bf9772621c2597ab77255a7e"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第八轮/portal_l4d2_traversal.log",
+    "bytes": 1257735,
+    "sha256": "90af8ddb47deed8f8cf5f6015f616491d1f182874594d5eb1e9e212dbdd89533"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第六轮/portal_l4d2_traversal.log",
+    "bytes": 692929,
+    "sha256": "930dd5a7687e8592c2178435550dc89ec2f4539cebc66c5a753714e63f3d5baf"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十一轮/portal_l4d2_traversal.log",
+    "bytes": 1331321,
+    "sha256": "c2ccd3b63172950d2c4975fc0236ccefdce691e641d05bf660b3e7996ad7cf0e"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十三轮/portal_l4d2_traversal.log",
+    "bytes": 2757286,
+    "sha256": "9184179ea2fcae6c4a8d2c4112e0ad19a6305c06d4b1cb44ae2ff4b7c4d327c8"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十三轮/靠近传送门仍然能看到门后墙体-侧视角.jpg",
+    "bytes": 374852,
+    "sha256": "f371e8677c2389674c04ff15a029f5f86ea88aeb809c7ddd885291098931d599"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十三轮/靠近传送门仍然能看到门后墙体-正视角.jpg",
+    "bytes": 367984,
+    "sha256": "00f1836334cd41efe34b0359c15eea925fdbf95a03e534f2b6a985c4e7e646d3"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十二轮/portal_l4d2_traversal.log",
+    "bytes": 1473935,
+    "sha256": "eba4b263262aa75b958718a38fd60beb47c794cfb09ad30b4c26276594cbbbf9"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/1-侧视角-静止状态部分墙体存在闪烁.jpg",
+    "bytes": 347215,
+    "sha256": "2a3f2ea335d3042915f6cce600b0186cea47ea94c6a61e94282df18e43f17486"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/2-侧视角-静止状态部分墙体存在闪烁.jpg",
+    "bytes": 322025,
+    "sha256": "547528b2e919f5ac73c78dc451d0a6253f23f80409f1eb8495723f90cd4f74da"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/3-侧视角-静止状态部分墙体存在闪烁.jpg",
+    "bytes": 309458,
+    "sha256": "0534497e3cc7126e205f6767ff6373b4a192e59d04a290be1f4c5d850dbf8d8f"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/4-侧视角-静止状态部分墙体存在闪烁.jpg",
+    "bytes": 347828,
+    "sha256": "7591f3a7a3bc717fff8249dfb272861ad33ba61c075358d77c65234fe7d98ebf"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/5-侧视角-静止状态部分墙体存在闪烁.jpg",
+    "bytes": 375945,
+    "sha256": "461824d78b9bd7e1bc4ca176f0b338f05186443ccd6b33c6c0a18fa5216286d3"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/portal_l4d2_traversal.log",
+    "bytes": 2156261,
+    "sha256": "52e9ae3687609b8158ac536802e2fdf6a3e1d18d745e658596fba588d1251365"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十五轮/高速下视频抓帧.jpg",
+    "bytes": 174591,
+    "sha256": "3e096fec21e7933d348f6938e52cfa1641b5d6d2436d94287bffd40ede9f4fb9"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十六轮/portal_l4d2_traversal.log",
+    "bytes": 1632064,
+    "sha256": "543f299afe8e3c47f5cba28a360f59f6f7f0ab54deae812dec3a0c5e9ed5604c"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十四轮/portal_l4d2_traversal.log",
+    "bytes": 2154093,
+    "sha256": "68236ed4f2dd44826552ddddc87ef76a82a0cbabaefb98c4442dcf7cbfb819f9"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十四轮/第十四轮-靠近传送门仍然能看到门后墙体-侧视角-.jpg",
+    "bytes": 313646,
+    "sha256": "84470dabb9740acf9723c50ab9c7e1cdd6c8edc4f9d5c0a2541548c03590c784"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十四轮/第十四轮-靠近传送门仍然能看到门后墙体-正视角-.jpg",
+    "bytes": 364508,
+    "sha256": "efd9c807372807b8f2826772d1cbdb8caf4c38c2e24af15d1f96462dab35581e"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十四轮/第十四轮-高速穿越门-条状墙壁-视频抓帧.jpg",
+    "bytes": 168435,
+    "sha256": "36766bd2a338973845c314e6c9c40396ddd46c9e25fa173ade8f74b079542eb8"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第十轮/portal_l4d2_traversal.log",
+    "bytes": 2839641,
+    "sha256": "91fe450fcdbb8d4974d7ac2a1f28eb1beed5befb347432ac9eae639aaf2349c0"
+  },
+  {
+    "path": "TestLog/CCollisionBSPData成员确定/IDA和游戏内实测验证-第四轮/portal_l4d2_traversal.log",
+    "bytes": 367577,
+    "sha256": "2fbfc9017c4e468b45293e59f1922e8f0e147d2c721de9375301056ed9c0cc73"
+  },
+  {
+    "path": "TestLog/Demo分析/c2m1.dem",
+    "bytes": 2907104,
+    "sha256": "a4321e702a93ab5caa6da58f30967305c2cee8011e0eab62cbf7023ba7680612"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_l4d2_traversal.log",
+    "bytes": 796475,
+    "sha256": "efd27b7558ddc4f7a682351ae11c481f9b4d1760bd8336ec61d274356b429309"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_movement_probe_20261023_152721_33380_1.c02.jsonl",
+    "bytes": 491982,
+    "sha256": "0a0cabd6eab171dc1dfd3c1ae830df1a8eb885bcfaa3c28a99329ddfcf5a9666"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_movement_probe_20261023_152721_33380_1.jsonl",
+    "bytes": 7116025,
+    "sha256": "07720719d3626fc6c64a95e84c93178cc8ee38691a8c1de3826cd5eae76686c9"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_movement_probe_20261023_152907_33380_2.c02.jsonl",
+    "bytes": 90288,
+    "sha256": "0617f8ac9f6520154ac3d5e70ccc9c00a137c603b449f9c9d2235ca489eb7802"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_movement_probe_20261023_152907_33380_2.jsonl",
+    "bytes": 10797529,
+    "sha256": "19be5827ad326cbf5c242bcfebf8e8e36bcf7bdb9fa033ed804eea0800a00451"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_movement_probe_20261023_153011_33380_3.c02.jsonl",
+    "bytes": 1345014,
+    "sha256": "fa6cb0ce52debf09e110fb2e73edd6fe8525920ca041801003304b09e5e9893f"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/1/portal_movement_probe_20261023_153011_33380_3.jsonl",
+    "bytes": 15794173,
+    "sha256": "725c12d37a43f416012faef357141b7cb9e55b3e5390a4b5d03eaec74e3a7e64"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/2/portal_l4d2_traversal.log",
+    "bytes": 572509,
+    "sha256": "a77e57cca840363fff4ac84bc230fd4a150d541666c1f6ce65c6290ae81b2171"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/2/portal_movement_probe_20261023_172152_43880_1.c02.jsonl",
+    "bytes": 643435,
+    "sha256": "9fe2ca44d06d40dde027f558337bb5e9e6353494d66ec6bca08b5c4cba6252a4"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/2/portal_movement_probe_20261023_172152_43880_1.jsonl",
+    "bytes": 11322772,
+    "sha256": "65e940f457d8dc58c467027694fca8af240a3a78f248b4b8d3532cf8aead6eea"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/2/portal_movement_probe_20261023_172237_43880_2.c02.jsonl",
+    "bytes": 924364,
+    "sha256": "712e8891a0519ffecb40f0959a2bf4bce0b0cb0576505b96f978edcb227d483f"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/2/portal_movement_probe_20261023_172237_43880_2.jsonl",
+    "bytes": 11832234,
+    "sha256": "8a553042dcfdc14a6f4eb8bbc80be44259b9541097b7764c520ebea35e0568ac"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_l4d2_traversal.log",
+    "bytes": 1055006,
+    "sha256": "ae00e23a86e9174085e78862c994a7ec82ea6e6f7ba1cb5f0304227ae20e7bdb"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165005_37956_1.groups.jsonl",
+    "bytes": 807237,
+    "sha256": "b127c8c83479e4604929c4e50885623310beb0fa6b37927e3ea6f49fe134c23a"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165005_37956_1.jsonl",
+    "bytes": 14640454,
+    "sha256": "7e549b2ff8e4091f7cec886b27a9aa650b08264d0c0ef74707712f9a33d8adde"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165129_37956_2.groups.jsonl",
+    "bytes": 648267,
+    "sha256": "b0301ad4367849b36588452c275cbcc34d42ef797b619c126c3d775e306b6855"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165129_37956_2.jsonl",
+    "bytes": 8769229,
+    "sha256": "b6b7b8ed3a4db5d6d97bf7b51b4d6c33d1d6a8406e2d6a0dd921adda7ee7c5cd"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165207_37956_3.groups.jsonl",
+    "bytes": 137859,
+    "sha256": "5d0d8e71676ffa3e4d8562ce09d7c23d89143c6c4af9bdc0487e393d08f11c04"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165207_37956_3.jsonl",
+    "bytes": 1181008,
+    "sha256": "c49bf63790eb2eecdb5d0eeb32b54c9534ed69304e09f01762868076b4c2fa82"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165222_37956_4.groups.jsonl",
+    "bytes": 628244,
+    "sha256": "acdb02386d6684f2e7f5edeb2c8f47f3bb98545b31a8dfac1f57a4473b65b9b1"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/官方分组/1/portal_movement_probe_20261024_165222_37956_4.jsonl",
+    "bytes": 7199934,
+    "sha256": "c6efe634d51a78ebb29a361be458bb3d165cb1c9006c9ec8992ec5139214349f"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/消费者/1/portal_l4d2_traversal.log",
+    "bytes": 1832865,
+    "sha256": "9a96830a65f78031fefaaa9bfd33e10acce10f9989b62f89771b4eea2081e04f"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/消费者/1/portal_movement_probe_20261025_104304_115828_1.groups.jsonl",
+    "bytes": 909986,
+    "sha256": "2e5366ee976dffeb0a817b391e0603bb363876dab7576c7564f1ac58ff7614c9"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C02/消费者/1/portal_movement_probe_20261025_104304_115828_1.jsonl",
+    "bytes": 16486458,
+    "sha256": "305f00fcbba1fe28f62736c080e6d4545175ae215a86b1719151a65162398f17"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C03/1/portal_l4d2_traversal.log",
+    "bytes": 578950,
+    "sha256": "caedb22ff93e356f1e916af4d4bc834229aa03b4739b25154b7703dc507d26b4"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C03/1/portal_movement_probe_20261021_173124_38432_1.jsonl",
+    "bytes": 7117791,
+    "sha256": "27c5542ffa7c08b7afc8a96a9e51c8a8bfb3e1e39faa6b299ac1676be6b4bc13"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C03/1/portal_movement_probe_20261021_173201_38432_2.jsonl",
+    "bytes": 7730960,
+    "sha256": "c7d195313b4aa4b64f2ef2d3d322587e6ce7f64dac24315449ed7879c65ec678"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C03/2/portal_l4d2_traversal.log",
+    "bytes": 795720,
+    "sha256": "f6ed9552008ed085943f766d7407c3a6a5b9f069786170fff39e8210a6994967"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C03/2/portal_movement_probe_20261023_132829_23300_1.jsonl",
+    "bytes": 9637118,
+    "sha256": "769fd4d21ca7b144885621a320b185e7e00796e6e5bfaf2292e339941bb9a2b9"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C03/2/portal_movement_probe_20261023_132931_23300_2.jsonl",
+    "bytes": 8063399,
+    "sha256": "122e7b1c5a06ee0792ebe0f3d01f93eb433d037129d5c0896bb4d6f15afdb8b4"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C04/1/portal_l4d2_traversal.log",
+    "bytes": 589776,
+    "sha256": "642aa4e1525b646eec2860f3ee3a9dcb466a3de7c94b6b5848f39a48f5837009"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C04/2/portal_l4d2_traversal.log",
+    "bytes": 570010,
+    "sha256": "1148161c593ef8d0096d17ad09e4632ec11541ea201a59baa675b9dc42d89b09"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C04/2/portal_physics_probe_20261021_151325_30468_1.jsonl",
+    "bytes": 523204,
+    "sha256": "aeabba226b62a3ff431ce80b1391f15059c866acb91be0c2e2089eef431e98b3"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C04/2/portal_physics_probe_20261021_151401_30468_2.jsonl",
+    "bytes": 314829,
+    "sha256": "165ced76870a348521d29a786485830ba336b67e505097f9832b0b448c1ae5a0"
+  },
+  {
+    "path": "TestLog/官方原理复刻测试/C04/2/portal_physics_probe_20261021_151436_30468_3.jsonl",
+    "bytes": 232453,
+    "sha256": "52f0eb0cfcc5bbc89c3608659a25fd30abda3750674d2297d35180ff918cb9bf"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/1/portal_l4d2_traversal.log",
+    "bytes": 2481962,
+    "sha256": "6fc6b325e2b00b43383efa6510a76c0ea15bf578cdfa94b748fabaae952abe1c"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/1/视角朝前看.jpg",
+    "bytes": 327234,
+    "sha256": "f612774643f1330194235e078cecc0f7bc2192e28bf398a6883f22816bfbe6d3"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/1/视角朝右看.jpg",
+    "bytes": 395206,
+    "sha256": "c05056d77658ba0b747418477e55c9286f9f42f2df61103610447241168c7f16"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/1/视角朝左看.jpg",
+    "bytes": 305425,
+    "sha256": "9aeee14522a024f3f58bc47de06d503d8705efd548c58287174366abd9d5d55c"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/10/portal_l4d2_traversal.log",
+    "bytes": 1001290,
+    "sha256": "8f81a281f277331480034c0f0b1445ffe5bec9d9fee5bc4d70136c88e0cf0396"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/11/portal_l4d2_traversal.log",
+    "bytes": 1170849,
+    "sha256": "06cd23882850882cc00bd3188636d6710d4afda1d0f8a375fadeb9ac0cf13ee2"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/12/portal_l4d2_traversal.log",
+    "bytes": 1968666,
+    "sha256": "c90b85e7b765bedd71484e74b91adf70c022bb4e70da61c723f10c49bca3366e"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/13/portal_l4d2_traversal.log",
+    "bytes": 1854592,
+    "sha256": "9eb8f33131cc80b66ad3ac54e932457ca7a33f98258ad20ca27813bdab946a86"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/14/portal_l4d2_traversal.log",
+    "bytes": 4342287,
+    "sha256": "16e82de9f26f24e8af8b9fa50518772fa55edbe9b0e618015fa18171d223a7b0"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/15/portal_l4d2_traversal.log",
+    "bytes": 3149082,
+    "sha256": "ecedabc60babdda1243af2c14ff609e06b4403d13744103ba98d4fff4e45f2c8"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/16/portal_l4d2_traversal.log",
+    "bytes": 3257280,
+    "sha256": "9556b588c1eefb2be1636cc147c766dce598d1c842dde55eb62969206c7e03d6"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/17/portal_l4d2_traversal.log",
+    "bytes": 2181420,
+    "sha256": "1f561fa53be1718bc0d2bdeec3ca535bbb2fd1e58623377d7201e1293d3586a4"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/18/portal_l4d2_traversal.log",
+    "bytes": 2949991,
+    "sha256": "5899d3171e3de4067ffeb0ceb67dc587864bc6656b914889f40eb8c3cf4b1379"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/19/portal_l4d2_traversal.log",
+    "bytes": 2526297,
+    "sha256": "32a5463c91ac66a0a2fccd88b96cd1191f19a82d1044888ae006b35a797b521a"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/portal_l4d2_traversal.log",
+    "bytes": 2934165,
+    "sha256": "9ed37c1342b2d034aef59b88a7080b2269581c3592b0ce22acffa39000000150"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/异常2-portal_l4d2_traversal.log",
+    "bytes": 3116959,
+    "sha256": "50bc1476f8e163b2a209710cce406613cbbcf8375fd4995a0a511dad6602f0f6"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/异常2-视角朝前看.jpg",
+    "bytes": 332754,
+    "sha256": "b0a8242b0fec2f736b12c661951989c77af027c5cc7a2e4769c936c4bfd1bd7a"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/异常2-视角朝右看.jpg",
+    "bytes": 377766,
+    "sha256": "e681ced4b28c8b6932768a0f6ee6d9180ff23085803e404afbda35e99d144314"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/异常2-视角朝左看.jpg",
+    "bytes": 346409,
+    "sha256": "c01d2508251caf55ee3ae6584df93a1049529f0ebeb1d5540139bc61fa44a4e4"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/视角朝前看.jpg",
+    "bytes": 334371,
+    "sha256": "cd770c40ceb5783ac862247679b8b06e0f7ba56116e719c9181664e7bd0eff3c"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/视角朝右看.jpg",
+    "bytes": 280814,
+    "sha256": "eee3b3ed81cde4ac488692cdab409fd6b7f5d80b6a66edb02c0331f872744d27"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/2/视角朝左看.jpg",
+    "bytes": 483165,
+    "sha256": "17744c9382cb5dbb64bbd5529f0ca60c48c7c86ac30a5d8440920563ee235a28"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/20/portal_l4d2_traversal.log",
+    "bytes": 2130685,
+    "sha256": "cab48df36a249834b176d70c22d5c67e9de404ae1efb749b78d2efffb7a1afd8"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/21/portal_l4d2_traversal.log",
+    "bytes": 3706247,
+    "sha256": "44c4a0e3ee46f96ace64306338d629c16748ee378160808e89c5ed805e0f87ae"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/22/portal_l4d2_traversal.log",
+    "bytes": 3911955,
+    "sha256": "43e5c02338c9ed64e88edeea09bdb29a944d5a5d5458fd15f70a6a1b46448f0f"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/23/portal_l4d2_traversal.log",
+    "bytes": 4249157,
+    "sha256": "220222ce0aa9270c3e5a1d0e46b8bd76d5a37c9c72e9e8caf405057b1d9f9db0"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/24/portal_l4d2_traversal.log",
+    "bytes": 4873167,
+    "sha256": "a50402cf8b88147e5bc7d5d7583ea4b346a2914bd6f9cbd83278719eda6b50d1"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/25/portal_l4d2_traversal.log",
+    "bytes": 2689442,
+    "sha256": "050b7f9c9af696e9bc3fface2f8ecf98b70c364d2675c669ea1a22e3c9491da5"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/26/portal_l4d2_traversal.log",
+    "bytes": 5783313,
+    "sha256": "3c7716afd49bd1ec2ae3b77505b4fa68fbc753bc1963f3a5964afa592be02d31"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/27/portal_l4d2_traversal.log",
+    "bytes": 3320558,
+    "sha256": "bf269f8d12dfd3cd8b49c845deb1a9a750ecf49abffe4c5b8c7e8cb9a98b7b88"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/28/portal_l4d2_traversal.log",
+    "bytes": 4043036,
+    "sha256": "489b94c8c499f47a5733ae4ae6e83febe8e38949f309ce4eff821b099b8cc93f"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/29/portal_l4d2_traversal.log",
+    "bytes": 5141659,
+    "sha256": "b229354fdf42eb58b78e6b70814f08c67afcf2488f8be3fe02caafd539bddd59"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/3/portal_l4d2_traversal.log",
+    "bytes": 1246014,
+    "sha256": "460f956bbbf7ee131294624c9f8fbbcb1bd42165d0f1547e94ced3a97d31a949"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/30/portal_l4d2_traversal.log",
+    "bytes": 3295135,
+    "sha256": "55e995410fde9ca63e884e5ebd78b5da3088a0ed8de603b2f6d188873a5b4dd1"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/31/portal_l4d2_traversal.log",
+    "bytes": 2282420,
+    "sha256": "6610593fbf01b5bb5457bdb4658fe18acc8a4470c51e57d917fd6d2dfa6bafd9"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/32/portal_l4d2_traversal.log",
+    "bytes": 2273350,
+    "sha256": "32910e241dc31be2f168796185f9535e238dba0cc9861b60fab7fba255dda4df"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/33/portal_l4d2_traversal.log",
+    "bytes": 1793773,
+    "sha256": "802474c387e9b85db574938fcb902b1d6eba1f147b079c888e9623e0585f1163"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/34/portal_l4d2_traversal.log",
+    "bytes": 4525036,
+    "sha256": "2dec104f7179e6d964aa8a6656e865880ab3ef56387f1f64fe965d6f7f019bae"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/35/portal_l4d2_traversal.log",
+    "bytes": 2584155,
+    "sha256": "6710e0f6b8085ae2d99069955d123eae013d91dfa81c157b9bbcb2b3610ec786"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/36/portal_l4d2_traversal.log",
+    "bytes": 2324908,
+    "sha256": "28be3d802a4fab52795251bef6f23933d6182ef437c285907afa0ce1fbeb8e08"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/37/portal_l4d2_traversal.log",
+    "bytes": 4424080,
+    "sha256": "92a94f4248ea151d2de8406ba3a8fc07842347541b61867e87c849de97b3d7af"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/38/portal_l4d2_traversal.log",
+    "bytes": 2405580,
+    "sha256": "77459d33c84401ab9bf232e586ba66c1114ccba25fee2f75cdaf88edda16d971"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/39/portal_l4d2_traversal.log",
+    "bytes": 6237785,
+    "sha256": "67a9f45f939208834c0e67b5dc96474515d772752f98560ffc1cca6c75a404eb"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/4/portal_l4d2_traversal.log",
+    "bytes": 1764549,
+    "sha256": "79a378b12e06e5bee67a7fe3d5067746e4c3dbca507947f5bea9c2758faa0c1d"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/40/portal_l4d2_traversal.log",
+    "bytes": 7544946,
+    "sha256": "c1f9ae7eb90205a1faf40ed85556527cb9a598ecead31fb110139c25b9576c85"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/41/portal_l4d2_traversal.log",
+    "bytes": 5105816,
+    "sha256": "8366b8fb0649fc008ae330db1937fa42acf6fe34dd0ea28fc2dbee5be9cfda29"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/42/portal_l4d2_traversal.log",
+    "bytes": 6735229,
+    "sha256": "de6c7c088b636cd9210c24cc4ac0c67a363711ee0c961779273428a7adfb0d05"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/43/portal_l4d2_traversal.log",
+    "bytes": 6839393,
+    "sha256": "7be3cf4a094e8d6c537cb650f8cc82babaa8d0fd1d5a748a26a467bc11c05102"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/44/portal_l4d2_traversal.log",
+    "bytes": 5170140,
+    "sha256": "a8a854f0684fed2316187d7fc21e1b0dcae1bfd7f26524b57aa6e681c2380bd1"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/45/portal_l4d2_traversal.log",
+    "bytes": 5145113,
+    "sha256": "7dd03c77ee2cc8097f5ada77a2cf1e9c597e810bb6abe4e71312a897008de064"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/46/portal_l4d2_traversal.log",
+    "bytes": 5354011,
+    "sha256": "bd5156b3d1338bce518256a05ab646d4d807db501197527dad60b2b3bf993942"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/47/portal_l4d2_traversal.log",
+    "bytes": 7172017,
+    "sha256": "90a34749612f160a13ed09f99e9aec401c7a5924090d738a510b4a5535c3cca7"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/48/portal_l4d2_traversal.log",
+    "bytes": 5311394,
+    "sha256": "22f31f2bb1712c8e4565b36a93537a207461f602333494da71aa504504ff3bb2"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/49/portal_l4d2_traversal.log",
+    "bytes": 3100733,
+    "sha256": "76ace0cf1f19a3e570a0baf91b280c5bf47be464b2b05c1716aa6686b88bed47"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/5/portal_l4d2_traversal.log",
+    "bytes": 3168836,
+    "sha256": "526a51f4c654659af0d5259a680b586711aa64fe4519b531678ed4c4ad1f71b0"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/50/portal_l4d2_traversal.log",
+    "bytes": 3820562,
+    "sha256": "ecd654bdedadc7e74fbbff81c7cd04b3a0e683025b035ed859e31789fbe66721"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/51/portal_l4d2_traversal.log",
+    "bytes": 7793637,
+    "sha256": "55c1a21aea13e6cafc68558f6747333b283b27b27119fb9a81138cb23366c11e"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/52/portal_l4d2_traversal.log",
+    "bytes": 5634482,
+    "sha256": "2fba9a237550f36d206a79ec780daf76ca5dfe25e721e1587d371612db849447"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/53/portal_l4d2_traversal.log",
+    "bytes": 2256288,
+    "sha256": "0e1c526e08b888caa345a1aef4dc87903153866e8600cb0f5038081e038e7409"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/6/portal_l4d2_traversal.log",
+    "bytes": 2807789,
+    "sha256": "4d95421a2d9b37eba9cebe2c5a33cf3dfcf54b3c3b76a210688698d2af9e168c"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/7/portal_l4d2_traversal.log",
+    "bytes": 3941488,
+    "sha256": "9cbae14644577a9e53ddcfa7bde66b6c1a5a2c4b48d2d6b35cce21ff8d364dc3"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/8/portal_l4d2_traversal.log",
+    "bytes": 2430451,
+    "sha256": "3c8c1c0b97115c16a22acb2fbdbf72dc60eef6e8abe45aa87ea525cb625ab0cc"
+  },
+  {
+    "path": "TestLog/穿越状态连续性修复/9/portal_l4d2_traversal.log",
+    "bytes": 1483402,
+    "sha256": "c6a14bfb82c2df8f78afd685cec21efd329034df7969d68044a6614802361930"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/1/portal_l4d2_traversal.log",
+    "bytes": 754624,
+    "sha256": "ec0cd14c9a73a51aa8c7a5a09aa7b82ac98dd3d63a829da5ddcbbc6a58e4ab62"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/10/portal_l4d2_traversal.log",
+    "bytes": 3986834,
+    "sha256": "8af215e1ee5f3dbe13dcad031677457ce5f2b64918625f87539f371662b4c4c1"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/11/portal_l4d2_traversal.log",
+    "bytes": 4382452,
+    "sha256": "7cceb6ba783eaa4c346d0640116253b8fa02969c6d7181e2bbd10bc48a0bae0a"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/12/portal_l4d2_traversal.log",
+    "bytes": 7219313,
+    "sha256": "24463a1258a632aef0d2a67c065867b90018441b2f59e4388d8b19a1deaff6d2"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/13/portal_l4d2_traversal.log",
+    "bytes": 6039162,
+    "sha256": "8025c6bcd1e12b1c7170e079d78bb84cbc941ec7036b86ae6f94bda41d5ad5fb"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/14/analyze-native.cjs",
+    "bytes": 6139,
+    "sha256": "42de165ceb72f01100f5843d7f52428fe6f069737ce3f36091a690cc5566e997"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/14/portal_l4d2_traversal.log",
+    "bytes": 12233682,
+    "sha256": "2fb326ada279ad21889b0be413ba3e9e36ca50166d5d5ead4301f31c9170f663"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/15/analyze-native.cjs",
+    "bytes": 8218,
+    "sha256": "2413b195bdc8b4902368c1bcb25e5eb47831dbe01cccde0ee9a7c35414d8d39e"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/15/portal_l4d2_traversal.log",
+    "bytes": 5424555,
+    "sha256": "627c3fac03739fb0558ab4c07e0450b3176394b951a7cfc1738a359a7ebf9520"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/16/analyze-part1.cjs",
+    "bytes": 4790,
+    "sha256": "b9fc293c0d602ae4f20c389781b6795813849509f16621ac00cf8f65cb580a77"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/16/portal_l4d2_traversal.log",
+    "bytes": 6243098,
+    "sha256": "1d71f21a66eadd47ef2fbf3844f9ca951b12af359a099dcab3da9fda93e9536f"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/17/analyze-map.cjs",
+    "bytes": 7274,
+    "sha256": "dab88aeba520d962ddf7025b4f5a8e8b3d71bf0e0ee00a53121224fc052354ac"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/17/portal_l4d2_traversal.log",
+    "bytes": 7376576,
+    "sha256": "03fbb17f0c1c0675310b7d5142677bd42b9be451e5aaffc9b9a05e141cba0b62"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/18/analyze-origin.cjs",
+    "bytes": 10317,
+    "sha256": "fafe4fba8b787fd8541c319073d8940d95801ae9ec6f534d4112165ea8b6b693"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/18/portal_l4d2_traversal.log",
+    "bytes": 9247892,
+    "sha256": "86083982622250e0f44207744ca867a63d5fee91ccb4ac0c98f71841bd2d139f"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/19/analyze-reset.cjs",
+    "bytes": 5480,
+    "sha256": "c553166c22f661abdc751f97ad8469d5135553d98d7e070e8c21cc20649c35b0"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/19/portal_l4d2_traversal.log",
+    "bytes": 6307037,
+    "sha256": "d5cffa4dbde9c3efc05e95f191fddaa70f8565a4e4322f1793c8d0713130ec23"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/2/portal_l4d2_traversal.log",
+    "bytes": 2408783,
+    "sha256": "ab46823870382dfe3bbf32e96c579c6169d4ee8ef03542a900b3c4aea680d7eb"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/20/analyze-parent.cjs",
+    "bytes": 5643,
+    "sha256": "f51ae512bc9c2dabbf3d2bb932ecbed366cec9ace5b61cdeca8f4091781113fe"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/20/portal_l4d2_traversal.log",
+    "bytes": 7999576,
+    "sha256": "402032cee562e734ea386a1b12c496ffb9716ac0b5f5f19e88d321bc18d7293a"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/21/analyze-errors.cjs",
+    "bytes": 9250,
+    "sha256": "ff1900c952329af9fc5adcaa7c2598fa568019d6530ffb9e2d9fea1580d69b17"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/21/portal_l4d2_traversal.log",
+    "bytes": 7881772,
+    "sha256": "d40cae99c1f5cb9305d1f1c89bda6985347a47974f4391341a1e5a1aa20e4166"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/22/analyze-fields.cjs",
+    "bytes": 7551,
+    "sha256": "cdae8c7c173f93621562c805e738e4ca1cbde7f9d76400094554c4a71edd0c15"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/22/portal_l4d2_traversal.log",
+    "bytes": 9675949,
+    "sha256": "4cd880ffcb5357ae9e64ae559cd606e26ac6707815a216b407758163e6c053ba"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/23/analyze-fall-state.cjs",
+    "bytes": 6974,
+    "sha256": "a49c908e061b9983fea7f08f82178e981ae106a134ff0e24e982f8bb2fc084df"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/23/portal_l4d2_traversal.log",
+    "bytes": 8786034,
+    "sha256": "1e4718d99f0a744e20abaf65758a9dcea5bbb78404cf2bde2190a7b27b0528e8"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/24/analyze-fall-state.cjs",
+    "bytes": 7501,
+    "sha256": "6ded58a439f8a05cee30fb6e05f8d9a1452a0f0bb320c07fc2b374ca3dd3361f"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/24/portal_l4d2_traversal.log",
+    "bytes": 10374806,
+    "sha256": "6c653261703e8f00a8a912df113b6bde53314ec6f59a3e107cbb00720cb18f98"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/25/analyze-fall-state.cjs",
+    "bytes": 7499,
+    "sha256": "04f6fcbf49ed2581ce736c38a202ccfc06456e0bd2dfc3cfcd790cebd8cca587"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/25/find-fall-xrefs.cjs",
+    "bytes": 981,
+    "sha256": "ab24c33ff5907bc4f947339556389a567aa5542f956a0551319dc31abb3412a6"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/25/pair-fall-state.cjs",
+    "bytes": 2343,
+    "sha256": "7bd020af6ba31cba05fea2eb44fade2477689cbcf5e644b4b82f6d38d7c30639"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/25/portal_l4d2_traversal.log",
+    "bytes": 9785092,
+    "sha256": "b23827753548a3c8dc3eb2e6a11efc04e3cfbd17047a9a5542f3626657a9ba62"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/26/analyze-update-path.cjs",
+    "bytes": 7557,
+    "sha256": "328cdbf71cbfa8b17bf37c7cc91fb2050e735333240d166d665234dbbec21153"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/26/portal_l4d2_traversal.log",
+    "bytes": 11302824,
+    "sha256": "80df4a62c647a26a7e6096761946ef4ac1a8b536ea480b492495521d9d2976eb"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/27/analyze-fall-ab.cjs",
+    "bytes": 10311,
+    "sha256": "ae96f720cc7c78be4ebf9e303df1d2d00f6945e94e7fe27bd3257cc64a1773eb"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/27/portal_l4d2_traversal.log",
+    "bytes": 16787095,
+    "sha256": "45aa95e9ef7fc66de5694101f971b1d05c917943bd698d4e52249c5ee21f01e0"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/28/audit-regression.cjs",
+    "bytes": 4481,
+    "sha256": "c0347f72cd7361003af634578de3044c88331964fdb5111c982be7b611dd32d4"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/28/portal_l4d2_traversal.log",
+    "bytes": 20345464,
+    "sha256": "186357ca2209968a491cff25a79ecd4c09784f1c042720e02528684bed6f5fd0"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/29/audit-candidate.cjs",
+    "bytes": 4261,
+    "sha256": "849300ecd6124ff58a8bafdadb76e54d98e5652080ef85c3c4c9de3367c2256c"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/29/portal_l4d2_traversal.log",
+    "bytes": 30692462,
+    "sha256": "973018387b01fceedd000e6ad9dbbb570d26513af60230c3182cbdae6451f753"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/3/portal_l4d2_traversal.log",
+    "bytes": 16294184,
+    "sha256": "23d9a73aa66c92ed3504ce6a31b84d2bef913b38bcc21c6624ca6e5301fec1ac"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/4/portal_l4d2_traversal.log",
+    "bytes": 3043702,
+    "sha256": "e380ed1cad6144aaa2ccfe7dbf60bd8d8a833da701c1fdde3cea0501d39dbb90"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/5/portal_l4d2_traversal.log",
+    "bytes": 352589,
+    "sha256": "e918c3476a2183cffd2163ab4a3fb0e1b5fc082eb0484524c77204511e7ff9d4"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/6/portal_l4d2_traversal.log",
+    "bytes": 149808,
+    "sha256": "75afdc3963dfba3ae412d38735d85a77cf67735600648ef67dd50cf0ddc3cb34"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/7/portal_l4d2_traversal.log",
+    "bytes": 102692,
+    "sha256": "9ac1965abf0394f979805726bd281546a1f7c5d368b5a1ad3802e845a7b9235c"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/8/portal_l4d2_traversal.log",
+    "bytes": 5389342,
+    "sha256": "200bc6a7fa9fa0982aa4068dfa149ba9143e94a3ed0ec08c845cb807f94a5461"
+  },
+  {
+    "path": "TestLog/高速穿越连续性修复/9/portal_l4d2_traversal.log",
+    "bytes": 6270048,
+    "sha256": "50bdc70c5176b01367846e0d39aaddebe743f29a06c21af664a11106f609ec29"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-consumer-2026-10-25/L4D2_Portal.dll",
+    "bytes": 1412608,
+    "sha256": "f4e4be6d23b5f4777c8a40d251ed0f0a3a9f9afd67663d3bad5eb79955733fd5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-consumer-2026-10-25/L4D2_Portal.exe",
+    "bytes": 32768,
+    "sha256": "09bacb3f5296d009e954f87ef76a2c46347ab0a54a4fb29b67e4a0c323784945"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-consumer-2026-10-25/L4D2_Portal.pdb",
+    "bytes": 7213056,
+    "sha256": "7f9bf07526a76a143b4c6b6878c5083ab4f4f716c8a8e27954604ab79913c4f8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-consumer-2026-10-25/manifest.json",
+    "bytes": 37003,
+    "sha256": "e15f71c860b06c2c105b7f861929f2d043965afa85e67f1b342ff8ff22ce6baa"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/delivery-docs.zip",
+    "bytes": 40463,
+    "sha256": "623f605222aa913d1289cadae136b6f278e4cf7e5bef5eb2a4fab43119364893"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/delivery-verification.json",
+    "bytes": 1999,
+    "sha256": "de00577ee48ff47d16fe16db2c850c14ec44769cf3ebf242a58ee3964b0ed00f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/deployment-latest.json",
+    "bytes": 779,
+    "sha256": "0d9de33bc2f9c42553450dd4586bdcb6d332bdcd9f8b0890cdd009f2b482403f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/L4D2_Portal.dll",
+    "bytes": 1667584,
+    "sha256": "727b01a7f08aa5c233ea33e0a3992d6da2aca3f3b2dfe612acbcf74aa81e114d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "4c2471068c9776311e9b0a78ed9b6f0a5e7e142ba5d247f5e9b646ab442475c0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/L4D2_Portal.pdb",
+    "bytes": 6860800,
+    "sha256": "c6243b6d1330b7774b7fd4e1ddbe6624654bb5a94fef822f98a5eeb0bc801a8d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/manifest.json",
+    "bytes": 58716,
+    "sha256": "f30f80f7d6b5d567e2ac6a6111fffe37cac67906398ac2803db704a1d6ac091e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/source.zip",
+    "bytes": 579320,
+    "sha256": "4e58fe75715e786de4b8e3570d82f6cf1f6165461f190cfd4aa19a4c05ab0523"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/all-python.log",
+    "bytes": 156,
+    "sha256": "7b2c82363a23d8917a34e39dce36a60767536760d69f74966e8d22761c177b64"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/baseline-python.log",
+    "bytes": 149,
+    "sha256": "8388d74c2ce0542b2993c8deae14d44f62552e0d563c3a6ad820b1fbf4075f92"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/before-manifest.json",
+    "bytes": 1321,
+    "sha256": "cf0ab99989254cca234da9da0bbb8809d16e6ce0a608b033dbc9eced68ceeb51"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/build.log",
+    "bytes": 3760,
+    "sha256": "e45f60dd662121cb06a0642dc7c1e573cd2759bb4c5a3e24d1f346c6dd3b8d3d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/cpp-results.json",
+    "bytes": 2071,
+    "sha256": "64a487683435d836de58f5f06b0f6d78382738de2e52bf2b700d8e78d723ce7a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/final-review.md",
+    "bytes": 1841,
+    "sha256": "b31ea7e62f86df7d192bca5c798e6ddb63ead5222c1a3dc6c69de9ac6373d3cb"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/final.patch",
+    "bytes": 66979,
+    "sha256": "c90fd070e1db4ec5fa21d38bfa70f66838ad4f10ba893a4720e8ee4a25276e2f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/historical-compatibility.json",
+    "bytes": 1256,
+    "sha256": "6b3188b4cdfd41ac70ffc7e1c45370915012d81899fa692ccdbf7ddae1e60ba7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/review-fixes-green.log",
+    "bytes": 159,
+    "sha256": "cadbfc39619db9748c6882904fa1266d5ef8e7503c63421114719bc2ee6726b4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/review-fixes-red.log",
+    "bytes": 2499,
+    "sha256": "0465e25d7c852d6614898e38801b674ecd65adaf57b44754933046ad5c89b84e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/review.patch",
+    "bytes": 63691,
+    "sha256": "817a772a48a6680b8e50447243d8a59a08a98ac9e78ba80cca29378c48738388"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_engine_trace_bsp_probe_tests.log",
+    "bytes": 66,
+    "sha256": "8c9c7667d0d8d5175825920c2d2f21fc4038da1721eb2a934ed969262d337ed1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_engine_trace_diagnostics_tests.log",
+    "bytes": 70,
+    "sha256": "d49b3eef8bd5c2ffa550eb1bd2263da4f44860ab989163ceb4c0c2cda16cfa35"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_bsp_binding_tests.log",
+    "bytes": 152,
+    "sha256": "d65abdaf43c9ae3d4b23f6180816711b3eba0737d4e790edae5f4d5aa62e41f1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_bsp_data_tests.log",
+    "bytes": 116,
+    "sha256": "c833185c095081323713738cd70c4868cf45b5ffe52421fb5aaace27e796770f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_bsp_mutation_tests.log",
+    "bytes": 154,
+    "sha256": "267bad3ac54c9f8ba0832036e5efe22bbde4f784269115d9f2612463a0ae097d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_bsp_query_tests.log",
+    "bytes": 97,
+    "sha256": "644ff64ac3c920fffab07d1c95e7017b9232742f2338f40385fef9e95a0b7c29"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_bsp_types_tests.log",
+    "bytes": 55,
+    "sha256": "531ab1afffd59f79ae56032c63082775b8de8bf65e625292cda0baf2d256ca76"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_eye_continuity_tests.log",
+    "bytes": 112,
+    "sha256": "ec7c8256c156a2a5c85cf62d14fea2fb97f12451d977128c1306f19e3aefba45"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_fall_write_tests.log",
+    "bytes": 56,
+    "sha256": "3e4b41adf554b365d91417cb94c17c5ab7843c42d914f8d31efe08cd6a5da420"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_file_log_policy_tests.log",
+    "bytes": 65,
+    "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_file_log_runtime_tests.log",
+    "bytes": 109,
+    "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_movement_probe_tests.log",
+    "bytes": 71,
+    "sha256": "b6de27c5fc235eec7af9e33b34694e0b7256089ede72abf54e8631df838a82c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_native_cadence_tests.log",
+    "bytes": 64,
+    "sha256": "d308834b084c61557d8f761c4498f9d8013dc92e94961be0d711c022fe6c002b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_native_interpolation_tests.log",
+    "bytes": 76,
+    "sha256": "19bd59f667fba63283cd944ee4cff8c0facec31f01f5c37efb64fc59e9519728"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_near_view_render_policy_tests.log",
+    "bytes": 383,
+    "sha256": "8630ad1fc64a7f339e0988436728c1afa627e630fdfcf120bedd7406f12d0fc8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_physics_mode_tests.log",
+    "bytes": 60,
+    "sha256": "2936b5eb1b86171718c5558b0342ed43d345473b79a73cc8fe518091eba2b4d8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_physics_probe_tests.log",
+    "bytes": 95,
+    "sha256": "20e4b6e0bd852a1faae874b56ed8249834a0c3f47bd6fc613a6b21180d13d0a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_placement_floor_snap_tests.log",
+    "bytes": 127,
+    "sha256": "c4370e780eacf10d27ba643088eab86f5a3068b540375f5595b7533e1aa4b91d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_query_comparison_tests.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_render_cadence_tracker_tests.log",
+    "bytes": 134,
+    "sha256": "37198774b80c3753606ff6ea53fc44c7a2524bd00a093bc6dd7a6f8610414c6e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_render_fix_geometry_tests.log",
+    "bytes": 127,
+    "sha256": "4ed704a2efaa42b80b0362681825c3dfbd40f2af658029c47aad8085a4f93dc0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_render_fix_mesh_writer_tests.log",
+    "bytes": 139,
+    "sha256": "cd3c5a9d4e1f66486c4e8953e24f24c7fb83710d6908f3ea86838e9a0b94cd17"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_transform_tests.log",
+    "bytes": 627,
+    "sha256": "a6b9aefd79ee10faffa40770ba5cc13eae4471d42397d5c3516678d23325c568"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_transition_decision_tests.log",
+    "bytes": 127,
+    "sha256": "03dcbf52f3474ff108f9e25dbdd50bd123b90b7a86a5a0d4df451edf95bde43e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_view_reorientation_tests.log",
+    "bytes": 124,
+    "sha256": "70f4a00f85e58a59a11159e6e765fd5944a7fe80a1b198031bef432cd615b942"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/run_portal_visual_continuity_tracker_tests.log",
+    "bytes": 145,
+    "sha256": "04d6b8fe26dfee8e98af161e06d207266a1278f0a3ee4372919275bba4423c77"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task1-green.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task1-red.log",
+    "bytes": 170,
+    "sha256": "6dd0edc475d13548b4fa83b0b23e2f8480aabd6f138beb4f085d5070477967f2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task2-final.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task2-policy-green.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task2-red.log",
+    "bytes": 2093,
+    "sha256": "bf708fae85754c9ae74a25e41f8789e5f1f01ad099012123b6abc5a103377f99"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task2-writer-build.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task3-first-green.log",
+    "bytes": 3222,
+    "sha256": "5196261abbfbaa8feb518640abd5f0e2dd9e293e11d7b8474c950cb386abb8d9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task3-green.log",
+    "bytes": 154,
+    "sha256": "57fdd3f11216a95d918d6dcadb1a5e4dfd0bf72c00227804eee61cdc7f022937"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task3-paired.log",
+    "bytes": 121,
+    "sha256": "7ee857b8fffc32fa2254f87b912ef2b3501e6d8ca57e23d0943b32a322fbb6ed"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/task3-red.log",
+    "bytes": 4022,
+    "sha256": "421434f1630df427aba651109b8180affb7ddf36f8820bda41e0895da79fbce0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-coverage-snapshot-2026-10-24/validation/writer-red.log",
+    "bytes": 908,
+    "sha256": "dab51620b8727659d4195d235da2ea7412601fd11fd983f4575d56394d30c563"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/bin/L4D2_Portal.dll",
+    "bytes": 1402368,
+    "sha256": "cb2f180a9f4133dc5dc3e43696eb441d044c90b8f0a9a7a126b3c29b0e3be9eb"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/bin/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "d8aa6c03a0f28a867d4a8e097e9ba1f1263f172e42269106432c8ad357a51775"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/bin/L4D2_Portal.pdb",
+    "bytes": 7229440,
+    "sha256": "4ad4884553c59d5e10a701ba53c589ae1ade7b1c9be9ff2985cf524a34e60f92"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/deployment.json",
+    "bytes": 701,
+    "sha256": "4ff0e8b0ed545bb8c4d4893e9245f8ec2832aac39daf2a8f62adfe68e71b3bf7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/baseline.json",
+    "bytes": 48963,
+    "sha256": "eb1da5e80eb3f22f3b3841fc764056f4d7617fb3ab094c6de0bfb5b2319f8c6d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/build.log",
+    "bytes": 7812,
+    "sha256": "a87ada0c2f24e847cc215dd3f81ce163711bf10ecc651fe4f4ac6fbf41cb7a3e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/build02.log",
+    "bytes": 4439,
+    "sha256": "aaeba7aed01439213921c78478273bc7653844c7cdd724d50aa733a1d8cbf8bd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/build03.log",
+    "bytes": 2466,
+    "sha256": "961b5b71f004527a96275402e9aff8fa7910beff3c535aa10761e0ccb91fed9b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/build04-dll.log",
+    "bytes": 805,
+    "sha256": "cb7276025885a46b5edfb8201f74a26c5b6383f6aa8f2dac4e157569271f2351"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-python-tests.log",
+    "bytes": 195,
+    "sha256": "378fd205220e9a88b8924af9124ec96bb67b9e6369e84c52413cff344247740e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_bsp_data_tests.cmd.log",
+    "bytes": 116,
+    "sha256": "c833185c095081323713738cd70c4868cf45b5ffe52421fb5aaace27e796770f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_bsp_query_tests.cmd.log",
+    "bytes": 97,
+    "sha256": "644ff64ac3c920fffab07d1c95e7017b9232742f2338f40385fef9e95a0b7c29"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_file_log_policy_tests.cmd.log",
+    "bytes": 65,
+    "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_file_log_runtime_tests.cmd.log",
+    "bytes": 109,
+    "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_group_tests.cmd.log",
+    "bytes": 128,
+    "sha256": "1eab72a8d40721acd2f5ad2022e5d846f9aa867cec6937e1c16a0dd4e93d9f8a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_movement_probe_tests.cmd.log",
+    "bytes": 71,
+    "sha256": "b6de27c5fc235eec7af9e33b34694e0b7256089ede72abf54e8631df838a82c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_physics_mode_tests.cmd.log",
+    "bytes": 60,
+    "sha256": "2936b5eb1b86171718c5558b0342ed43d345473b79a73cc8fe518091eba2b4d8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_physics_probe_tests.cmd.log",
+    "bytes": 95,
+    "sha256": "20e4b6e0bd852a1faae874b56ed8249834a0c3f47bd6fc613a6b21180d13d0a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/final-run_portal_query_comparison_tests.cmd.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/build.log",
+    "bytes": 514,
+    "sha256": "d66926862b5144a8a3cae53d079ab5e69005f8e9e81679b3c24e33e29e8f1f47"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/group-input.json",
+    "bytes": 104304,
+    "sha256": "ea3db8746bfcc86dddefcbebb092cebbbc70349eac600f9017c1feb1633b523c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/group_frames.h",
+    "bytes": 290,
+    "sha256": "00fe7204d92a0c2666018131ba7769e6995173688b253beef29225c837b63ee1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/group_inputs.h",
+    "bytes": 297096,
+    "sha256": "ff247421fe2443af44e3ba4e52b0bb6d81f20422e8a719c4afe6dfcec4f74067"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/native.jsonl",
+    "bytes": 230109,
+    "sha256": "3408a81c96e63424483e0b479db252384a774e21cfc6bff7ec7ebbf468b50c74"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/PortalGroupGeometry.obj",
+    "bytes": 418489,
+    "sha256": "cac516ae13d467bd33dce1d54e0f48ecabfbabebc7f3cff52e3bac14df1d79e5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/PortalGroupNative.obj",
+    "bytes": 12300,
+    "sha256": "af6effb36a19c378e82acf483cd3cbebecf10d3c0c3b72e015e84fc876f20af1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/PortalGroupNativeTests.exe",
+    "bytes": 342528,
+    "sha256": "0ca1c9a0e01a947de3ce6e1649f1dc52d1cf655ca10904be687a1364bfac9d6c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/PortalGroupNativeTests.obj",
+    "bytes": 232667,
+    "sha256": "9f95e0e74e7d9c3bdb076ab7d5d1d90eb3088e18d83eb3a4389da1fad66bd711"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/native02/result.json",
+    "bytes": 587895,
+    "sha256": "585046d40c4ca424cc9c3ee00e86e81e8b39911a6679452b74b40fdd9105977c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/evidence/progress.md",
+    "bytes": 4327,
+    "sha256": "5d111da9e9af21d8f6cfa10d0e354f8b769492890be0de64344a608674402916"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/manifest.json",
+    "bytes": 53126,
+    "sha256": "40bed91e8436338d13081cbfc17520157fe6f9cddda79e685c8e9d5bc1efb165"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/AGENTS.md",
+    "bytes": 16659,
+    "sha256": "9b7af530d6ccc1604cc789dac0df14ed2e569d4fb10dc9d01a8050c932781805"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/CLAUDE.md",
+    "bytes": 15544,
+    "sha256": "b63b076432d4186f3070c77a6d07d9848528956eec19b673e947570f99b7c199"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/docs/research/portal-official-rebuild/c02-group-shadow-game-capture.zh-CN.md",
+    "bytes": 5476,
+    "sha256": "cac485f8e4ae6997a619d65fab214bde087970b57db7a7cba7037aad84abf8f2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/docs/research/portal-official-rebuild/c02-group-shadow.zh-CN.md",
+    "bytes": 8052,
+    "sha256": "62512dbd433ee355231817ee992e418f58df6439eb1e583a835195d70a205155"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/docs/superpowers/plans/2026-10-24-c02-group-shadow.zh-CN.md",
+    "bytes": 5851,
+    "sha256": "5716f65ea3fe587eff12085d28238acc16f8a2363c6a0b320a95adec627ae4b4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/DllMain.cpp",
+    "bytes": 1079,
+    "sha256": "6f132e0eec22baa74a5368acbd0936f73f357b3db80b35c4c159cff81b09322e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Entry/Entry.cpp",
+    "bytes": 15799,
+    "sha256": "ec93b7d460b3c3a2765340a7687d50040d14319c8ac5218a238ef5df0385b622"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Entry/Entry.h",
+    "bytes": 310,
+    "sha256": "93e00057b001da438c2719f6328967b0d07300e32acf0c30ace903652af048fe"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/EnginePrediction/EnginePrediction.cpp",
+    "bytes": 2685,
+    "sha256": "f1a7470b5893d23144ca40613fda16f201a1b4f1a36beaeab5ae3ef1225ff02b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/EnginePrediction/EnginePrediction.h",
+    "bytes": 552,
+    "sha256": "d190f981b041146c7d5e7f9a3ea9963df6596dd5c7436f8e75a8afd1667efaaa"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/ESP/ESP.cpp",
+    "bytes": 4800,
+    "sha256": "5a6c5b3d199417c2eb4184bf6c0f429b56be046c01e31b51e7ed7a73cc4db918"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/ESP/ESP.h",
+    "bytes": 362,
+    "sha256": "d34583d00a2e534a6a1f927b8c08519bae98af86aa1ed872388d6afc74395848"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/NoSpread/NoSpread.cpp",
+    "bytes": 1933,
+    "sha256": "1f56bb67533c5371a7b56f2e65ed5024609ebf3fc8fd421189fe60f7eb7095a5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/NoSpread/NoSpread.h",
+    "bytes": 311,
+    "sha256": "18321a3fd2b8a0942f60026d28dd9d90c67387647ee0ed2ee7e38eed88a1f8b8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/TestCVar/TestCommands.cpp",
+    "bytes": 2902,
+    "sha256": "b5a6b026ac61b3b414be640c71d01b28a9a03fabc8a463dffc3fa419986681d4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/TestCVar/TestCVar.cpp",
+    "bytes": 1966,
+    "sha256": "74ee9e64a2aa080485687519cdc0ab913c2d2b41d320b458393b9b34681474f8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/TestCVar/TestCVar.h",
+    "bytes": 482,
+    "sha256": "aefe2ecf81277e9f166b9c72036769e84456b403eb18a7e37ab4614257d81378"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/Vars.cpp",
+    "bytes": 21,
+    "sha256": "1b6fdc28d9b782185c66914c6a5d5bc5683f69f30dd4e93c8ebf7f1f9253206d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Features/Vars.h",
+    "bytes": 38,
+    "sha256": "bc43ccfe775fc0995a7b6854798f48853ba95f8d0595e40ff68ab28fcf046446"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/BaseClient/BaseClient.cpp",
+    "bytes": 15185,
+    "sha256": "768bdc66efce2dd2bade8f966ab624c725ed3cfc1ac87b808a191e1179ef63fc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/BaseClient/BaseClient.h",
+    "bytes": 3166,
+    "sha256": "39266ed0d26eb079cf4fcdd8f73dc950e7cf8a103df916252a3468e6cbad19b0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/BasePlayer/BasePlayer.cpp",
+    "bytes": 2224,
+    "sha256": "b09c78450e4fe13c0dabdf7c27451e703b549bdf32517c7726bc36f15f9caab3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/BasePlayer/BasePlayer.h",
+    "bytes": 379,
+    "sha256": "158afda1c38489e6ae0d6bd986391488d608e1953603121009e7475ef143923e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/C_Weapon/Weapon_Pistol.cpp",
+    "bytes": 1741,
+    "sha256": "c3c84ee12134a2c936371c1ab4302ea5d7858a9954347e3fc359f0004c4cd8e1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/C_Weapon/Weapon_Pistol.h",
+    "bytes": 687,
+    "sha256": "d301e06f9d64afa7fa911a6934e34ef373cd6917e279ca57d7f5de37a9a86292"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/CL_Main/CL_Main.cpp",
+    "bytes": 635,
+    "sha256": "422133266ad2fd64c7b1e6bf7d4378c1de35d53aa827b8c4aef05a542a251e60"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/CL_Main/CL_Main.h",
+    "bytes": 298,
+    "sha256": "12265526c5b13eb3f885b7ca7f9a7a564b8133ee5bec36c26a8211d4ca7cf041"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ClientMode/ClientMode.cpp",
+    "bytes": 4399,
+    "sha256": "f28423bfa03a2008a100ef901eb0b6176515bd7505f36b75989c8b0574f84458"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ClientMode/ClientMode.h",
+    "bytes": 954,
+    "sha256": "8c50f3c0861516378d00c65ed3f1f100d99d17e3aca80ea711dc46c4aa0139ff"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ClientPrediction/ClientPrediction.cpp",
+    "bytes": 22369,
+    "sha256": "51c8ba6ad45442454b119dc669e964253d50145dceb9eae6981847a590ca635c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ClientPrediction/ClientPrediction.h",
+    "bytes": 1140,
+    "sha256": "21526b0b280d5bc1c0f5e2184f915977414747100b7acf473a82cfd21f86bc77"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineServer/EngineServer.cpp",
+    "bytes": 2319,
+    "sha256": "ed43f3bae739cb45dbb1769a1d3b511d90f90200a9921eeded22131fd1fffddd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineServer/EngineServer.h",
+    "bytes": 479,
+    "sha256": "360a98dd1f2181b2b04e1f76ab088ee83bb332405b97cb81b1295db6d790b505"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineTrace/EngineTrace.cpp",
+    "bytes": 19732,
+    "sha256": "eb945e4e041bf20019dd477f1792da264ae0b4efbf14d1e401a2171e76128891"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineTrace/EngineTrace.h",
+    "bytes": 649,
+    "sha256": "fc72eb7f8dd352deb582375b883e38e0470a241345a993ac17ad53d2c9cacca8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineTrace/EngineTraceBspProbe.h",
+    "bytes": 5287,
+    "sha256": "1306e5e31e306d69020731f3e7cbdc617a9dee3a91adb40e65dda38fca74b225"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineTrace/EngineTraceDiagnostics.h",
+    "bytes": 692,
+    "sha256": "bda3ab1cbb0d2af45e19d52eb9b96e6771cb3ee30f068378bf86833eee18e1de"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineVGui/EngineVGui.cpp",
+    "bytes": 1460,
+    "sha256": "6efaa7c0944626d9438ead52e5c3354a8e08026f2c63af4eac434d4c63225c67"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/EngineVGui/EngineVGui.h",
+    "bytes": 895,
+    "sha256": "df3d37f8a6c869d2bab931b23488abf30559892e0257354d0719390dbe80816b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/GameMovement/CCSGameMovement.cpp",
+    "bytes": 51095,
+    "sha256": "de264f89435b2c8b13b479135b0e469a8ead673e6f1b41597baed296237bf7d6"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/GameMovement/CCSGameMovement.h",
+    "bytes": 3595,
+    "sha256": "a553bdee23cd863e86758dfee5d574db8a571fb5aaf5410692e11ba5c9a28cb0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/Hooks.cpp",
+    "bytes": 1030,
+    "sha256": "a5ec1f17e4ff5d83da970e39548d71e4a5795c8ece9170c902d048657914bb7f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/Hooks.h",
+    "bytes": 984,
+    "sha256": "5736072381713ab56823ea637515d81024091bb511a8e1a4ed9161cad8d03620"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ModelRender/ModelRender.cpp",
+    "bytes": 35286,
+    "sha256": "3def57279c1b5937950a4c34f673211eb13c25f0ad4cbaedaf180183f9c85fb1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ModelRender/ModelRender.h",
+    "bytes": 751,
+    "sha256": "0886f081aa72fed48e83a9151168e4ca66f1f13240eadefe4818609574870738"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ModelRenderSystem/ModelRenderSystem.cpp",
+    "bytes": 556,
+    "sha256": "74482e2d5fc0f7b14df1cf2500fd274a859eaa60cd54c2e69c607b2f7dba81e7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ModelRenderSystem/ModelRenderSystem.h",
+    "bytes": 390,
+    "sha256": "c08ea33f19a8bc306597a6eb94d38e1f9a4bd952745a735b5d3020846163251e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/RenderView/RenderView.cpp",
+    "bytes": 9388,
+    "sha256": "845b0672ff008b35d167fa69ddc63fc91575d42971883116086ea62c065d5865"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/RenderView/RenderView.h",
+    "bytes": 1101,
+    "sha256": "eff8f09cc523ebfcd018ad43e355fca29467472d9d9a8cc0da34fb4c4cf753c5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/SequenceTransitioner/SequenceTransitioner.cpp",
+    "bytes": 733,
+    "sha256": "1d66456b671dbd3cb79ab278ae0886c5fc24bded4a504c1a06c59a61ee536959"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/SequenceTransitioner/SequenceTransitioner.h",
+    "bytes": 413,
+    "sha256": "ed19aa1a5198f5f9d5f611ab7d480c7637755695d12efde573f3a9c7a7549f28"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ServerPlayer/ServerPlayerRunCommand.cpp",
+    "bytes": 35851,
+    "sha256": "0ab94ac05b1ce507c8f459a6a9ec68ea325fe0ca45daa52c5e1cf35f2a1cf3ce"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/ServerPlayer/ServerPlayerRunCommand.h",
+    "bytes": 812,
+    "sha256": "504a4b3f26f22f51d587b7f35347bf4a231e52b0ca65b4de1502e4df06bab89d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/TerrorGameRules/TerrorGameRules.cpp",
+    "bytes": 635,
+    "sha256": "9d8fca094bbb38a5bec83f24f36fff989d6e2a8b2dde01e3b3f66f6bc0fd05ec"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/TerrorGameRules/TerrorGameRules.h",
+    "bytes": 290,
+    "sha256": "c8c1a8485a4aaa42f506af0a2b037bcbbded9eece3e371fea8dc8836ed79e675"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/TerrorPlayer/TerrorPlayer.cpp",
+    "bytes": 535,
+    "sha256": "91e18ae562f82107351212d46efef55dc774db2bc6a4d9dbd20fe084ed16d12c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/TerrorPlayer/TerrorPlayer.h",
+    "bytes": 336,
+    "sha256": "01a413e97790c43b5d5423db2310f7a9d96723d8b50c3cd03f49e421da8b39a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/WndProc/WndProc.cpp",
+    "bytes": 482,
+    "sha256": "ea78b54ff56c17fee9ba8fbdcd4ec7713fab2cc4a54b296349b953a913718233"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Hooks/WndProc/WndProc.h",
+    "bytes": 269,
+    "sha256": "8b696ba01d8b0f6839a90a6334def7a96d6200bf6af6b1d3835e0b4c235f20a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/l4d2_base.sln",
+    "bytes": 2189,
+    "sha256": "106e08567ad8ec2135799d2d2a5b70dfe881eb8c26fa616ec4c187f7617ec5dd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/l4d2_base.vcxproj",
+    "bytes": 23861,
+    "sha256": "0fd0cd7359837e665d41e54360f92469550a8d77f90ed6d350a3be79420c8fdf"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/l4d2_base.vcxproj.filters",
+    "bytes": 14772,
+    "sha256": "2c4408eea27f1751d0f168555d32c923c6270f2505e405b1d6401b6319f27ef2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Launcher/Launcher.cpp",
+    "bytes": 7665,
+    "sha256": "24891f64e998ee43b0b1b0a0f5c660888234a4c14e4dea700f4736674146acd7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Launcher/Launcher.vcxproj",
+    "bytes": 5038,
+    "sha256": "d2849ca91c989686b2c84ff79cbd2beaf66380374a5bb72038b3b5bc7109739a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/client/weapon_portalgun.cpp",
+    "bytes": 21843,
+    "sha256": "b440062a1251a01dd10fa5ff867cfba61aabf12dc19ab4a6ea814fb74e3d20e4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/client/weapon_portalgun.h",
+    "bytes": 614,
+    "sha256": "711f892db70a27b0483bffa022b7ac8195cdab520c39179a01d5706a83a86ce1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/CustomRender.h",
+    "bytes": 4434,
+    "sha256": "f7640461eac52e856f57cc8982a67459e9b843323503161f4250a37a95bb8d21"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/L4D2_Portal.cpp",
+    "bytes": 56980,
+    "sha256": "72821c95dc77f8abcbdbe982c4321721dbdc996e7e3d0856af3a53e6aba3aad9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/L4D2_Portal.h",
+    "bytes": 9310,
+    "sha256": "a6b05fb73c2567bdb354ecd5044e2fdaddb0c4b90c6e7bb8555a98d0a89e0afa"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspBrushAccess.h",
+    "bytes": 1367,
+    "sha256": "c1830808f1176a713c3caac58c5b3a3b57b5ef87741652b887971954a373777f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspCollisionCarver.cpp",
+    "bytes": 13742,
+    "sha256": "a91274769972485c8d3afb16439781093a1755c705c3ae89d4f49101be906a47"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspCollisionCarver.h",
+    "bytes": 4309,
+    "sha256": "2425d09919b7b8892fd99b70eb23efeeff381a932e74eaa798da555d3b14851c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspCommands.cpp",
+    "bytes": 17286,
+    "sha256": "ed53df172e274088757882cead62962f339b5f17b2b1d1ef0e2466d770d92c94"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspData.cpp",
+    "bytes": 23630,
+    "sha256": "95ac7f8341f1edf585aa21f6fb59ac0ee79832fe7a1c8f7812ed270b3a555a95"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspData.h",
+    "bytes": 4173,
+    "sha256": "0b3550262294583b6f044228e030ff6899b4fdc6c6944e493e42b069736eb6d7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspPhase1.cpp",
+    "bytes": 12758,
+    "sha256": "eea1b547ea2c3306721c05a2a98e54d7659cfab9d39e8ccdf72d307c040eb407"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspPhase1.h",
+    "bytes": 454,
+    "sha256": "9d3dda369151214570a8d1e50a88adcc21d5f2ba1bd2d79abd4d96350e8f68a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspQuery.cpp",
+    "bytes": 7504,
+    "sha256": "af9a2fdc266cf70329c6e23d424b1354f356e82fd4d9dac7d0048ebdc921da6f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspQuery.h",
+    "bytes": 4146,
+    "sha256": "be733c92b511590af1462eee18fe32e75043827bfb3bf8d8298ba0b112394787"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalBspTypes.h",
+    "bytes": 5619,
+    "sha256": "754f54205f7990436776f177944cc94b1ee0b4453c4e7b5b91237b7d54896c35"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalCollisionBridge.cpp",
+    "bytes": 27825,
+    "sha256": "fe82b15f5686ae2ceafb6eb77825fa1012de097cdbafa4c1d3b77a1f161aa8de"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalCollisionBridge.h",
+    "bytes": 6031,
+    "sha256": "8771e43573490b7b8c10fe68df9b98b8d2a1d66dba59aabf43042596b2891cbf"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalEyeContinuity.cpp",
+    "bytes": 26936,
+    "sha256": "e9a73f0ec1aa8dc9c326db6064745eb37bfd077c6603be76cc105b8ed1553a8a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalEyeContinuity.h",
+    "bytes": 8101,
+    "sha256": "836cadc898f4dcbb95cbdd53735b750da1093e2145050ee576da391b62aa2c8f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalFallWrite.cpp",
+    "bytes": 17158,
+    "sha256": "7cd0c102431257e0f12b45775892fd599cd9d96773c02fbdeb6ed205817e0156"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalFallWrite.h",
+    "bytes": 587,
+    "sha256": "f28a3c025507f7dcbab82d4f94dcc37ac9f34effa097c9021466a0cd605262af"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalFallWriteFingerprint.h",
+    "bytes": 2625,
+    "sha256": "e3a988da40865365da52d1eca35ddd704abba76c81a82f1789fe1bfccfb4eca0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalFallWritePolicy.h",
+    "bytes": 1862,
+    "sha256": "69fa23fc02eb21e4dd1ab4f2388d615b8ae1b1fecf48f7f7c2a5934590954fc2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupCapture.h",
+    "bytes": 3700,
+    "sha256": "af6ab8b03f1b255c94a9e81b9a9be20f43a9298dfa074d1b51cc3423e2ff8fbe"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupGeometry.cpp",
+    "bytes": 11170,
+    "sha256": "5afc7885b5a2bf1ea1c01729704c3093b24b7b58b8344c1f21b37402ca24b3be"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupGeometry.h",
+    "bytes": 2133,
+    "sha256": "4f6106cc3b2c0d40f2425e6ef766dc33b03a3a0d3c6084f8502904a632ace522"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupNative.cpp",
+    "bytes": 3757,
+    "sha256": "b394df3f47b6a94488624adebe7f4d65b476d7bc76e78d5de9fbbe4087312ac8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupNative.h",
+    "bytes": 1226,
+    "sha256": "d2371837225d94c4dd857be69b7188f53b93c3f54164c5b6a289581563964be3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupPolicy.cpp",
+    "bytes": 5713,
+    "sha256": "2f84f2395baf9175abfa365ffd40ae33d25da64ffcddae41b73116ccc48150b6"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupPolicy.h",
+    "bytes": 1481,
+    "sha256": "093562e131310b3061410d476fec3daf609ec9f8e21d4baf3d04fe4a0cb7f195"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupProbe.cpp",
+    "bytes": 18929,
+    "sha256": "8b36e434a845d9eee5292f2e1a3f1f6f9e1962c36671fc9c0e8097feb00c72e3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalGroupProbe.h",
+    "bytes": 423,
+    "sha256": "a0614497c13502e2f753304d10a8c67d9321e78761b2e7d805459e538522a231"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalMovementProbe.cpp",
+    "bytes": 18345,
+    "sha256": "32972722b34098b2fe3f6f05fbb7f1df2c4d081bcae9ac070208801b9346e4ff"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalMovementProbe.h",
+    "bytes": 1173,
+    "sha256": "fe3935a6cd420990c626d61282a7e6c9781aae18531f26385e767d5c91b6be06"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalMovementProbeFingerprint.h",
+    "bytes": 1213,
+    "sha256": "0b9252246b36d8ab0b08efd05439afc880501f6d1b7205bb2cf2a998af5c9ad4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalMovementProbePolicy.h",
+    "bytes": 3922,
+    "sha256": "2058a04474d79dec10888cb9f7a855acdc53f1534b236a8c5adb0d1c8c55c6a8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeCadence.h",
+    "bytes": 6124,
+    "sha256": "08f3ad2a4f8e22835fb41535cd3374e98de774df7775086c02ba530e926761c9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeFallPolicy.h",
+    "bytes": 13459,
+    "sha256": "93635ba2551cdbbd3fd310437c5cc348123ef28804a468448f3ae8261a837ef8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeFallProbe.cpp",
+    "bytes": 20484,
+    "sha256": "f5ff5f516f81347efef5019a863755ad7b011008b336364e2485427000d6880c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeFallProbe.h",
+    "bytes": 793,
+    "sha256": "ba966062be3521f55495f567d3f3455605c8f2b4d842916aabe21208d7ae5557"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeFieldPolicy.h",
+    "bytes": 3655,
+    "sha256": "b563fede53fac47dd324de90ef42d59c8230bb07e986e283a9b1f8eb2f279795"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeInterpolationPolicy.h",
+    "bytes": 5319,
+    "sha256": "9cb70ede72f4cc3b85ba78a25f4b00d62e97f405e0637f6dafd0f1947e8da82b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeLoggingFingerprint.h",
+    "bytes": 1975,
+    "sha256": "8cfdd882b7fe01a7d801088bc4e6a729b610e0c93d14d4f5d5be9093291e868f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeOriginFingerprint.h",
+    "bytes": 7183,
+    "sha256": "5bf9f0691d44998272b8b3943f9a779a86ecd6e1d7dcce345c19b29371749361"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeOriginPolicy.h",
+    "bytes": 6456,
+    "sha256": "62b8067809b189a3dc946bd053a9671d9857de1379e7a82e45703a5e5c3c9a38"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativePart1Policy.h",
+    "bytes": 17814,
+    "sha256": "1e4389c25b1890317e37ec7104fb2acc493d7a7158c8e9cf4a070599f0625faf"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativePredictionErrorFingerprint.h",
+    "bytes": 3971,
+    "sha256": "4fbbf47729fff96d62e917b500ac1aab1912674e863bd64018bb8893e91a14cc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativePredictionErrorPolicy.h",
+    "bytes": 5443,
+    "sha256": "102e3a1532c81bc324eba62ef5ada5b1405e385a925ba3623903d539ff1cfbc8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNativeResetPolicy.h",
+    "bytes": 7564,
+    "sha256": "3358bf57715961ae768f2f6721880599f96708babfe653f7c0f56481db6c96ed"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNearViewRenderPolicy.cpp",
+    "bytes": 1507,
+    "sha256": "def0ddec12f9e00d58b9a229118b921253f20019fe9d56a2e86ef47f52ba53a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalNearViewRenderPolicy.h",
+    "bytes": 551,
+    "sha256": "072e55afa7ac2475ec46bfaef92c80d7035e154c3f2f2dc6ba88c651272dd923"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsMode.h",
+    "bytes": 2538,
+    "sha256": "76b5e2e6b938dca7e40fb095d89dd2b7a0ec209c50624179f13c0acea1e80421"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsProbe.cpp",
+    "bytes": 23143,
+    "sha256": "3b67b958d33fa132959da532f0b2f8a41e7a0aa71e759412ff6c699a5e3f4dab"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsProbe.h",
+    "bytes": 347,
+    "sha256": "dd6335df9663e3abef9ab593a499619af0dd462a7dcce077b4c2d6f042eb5321"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsProbeABI.h",
+    "bytes": 588,
+    "sha256": "3d005f0905b8799f938fb2590f8f7337d2075376c21f0998258b241bdcd5be4c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsProbeBindings.h",
+    "bytes": 3413,
+    "sha256": "cfd9e4001c37d84ba1f60ae0cb67dd391339a7014abf898c700e32616b7b8f05"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsProbeFingerprint.h",
+    "bytes": 2179,
+    "sha256": "98505a5c89885be731c52fa3c398690eeb4faee604018bcc3f6034cc97321042"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPhysicsProbePolicy.h",
+    "bytes": 2127,
+    "sha256": "ebe243ce3ed483d87bcd339d09f0aee326a3777249b0fcd3c566e4c15059f50a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPlacementFloorSnap.cpp",
+    "bytes": 2991,
+    "sha256": "e38505b74fe4944f3acba5c9d5da00f35012d1666451204fad021289c1bf707f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPlacementFloorSnap.h",
+    "bytes": 1368,
+    "sha256": "cd3cb9abd9f8b0579b8241b2e83da6c8d0ec82f5710d503e5392a38e6d53c346"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPlayerTeleport.cpp",
+    "bytes": 16825,
+    "sha256": "e60c5f863d5310cdf1bc09ab98070cd6693fd17ac5b5c482cb0337a82755ca0a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalPlayerTeleport.h",
+    "bytes": 463,
+    "sha256": "7d5051fa3b30284603e7085471791213b35783ffe0baf4739413362be0243fbc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalQueryComparison.cpp",
+    "bytes": 16329,
+    "sha256": "a401d6ccf254b1d6129b5bcab6ff75e9fe6682d690c675306064e8b9c56fa23d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalQueryComparison.h",
+    "bytes": 474,
+    "sha256": "de519f265052035b87d6ddb021a0fad2b055ad81516b2916ae2da23cc22c8f2c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalQueryComparisonCapture.h",
+    "bytes": 5903,
+    "sha256": "d2c4aba45ecd308d2fe07ebdcb0fbd7a790da8d551b72432f7180087e354ab4c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalQueryComparisonPolicy.cpp",
+    "bytes": 9078,
+    "sha256": "1bbcdc401d2f5f1a0439c5e43f2e1c6faeb781ec96743a98fb0945d02b403c85"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalQueryComparisonPolicy.h",
+    "bytes": 4218,
+    "sha256": "b4200f00ffe1a811254505be6feef4d39861693a9ed705ebae6290f0d13ff476"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderCadenceTracker.cpp",
+    "bytes": 17774,
+    "sha256": "bce5c0d16c5101f531f596bb7fe4fe1d4d52bd0ff5f68323f686f1d02423d73c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderCadenceTracker.h",
+    "bytes": 7388,
+    "sha256": "5046cc0869fe1a780b9015ac19499a84c5fbd69e22741ffe5148ae7d182cb6d0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderFixGeometry.cpp",
+    "bytes": 6343,
+    "sha256": "375debb36cf72078b941225e499313c93f254780964ec5b925f4892d9aced8ad"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderFixGeometry.h",
+    "bytes": 1439,
+    "sha256": "8c5a8ed5725adec3cb74cd79f30b53af63772d0248a9c0fafc6d4c7c89ede3bc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderFixMeshWriter.cpp",
+    "bytes": 1353,
+    "sha256": "eba0d0af4089c57a81a81be499eaf3173f07cb8bcf4d6e33aa9932c507e4bb17"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderFixMeshWriter.h",
+    "bytes": 462,
+    "sha256": "d5d07d0f16f3bf78169d2f80ad5d18b21e4924cb02d728c38c86d139c52bdca6"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderFixRenderer.cpp",
+    "bytes": 21298,
+    "sha256": "18d21083815ece2c637ce4c0afe00578c4cf9b47a50869924ce08e5831c1f1b9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalRenderFixRenderer.h",
+    "bytes": 713,
+    "sha256": "0e494df53d5cef6314193219cfa45f01e2368f621bd9951aea64d570271e8d72"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalStage1Probe.cpp",
+    "bytes": 21335,
+    "sha256": "70a5b4ef7963a4bed9132a9cf4a710e63fdc22634d933ce416574ce144f4d7cd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalStage1Probe.h",
+    "bytes": 1809,
+    "sha256": "d9db36262884a3e160e4fba9ba0645a4a1f5f490a7fb054c33127305bc2e58ea"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransform.cpp",
+    "bytes": 4222,
+    "sha256": "d4eccaf3e45e162ae389d42f2e2f3ed81ec63272a8798598d93858219a8c2d3c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransform.h",
+    "bytes": 1208,
+    "sha256": "09a5f011056c8505ed162aaa3195a68dd50f0092232bee731feb4c1ceee9a310"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransition.cpp",
+    "bytes": 139096,
+    "sha256": "6fae66724b0bdfc38da79c327dfefe810d1dff6f03d6be26897905b70db171bc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransition.h",
+    "bytes": 8886,
+    "sha256": "16ce2e2604a16e70f2c314f4123985de9d30bd0d1315c74d6c2147ad894a8a6d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransitionDecision.cpp",
+    "bytes": 17306,
+    "sha256": "3e8126f9a691a4d2086b98647bd6bab15e19aefb9c66c02f50d46fe55ac70e3a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransitionDecision.h",
+    "bytes": 6038,
+    "sha256": "9ec1533fcdb368b848d1bc6bf06a3c76391ba6819db23ea87cac59fcd9f3717f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransitionSimulator.cpp",
+    "bytes": 71748,
+    "sha256": "4f47f9470750f69e824f7a822c11822a6cf00598dce3e9c845b7dbecae8d002e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalTransitionSimulator.h",
+    "bytes": 8940,
+    "sha256": "12d510f1fc8eb4fc0789ddd7409ac406cfa17f6d6722498aff4751f2733f3ee6"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalViewReorientation.cpp",
+    "bytes": 5467,
+    "sha256": "f22411dd27b5c04ee68e45a33fc4aecad541e0ab1fe6f719eb202ec8d7279a14"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalViewReorientation.h",
+    "bytes": 1698,
+    "sha256": "c11aa7e46b3818652db3efb5857ad466bb7ba6179ec2a6f97d815b73c6f9c652"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalVisualContinuityDiagnostics.cpp",
+    "bytes": 13099,
+    "sha256": "4c6e3f165fde8cc8b4b7796fce379ef73bd2eda5d4450a35ca6b91dfda184252"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalVisualContinuityDiagnostics.h",
+    "bytes": 2090,
+    "sha256": "0d33e15c953ab94d92649a775af591ccf22c48822216d28d5e417ada93e87fa9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalVisualContinuityTracker.cpp",
+    "bytes": 13094,
+    "sha256": "24974b864c1bc4b4e48a5c975cdd2254c56a6a07eec3145e39793323d7f24ae7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/PortalVisualContinuityTracker.h",
+    "bytes": 6443,
+    "sha256": "96a0e1ff09d83e2923bb220f799b5a1a32c7b9751e49f505150f85ad620af63f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/public/worldsize.h",
+    "bytes": 1615,
+    "sha256": "726448c1f5b484750f2050e46e3bda2421bec58181423166b7cc4c0f31adcfb1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/server/portal_shareddefs.h",
+    "bytes": 1859,
+    "sha256": "77fca27aeed450b03c7be157eb0edb20ff6cc02f9bb6e42d3525f7cf7dcf0437"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/server/prop_portal.cpp",
+    "bytes": 3600,
+    "sha256": "0aa65370833e35328a4582ee698839e4f33deeff9537d0804d1d91803a45a865"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Portal/server/prop_portal.h",
+    "bytes": 980,
+    "sha256": "34774b95c5dc169c95a608ab4b43d9a1f704bb28a96240a578715ca698793e70"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/DrawManager/DrawManager.cpp",
+    "bytes": 5339,
+    "sha256": "60bab06d1e4d0e5e10ee001c894069ca1f0953133b4bd00141ebab5ffcbc480c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/DrawManager/DrawManager.h",
+    "bytes": 1727,
+    "sha256": "83c36e241e99ac9b0d8f09b15b3b603d9860b7bc2d15bba6b5a824f6089e7905"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/GameUtil/GameUtil.cpp",
+    "bytes": 2472,
+    "sha256": "6480f2867d6a29aab3c079936f1a32f94bb7f7051fb96ca470473a03b03bdeb5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/GameUtil/GameUtil.h",
+    "bytes": 630,
+    "sha256": "3329ec8568d203fa76091599b7aab02af60cba09eae433e52c2665abbc448afe"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/KeyValues/KeyValues.cpp",
+    "bytes": 1116,
+    "sha256": "9c18e0e5125a8cc30f87e451fdc15ea051a65119b15c3e5b0a5886e4fd14d81e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/KeyValues/KeyValues.h",
+    "bytes": 366,
+    "sha256": "b241796ce24a551e24528fd09fdf2016e784ef54882ee5165a5378e4524734a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_BaseAnimating.h",
+    "bytes": 7610,
+    "sha256": "6ab5e4612dc0fe5a4383554fe293a0d1bcfa914de385aa82d86aa29e5644de6d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_BaseEntity.h",
+    "bytes": 14163,
+    "sha256": "0da5515b1126cdf9ba8ef58068f88835b759d646df2ec1969996a6d44b3bbb05"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_BasePlayer.h",
+    "bytes": 16159,
+    "sha256": "b294608d807db3978d6844778583f5ff1a8eef1b8a0fbba6b6621d546d410b6e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_CSPlayer.h",
+    "bytes": 3087,
+    "sha256": "a6c71f229edd496412acef2d7f3f749cd532c5ae9e305554a317c7c3fca08e1b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_DynamicProp.h",
+    "bytes": 1813,
+    "sha256": "2d963ffdf319a30a4472d9ba428de5ba3c4371eb4e552c7b21d9853c52bd4e66"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_Infected.h",
+    "bytes": 1391,
+    "sha256": "3063716a194e1e6cfacb91d208f3b48845a89a185af3bcbe6be3d8a7c0b9f025"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_TerrorPlayer.h",
+    "bytes": 17306,
+    "sha256": "db2414e311361014bcca6156508e890179877a48c3322fb19aa899a0d89f54a4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_TerrorWeapon.h",
+    "bytes": 5571,
+    "sha256": "a1d2011e0c3dc924081371cca404d133550b7e987e45632976ae884b44071718"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/C_WeaponCSBase.h",
+    "bytes": 11760,
+    "sha256": "4a8cc57ce1060a92e6228ad034d2c7d1716f7b7bc3c3aa185d352ac4c05aaf15"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/IClientEntity.h",
+    "bytes": 680,
+    "sha256": "fa73b88e9fa6afb30b43c20c9e50335f4232898f81904152d2e3d472a3ccb5c4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/IClientNetworkable.h",
+    "bytes": 942,
+    "sha256": "8097d4a6865f6a2f97f09f8d961f73b99149faac9ff103eee7a4500facdca12b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/IClientRenderable.h",
+    "bytes": 3338,
+    "sha256": "18a23dc2bba8e1fbb23190638bf02f78d6ecf4c071aea847907cc9d4c084b329"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/IClientThinkable.h",
+    "bytes": 362,
+    "sha256": "4b51b9fb1347444b9ad73d80ac155e6e220682939ee9941737138eb8f6a0b967"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/IClientUnknown.h",
+    "bytes": 724,
+    "sha256": "306f06101517088244e1b64d975b9146c3afd308770ed5f6c868084e147ea8b5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Entities/IHandleEntity.h",
+    "bytes": 277,
+    "sha256": "2011d1c8960d2736c36a6ee3e1e043de0331816e604d3d86222fde829de5b787"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/appsystem.h",
+    "bytes": 444,
+    "sha256": "8422a76745f47d22c4dc835d774eaac73889ed3a2c754f83499bbf651dd7e46c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/basehandle.cpp",
+    "bytes": 665,
+    "sha256": "2d3fba06a365ef82c9bf09e87cc6e14e0e1a5b727d020b9c28734faaf862c424"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/basehandle.h",
+    "bytes": 2518,
+    "sha256": "70d7dbc1481e889a2e516da13924c4502601b4138f509068b539bfd746f96b56"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/checksum_md5.cpp",
+    "bytes": 10457,
+    "sha256": "9ca7e43fa08811c9455a26a31ead9be5463fdcb316cab8f9c4e3c2e8d7096639"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/checksum_md5.h",
+    "bytes": 1657,
+    "sha256": "831e3c184b365bc4b0dc34048edb1ca372893023775972086a0c248a5efae76b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/client_class.h",
+    "bytes": 215,
+    "sha256": "db9da33873c2b0243a1ae748052ec63b23e13267819d929dd0fc7519955d031a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/color.h",
+    "bytes": 1623,
+    "sha256": "513fb47125224af80753616e8db0b4ef7768b96567749c559130b3cab79788eb"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/const.h",
+    "bytes": 25987,
+    "sha256": "3f4b8943cee76404d804c736172cc4370977a21dfd53a212843bab4f6ccbf8c9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/convar.cpp",
+    "bytes": 20306,
+    "sha256": "4060c45a348f1509de13195549f6b4b20c38cc5578eb0d7ac8b9367e3fcd0d5c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/convar.h",
+    "bytes": 23727,
+    "sha256": "2a42a7b091c669c73ab22c3ee65fcfe1881c38ff44ca610fe3ef8efd30dff74d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/dt_common.h",
+    "bytes": 4986,
+    "sha256": "4b09937b00cb87de68bf3d44697e1ff1032d013644e6a4eaecc3f5cf72880c38"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/dt_recv.h",
+    "bytes": 8370,
+    "sha256": "8072f3fb49dcec97106e1ab75ca9d105c0227e0ee429b30777da00f5c87c68f9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/edict.h",
+    "bytes": 5274,
+    "sha256": "7bb64baf428a2af0fa35c0abeb0aff3430aa10787408780fff595da0c71fed6a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/ehandle.h",
+    "bytes": 1967,
+    "sha256": "b684aa67b28038527ebff3273aadbc5b81d71a38bc7819448e1de07b544fd83d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/globalvars_base.h",
+    "bytes": 1245,
+    "sha256": "ab71f30c6957d1a9fdd09c9597395da4e9395d8407d731633757bed725d73ab5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/iconvar.h",
+    "bytes": 6102,
+    "sha256": "61bd23a457b52f043ba6507263f2bb7d0769e8a5caa1567efa4c6234eef4f64b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/ihandleentity.h",
+    "bytes": 598,
+    "sha256": "008b0e57b60d97349ec0a7e941d7481b557c73021b7da726faaa8f458f44d141"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/iserverunknown.h",
+    "bytes": 1101,
+    "sha256": "dfb9a55a409c40f811b802bce2631451756930f654cea90d9410a7046c278705"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/usercmd.h",
+    "bytes": 1389,
+    "sha256": "4bf48596f7edd568543063923b2f069e37d45276b65ba8131003cbd437475b04"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/utlstring.h",
+    "bytes": 1260,
+    "sha256": "6d4c21808bbe31de7d053d06e80f4edb5045f7a667e7c52f68287b134eb12009"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Includes/utlvector.h",
+    "bytes": 19684,
+    "sha256": "ad112d274b6f0c300abbb442fc7415732209dda612f3811d7d33971c9a4fdb06"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/BaseClientDLL.h",
+    "bytes": 4164,
+    "sha256": "1275a1ab4f8a45d09f4bfd4520e9c9f96c729c0ce2bea4f74213fe28693ca243"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/ClientEntityList.h",
+    "bytes": 1060,
+    "sha256": "ed7ad5913918a839d3f1f937b9f2372a959815855d4179e9b15a67b98e7f935b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/CServerTools.h",
+    "bytes": 2737,
+    "sha256": "ab953880fec140d825a01285afbb772b20dadebc281d7f22896f7c9e4c9d8bb5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/EngineClient.h",
+    "bytes": 12244,
+    "sha256": "9b402f99bb933df687bd74f30d219ec90be346b947fa6d4a59bb1a7951ff589c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/EngineTrace.h",
+    "bytes": 7143,
+    "sha256": "a758a23c6c5824ff9b41b8c6c0076bc9fac2d5b610652368052b190551828a2a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/EngineVGui.h",
+    "bytes": 635,
+    "sha256": "566efe8dc83157d5f4032f057227aa636127d090c805cdc67ee53d57f331bf34"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/GameMovement.h",
+    "bytes": 1904,
+    "sha256": "86a6eb82414935f55a53c8785a92055f1ce96f5a3dd8933271aeff8d77ee1a78"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/ICvar.h",
+    "bytes": 7455,
+    "sha256": "7c80d3bcf1533a63332afe9e9015b5a532cbe34fbf1c13910e1dd301411b4536"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/IInput.h",
+    "bytes": 4835,
+    "sha256": "5ffd9f034d3f2e14080b7fdd3524c37ddd4bd2d305afad4dbf6b23eaa35ae614"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/IPlayerInfoManager.h",
+    "bytes": 3978,
+    "sha256": "7b1c5904386438ea257a1ec08e64447e5e1e23ad29b47786ac74217a3403bf8d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/IVEngineServer.h",
+    "bytes": 13294,
+    "sha256": "07681183a103d392e8672f621d8e7651f197d6b6324332ba70d805fc80bb21dc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/MaterialSystem.h",
+    "bytes": 15598,
+    "sha256": "51779f01e11e69f659aa6a18ac9a155f7468a005a031f29246a57b849f41ac71"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/MatRenderContext.h",
+    "bytes": 12737,
+    "sha256": "ae3a6b82d80c82517c4364494a6d15b8630a87c015c518e2f586650d4b509399"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/MatSystemSurface.h",
+    "bytes": 2218,
+    "sha256": "1d938b6833d7146310f389d168d128d694dfd6819f5378072c3e9f986b497dee"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/ModelInfo.h",
+    "bytes": 5104,
+    "sha256": "91bde1be75d41b4ef4a62f6ca0b9b58e38b9b2c77c01be803d4402676c9c55ee"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/ModelRender.h",
+    "bytes": 2739,
+    "sha256": "0affc5005daaf6b31446e2244e55ef25e7fac0eb4f14aaf3b6ac376a384c874b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/MoveHelper.h",
+    "bytes": 1236,
+    "sha256": "f2024210830efe7a473fe945aa84f0150556c2abc3e077fb1390bb78a9c0776f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/Prediction.h",
+    "bytes": 1894,
+    "sha256": "526b08772e59a49c932098231f0f0337ea3336f1c9bce61778c8776922b63914"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/RenderView.h",
+    "bytes": 7022,
+    "sha256": "e909f9c216df0ddef14a2a2282bb59e508b75c5bbac3c1af45c617d2ba70b3f2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/VGuiPanel.h",
+    "bytes": 4246,
+    "sha256": "a4bcc3f864c6b4f02d76d5b871fdee457705597157ab4ab38cc0f5d58bf95278"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/VGuiSurface.h",
+    "bytes": 10856,
+    "sha256": "cc46c63a1beb6d9010470547b196bec1f0965bb80d3a1195d2ec05edb8abb9f3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Interfaces/Vphysics.h",
+    "bytes": 11630,
+    "sha256": "b8dc8cafa43d8fd7b52546748a179976837b86bc1a2d746bd98b3f1458e12ddc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Server/ServerDataMap.cpp",
+    "bytes": 11199,
+    "sha256": "8efa2063a9d8a746edb08019e6de330b4b3131e0e3828a45e89d3db8b82d17c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/L4D2/Server/ServerDataMap.h",
+    "bytes": 2630,
+    "sha256": "75b34c5d76fb1c2cfee1e8ea747b6829efc4bd1a013c5171c0c45cd1d083b47b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/SDK.cpp",
+    "bytes": 20,
+    "sha256": "b3ddde610284be423b60175a89dddab26fe7471712977c4b53e8dda433e48201"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/SDK/SDK.h",
+    "bytes": 1985,
+    "sha256": "c4b5fc4cbab6f7a80a7e2125568c0a0ca9ce85ebba5875f2c198fc3688ccd6a1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/CVar/CVarManager.cpp",
+    "bytes": 844,
+    "sha256": "e7ec389f9f6009d49411cf8a9713005249307e3b4d3e7120a40cf1e987a222c4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/CVar/CVarManager.h",
+    "bytes": 392,
+    "sha256": "78d2fb556aedb591271da1714aea0380b73830ac3808f694d1c2e4299f2a3111"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/Hook.h",
+    "bytes": 2580,
+    "sha256": "edd568d174fb0ef1c4e40910625eb87be5a79df7f7117e59ce504ef21de7f33a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/buffer.h",
+    "bytes": 2758,
+    "sha256": "4f160fa8b3f96a89dac793fa7c2d7a71874f749bdca01e2642f144007c934b59"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/hde/hde32.h",
+    "bytes": 2471,
+    "sha256": "b725a9e174ecdb837ced71142023874441406472b3aaf9209d1a901deef2ec37"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/hde/hde64.h",
+    "bytes": 2609,
+    "sha256": "84458c13a99561698cef188416b199b0b61f837c6d500f786045154b287027e4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/hde/pstdint.h",
+    "bytes": 1702,
+    "sha256": "d519b5d1b6f241747cac56ad4d79e1ae651d6d93471797796193a036aabfb0fd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/hde/table32.h",
+    "bytes": 3583,
+    "sha256": "2204b6f6f8af36bdf032ba4b5145ecf10743c47ccd878d49761fed87ad5f337a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/hde/table64.h",
+    "bytes": 3653,
+    "sha256": "0b388f2ebdcbd2e491e69ca150218e96fbf4ddc3426748b0b948cfe56575bfbe"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/MinHook.h",
+    "bytes": 7381,
+    "sha256": "49c812aa7ecc8a46d500a65e73d30444fdaf98aefda654d0d32428c44df1a0df"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Hook/MinHook/trampoline.h",
+    "bytes": 3780,
+    "sha256": "c7623146536ab9bfc669d9ebf6281d30c044fa44d31ffc4c0a7a185521f2402c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Interface/Interface.cpp",
+    "bytes": 431,
+    "sha256": "e856df98ddb3757717b7a7e3bf8e47c052ce83032737f1ad904de9d9c15fb35b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Interface/Interface.h",
+    "bytes": 634,
+    "sha256": "504df8c3a06b5a0b303cb1800135fbbabba3d859f35b39e74e8644bbf1553f38"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Logger/Logger.h",
+    "bytes": 2667,
+    "sha256": "c736dbba1ce25c4b0087e9db8b2cdd8c8a29f67b6ffac466121040f7982a5887"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Logger/PortalFileLog.cpp",
+    "bytes": 6155,
+    "sha256": "3811b6ad5ac7e5898b9ba8b631999e762d73b2e2cad583156776bc9db85be27d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Logger/PortalFileLog.h",
+    "bytes": 10460,
+    "sha256": "9a47d11dde4d62975026d37df189692aaae4e304a7c1c03923c5cd0691a450a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Math/Math.cpp",
+    "bytes": 13270,
+    "sha256": "08d14fe272f1e951ef1000fc6ce6ce306011ad96ba6cb99a9b5232f77df1ee11"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Math/Math.h",
+    "bytes": 12387,
+    "sha256": "a6b32e1ca0254494211b1913eb4e3763480728e89939e8a591c75f218e56d0a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Math/Vector/Vector.h",
+    "bytes": 6634,
+    "sha256": "4e9403ca4edac2ae5fe898cf2772e9631c043c162465484774c887f3ac4f96ca"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Math/Vector/Vector2D.h",
+    "bytes": 2912,
+    "sha256": "99ad61bc05c1a9c6907c7b46f8dc8c0ded625a08c5999e7e6523e9b634d41a8f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Math/Vector/Vector4D.h",
+    "bytes": 14326,
+    "sha256": "5af5071b9a2d4621e647bc8bc8a91395ec2f862cef8425cfcc105d8155810865"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/NetVarManager/NetVarManager.cpp",
+    "bytes": 910,
+    "sha256": "18f592f37610b9e7d239676e77661640645b20d23cb4ed6a8cf611ed858c05a9"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/NetVarManager/NetVarManager.h",
+    "bytes": 435,
+    "sha256": "f44283dc847f8e6731d2188d5c07190cfb181cb0dc1a6fc614c7029f0b20a2b5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Offsets/Offsets.cpp",
+    "bytes": 7166,
+    "sha256": "478ae77fe00688f5912e325954b79d8c55df0dfb463afd61521b528e072460ea"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Offsets/Offsets.h",
+    "bytes": 1053,
+    "sha256": "5702e6dbc7953b680d3a4081636bcb4ecf6ffcb941904333e20167f4949cd141"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Offsets/PortalBspOffset.cpp",
+    "bytes": 1322,
+    "sha256": "38e6373310145bdb2befe9057270ccc10486ce9fc7a0e5027455d9077661a6a8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Offsets/PortalBspOffset.h",
+    "bytes": 303,
+    "sha256": "6235ae82409972fedffb9386474f8646c1fd14c3544a956fdb5cb5b982fee8b0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Pattern/Pattern.cpp",
+    "bytes": 1589,
+    "sha256": "09847961f9648328c45015f3919b4adf9422afbc54e9629a3921d6939646ad43"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Pattern/Pattern.h",
+    "bytes": 408,
+    "sha256": "42a807d6bcd964394c5d71116b5f3f74198fda00fc5951b7269d34010333b9f7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Util.cpp",
+    "bytes": 17,
+    "sha256": "7bbdcff765ea982771e544c4ac466833f70a8170eb6c52ba8d8e3a5a2294838e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/Util.h",
+    "bytes": 734,
+    "sha256": "4cf904199520f234ad1fde9f4f66cd989d10eacc21f5a26fbb7a0cfaa51df872"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/VFunc/VFunc.cpp",
+    "bytes": 359,
+    "sha256": "ca1f04bd58d61aaa8d86bb5ea2fbd6147308dc5305e32757c8129d7c8dccb913"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/VFunc/VFunc.h",
+    "bytes": 462,
+    "sha256": "7a6b42510e5ec69b9eb6b93b362f366e0839f4c8828050844f5396ae9ce67151"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/src/Util/XorString/XorString.h",
+    "bytes": 59,
+    "sha256": "0ed130e58841ae59f7086289c7163744a39296c3bc685b04f6251a11952d6daf"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/build_portal_group_native_tests.cmd",
+    "bytes": 394,
+    "sha256": "23a145bc8778ac84cd14534f26d660d42e9cc367886a195e18397d9becebbc81"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/EngineTraceBspProbeTests.cpp",
+    "bytes": 3459,
+    "sha256": "0afd9d18fa102bf41bfa46825c9022259fd8d77ba436cd7681ed9f6d80146678"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/EngineTraceDiagnosticsTests.cpp",
+    "bytes": 1558,
+    "sha256": "5cc62b225db4555d6f10cf999ba4a4145d8bf87d98765b492aa319d41bbacbbd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/fixtures/PortalNativeLoggingBodies.h",
+    "bytes": 1142,
+    "sha256": "559dbccb4b80290dd62f26a1b1536faf0e88eee8b3063a3bc2b9ec47ca422800"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/fixtures/PortalNativePredictionErrorBodies.h",
+    "bytes": 2393,
+    "sha256": "df06535da529d048c01f340e4b32d6e49ff9a2be26002ef321100e651886e6a5"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalBspBindingTests.cpp",
+    "bytes": 4255,
+    "sha256": "56bbb1bdf8ac24fd8c132752707818da798b6af7711f881e16b0dbdfc4756dc3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalBspDataTests.cpp",
+    "bytes": 11797,
+    "sha256": "ead7bf49b6e5a4fa7b54dbf33d77cb0a5fc61c298582319503fa0c7f9e3ce35a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalBspMutationTests.cpp",
+    "bytes": 12144,
+    "sha256": "fe6bbd0bc645be7f4542bf408313ed723bc8d52f4f5a008fb35ba23dab193bcc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalBspQueryTests.cpp",
+    "bytes": 15545,
+    "sha256": "ce8eb938453c867e3ee8e7e395a8892333218d2f9a924f5c748a2ff6be343e2b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalBspTypesTests.cpp",
+    "bytes": 4670,
+    "sha256": "fc3fa26e5621fd7ec2aaabebe550d8b65f5a4e59cc1f87b65ccd48612f8f1e2b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalEyeContinuityTests.cpp",
+    "bytes": 48450,
+    "sha256": "eeddae38272c89f262347b96aea4adb42b9847dd0adfbd0ec57a67b872d60fd1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalFallWriteTests.cpp",
+    "bytes": 6612,
+    "sha256": "539c62c57a25455fabf0f311e9ae187e79b59b2f600d3fe867dd98c2bdb77fbc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalFileLogPolicyTests.cpp",
+    "bytes": 21411,
+    "sha256": "01ea0a1ca4522d1f58c5e6b22f072aab1f94d1d6fcdc6f711b94c8f86ea55e5b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalFileLogRuntimeTests.cpp",
+    "bytes": 2452,
+    "sha256": "ffe37a46a30d499114b5e5a0463e7f1223b80967c5e507c291cea02e877c579b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalGroupNativeTests.cpp",
+    "bytes": 4332,
+    "sha256": "89f1c5dd747ff096adbde45397a952434931962606e92e87f5ac90f9b1fc247f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalGroupTests.cpp",
+    "bytes": 4413,
+    "sha256": "b4773507636bb03f3ac0d6d68b32f9b54edca89a5149ab45553ba82cc10245dc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalMovementProbeTests.cpp",
+    "bytes": 4125,
+    "sha256": "4fa5fb3bf6ab3a9cefee24234ef7f24feb964e7a71fc6b32ffd1c05f3368cddb"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalNativeCadenceTests.cpp",
+    "bytes": 4148,
+    "sha256": "8a015a415d4fabb9d7ccc5777d8d0286d38557953c6fc14a60199da433660066"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalNativeInterpolationTests.cpp",
+    "bytes": 59103,
+    "sha256": "2f973d0d06119f4b763823affdf87324a009b7d9dbaddbea9d536331afd11d41"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalNearViewRenderPolicyTests.cpp",
+    "bytes": 2361,
+    "sha256": "bd372eda3b21c7f970963af0a25373a8dcb0e071f49526cd1047832beb4bf036"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalPhysicsModeTests.cpp",
+    "bytes": 2473,
+    "sha256": "2b185c4305c1beb27ddf7ba83c47d96a91add77a06bbdf8c7cf3f753fe7c70ec"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalPhysicsProbeTests.cpp",
+    "bytes": 6140,
+    "sha256": "43aec72cff1a26ec44bd142b8eece645cb53ea0c20196f69c5c2f2d5bdb1e993"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalPlacementFloorSnapTests.cpp",
+    "bytes": 4349,
+    "sha256": "bbf74472a0ea7c3db8f230ee0490d61bb36d1ed37888374ac0bcfe734ab0fd42"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalQueryComparisonTests.cpp",
+    "bytes": 9561,
+    "sha256": "0f33a5fea30d33ef7ad6e191222e82b389fbc7721872c2a4e07e50b0f6dd294c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalRenderCadenceTrackerTests.cpp",
+    "bytes": 12342,
+    "sha256": "2778b6540204db0a326a1525dc0bbf56ed3c788be34953c3b80aaf58f81a409a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalRenderFixGeometryTests.cpp",
+    "bytes": 4547,
+    "sha256": "3e848cb08b74ea4ea8c2ea700de8bfe532afef602504573f374ac4d059d3723f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalRenderFixMeshWriterTests.cpp",
+    "bytes": 5432,
+    "sha256": "047e025dde446d62ea56755bdafb60c89a4edfe575517cd56000d0967f86c4e1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalTransformTests.cpp",
+    "bytes": 2462,
+    "sha256": "9d17e344f77fbfb75c2dd663959055cbc69980e460fda18afc17b1f4eb4e51cb"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalTransitionDecisionTests.cpp",
+    "bytes": 36085,
+    "sha256": "6f0d81ba5950ee3fed7835029499fde73285699bcb0374b6d400ddd67175f09d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalViewReorientationTests.cpp",
+    "bytes": 17523,
+    "sha256": "53f28f5f2016b1304d8bf5fee49ee388e75338e75d6bd2b554ad6a612b2c626a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/PortalVisualContinuityTrackerTests.cpp",
+    "bytes": 12220,
+    "sha256": "320808eed10abd966ffefacc483ea256c74f5c2131bbb72e9915901fa45ac5e2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/prepare_portal_group_fixture.py",
+    "bytes": 1041,
+    "sha256": "6b8ab46ed146a3cc9af8e7c0e5bbf88b1f4b76bd18ecd44714a042f57c2992e4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_engine_trace_bsp_probe_tests.cmd",
+    "bytes": 327,
+    "sha256": "df815da1d246eb0da99e4a89e56fcdcfe2999adbbead00b5bdc5c7983826d920"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_engine_trace_diagnostics_tests.cmd",
+    "bytes": 336,
+    "sha256": "8f5c6b56c6930764ca7d0bff6b91efd1b407c868578fb6130d641cf70c3877d4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_bsp_binding_tests.cmd",
+    "bytes": 537,
+    "sha256": "decb82363d3c4762a340d6fccb3f4300c798eed1c8efb47f30b99f28c696e807"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_bsp_data_tests.cmd",
+    "bytes": 479,
+    "sha256": "691ffe81f2244817118611e6e0c53dac8abfa66139cf92851c2417e2b46d2a28"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_bsp_mutation_tests.cmd",
+    "bytes": 543,
+    "sha256": "ec7596459397f1f7d4e542808058ee7d33945ea94ae25a12c69329062df52539"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_bsp_query_tests.cmd",
+    "bytes": 456,
+    "sha256": "2e18f627a674f213b0ea0457d3a4cd866885a59a8924aaf1854b49e5d278f50e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_bsp_types_tests.cmd",
+    "bytes": 312,
+    "sha256": "6799b8570459df8ff1a2a9fc79810a21fde666cfad2e568fbd39b3fbe91266dc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_eye_continuity_tests.cmd",
+    "bytes": 369,
+    "sha256": "73ec3ef5bf30561bfccd5911f83459aa03ac377f299f31e02c9b73520f6ff34b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_fall_write_tests.cmd",
+    "bytes": 421,
+    "sha256": "5661b18089c8e2a1b42003ffb3e1f4070507fc10ff4823fe5d5625b586146066"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_file_log_policy_tests.cmd",
+    "bytes": 335,
+    "sha256": "bc489a7d944b250144ea91257a72b272b5375540a6343748b98b7694c970e19d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_file_log_runtime_tests.cmd",
+    "bytes": 364,
+    "sha256": "6d0dbf13e20f6ade3b7b2937425ed32568a392b9687890e387563ac96128e712"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_group_tests.cmd",
+    "bytes": 462,
+    "sha256": "cea902adbf309713d4fa56c008a5bc3add812ce9ebaa0d101d5379ce066ab7d7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_movement_probe_tests.cmd",
+    "bytes": 445,
+    "sha256": "9a3e35e0806560dabd03560f74127ce770c28f07fba5e5638d8832460934987f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_native_cadence_tests.cmd",
+    "bytes": 445,
+    "sha256": "6a1242b5a141b370d00ba2ab40307001dd7a8449f6161d9bd3edefd1239d1b10"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_native_interpolation_tests.cmd",
+    "bytes": 481,
+    "sha256": "f16c0628e8001f92dcf5c38a8ee0c69adfc73f1a04d248ead9f83e6b808c417a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_near_view_render_policy_tests.cmd",
+    "bytes": 599,
+    "sha256": "4ca7d3a33b25911abb5c0f3093f2c25c06f90d9b923b7fce7e403daf51eb1dfd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_physics_mode_tests.cmd",
+    "bytes": 321,
+    "sha256": "2b7ee9ec51c7a9b3da139d6bd414e8c1348c5c5f4dac555d1923ffce3027edf1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_physics_probe_tests.cmd",
+    "bytes": 439,
+    "sha256": "aa1d57f023464e7b97170ff86a08f872042ddd2770f1ed73d9188908a6bda704"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_placement_floor_snap_tests.cmd",
+    "bytes": 389,
+    "sha256": "680dcd5e0c1bf678c38dd53b1f74dc6852f0d9e352922097b1802adec8e9b9a4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_query_comparison_tests.cmd",
+    "bytes": 500,
+    "sha256": "2d03aace7109ffa79dc433933916d78d1de389ef7722bfe7643a8b67e8ee155a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_render_cadence_tracker_tests.cmd",
+    "bytes": 535,
+    "sha256": "b4a0c0b43a9497be4ced9485e7d1155d604cebce4b6904ef8e2d42f4fcc61056"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_render_fix_geometry_tests.cmd",
+    "bytes": 522,
+    "sha256": "6663857deef8ea378f68ec090fee4723666120111b9943c65e308d95e70a0506"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_render_fix_mesh_writer_tests.cmd",
+    "bytes": 539,
+    "sha256": "1888538ca3a06a3ba4a8d3c892dac87cf5b2897d13ca13d80aa8142e7eee7ebd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_transform_tests.cmd",
+    "bytes": 376,
+    "sha256": "27d5b8ebc9cab86f3925b3e0dc2d9943e2b56dbe2d941a77f6cbf107df6c1d9c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_transition_decision_tests.cmd",
+    "bytes": 382,
+    "sha256": "0d805222b6eb3986791dbf5a08170407ec69a6720aa3f022e4adb195f29c7137"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_view_reorientation_tests.cmd",
+    "bytes": 511,
+    "sha256": "3f56938f237d20f7041b8e74928cdcd1eb6528eb351bc6ba6c46b046f7541c41"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/run_portal_visual_continuity_tracker_tests.cmd",
+    "bytes": 566,
+    "sha256": "012dffc4482297ffd2edbbae3340491865aec1cf388dccdf0bfed65caf18483d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_c02_replay.py",
+    "bytes": 4339,
+    "sha256": "9f2a3352a68ecb5b86219e04d73ab7a222e30e20016ce6803097f6d3d0a4fbb3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_group_experiment.py",
+    "bytes": 4014,
+    "sha256": "271999b3d8729ceae58b6f1b2bbbec9f6281860b83ef09fe6a911115c483b25c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_group_geometry.py",
+    "bytes": 4963,
+    "sha256": "1a92bd507fbd1c6f5aa939e2899db800387619e88f5a8254acc1f027fc47c85f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_group_polyhedron.py",
+    "bytes": 1936,
+    "sha256": "958db728ed34c1f88cf93b0756fe28f1c28e1eda0f9667ddbea6c0c64c22a962"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_group_probe_log.py",
+    "bytes": 5743,
+    "sha256": "a7a2cfac4de96826f353f47dadcee09f931521fe59c074f5f8f528e93288bb78"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_movement_probe_log.py",
+    "bytes": 12296,
+    "sha256": "118ffec83b7cd2fc6a5bcce2e316036ec52862e5d21189553fc83c4f3a081310"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_physics_probe_log.py",
+    "bytes": 6708,
+    "sha256": "d7a91b82f78eddcee82d6ca72a0d5b8134d45298800f1c5654a04df9d3fce900"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_query_comparison_log.py",
+    "bytes": 14384,
+    "sha256": "d3e4684625688aa79adc012c8e820d2dae2f3f1edba32db2ec7e908367d16f0b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tests/test_portal_trace_contract.py",
+    "bytes": 7062,
+    "sha256": "9806541c7dbfca38e0562f3b539bbc69533eb88ce7c8a4e164d217f7dfef3dfa"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/analyze_portal_group_probe.py",
+    "bytes": 15127,
+    "sha256": "a52e14e1621a958eef0c2146f71e101b33e75b60c89eea874f265bfe7ed0324d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/analyze_portal_movement_probe.py",
+    "bytes": 14518,
+    "sha256": "389a2bf276b6b5613f3026e95ba6e2b6145c4fdd9fef1f9aba3406c87caf0cf6"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/analyze_portal_physics_probe.py",
+    "bytes": 6981,
+    "sha256": "01162a8d5141bf33196188c7e3fa3f44e8c93d058b40c5e09b5860b44add5f53"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/analyze_portal_query_comparison.py",
+    "bytes": 20143,
+    "sha256": "13c16a4f5c1bb0cdc7e043fa91f803d443cbaf66bae1efb7ad3422cf8c0db2a3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/portal_c02_replay.py",
+    "bytes": 8117,
+    "sha256": "cea39094896352a4d1842cc8f3a85c064e161af90f58be5d4e88e2232bd625c7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/portal_group_experiment.py",
+    "bytes": 20273,
+    "sha256": "cf6a51ce3612fff01e020f7915f4a827f96fe0832824d000d22449139e97ecb0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/portal_group_geometry.py",
+    "bytes": 11797,
+    "sha256": "f5c67ad3e049877130cf1fae3a4c596c8d7937acb71709200140e93d610171da"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-group-shadow-2026-10-25/source/tools/portal_trace_contract.py",
+    "bytes": 5887,
+    "sha256": "0efdbfc4cc407e653a46e24a97c5bedb0b0471c50bc08a879d34847dd7c51ec4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/deployment-latest.json",
+    "bytes": 1053,
+    "sha256": "d293689f10e67df4b5473ffc582651f922a7e856551e0902ed5fa285940258dc"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/docs/c02-live-game-capture.zh-CN.md",
+    "bytes": 3491,
+    "sha256": "ae85a3c5fda2757f6cf5bc650988fa419a317d4f8478f5b42eed8fe38092fa5b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/docs/c02-live-query-comparison.zh-CN.md",
+    "bytes": 5148,
+    "sha256": "db639ace574839dcaac16fb756d763a386c5f2b4067999de7d40b02b88d7bacf"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/docs/c02-local-query-validation.zh-CN.md",
+    "bytes": 8962,
+    "sha256": "bf0da8125af11daf41a7768362e86096731f28ca4e680f042ffb899715806c64"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/L4D2_Portal.dll",
+    "bytes": 1638400,
+    "sha256": "0cae45cc2ede7b5fa8e31e9c96828e8531bfab1c30fde5127b65dd0827983ec0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "0ed775940196b51df18c9392b4b269df66993fcf08c6162d5f2369fc0ebfaa9c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/L4D2_Portal.pdb",
+    "bytes": 6746112,
+    "sha256": "c9a1ee77a97b5030460f6ca7de1de25e506e5736f22399ce93b6f01f2be1e791"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/manifest.json",
+    "bytes": 49113,
+    "sha256": "0acadd11746b0bf773a39ec3ce51fe7ecfb99773a26657c3253ccbc5641ad2a3"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/source.zip",
+    "bytes": 567751,
+    "sha256": "96fe92d6d65fe4cc74775d3179476dbcd9fc758edb81c9f8066f1d1b0d97eeb2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/baseline.json",
+    "bytes": 664,
+    "sha256": "65d8e627f64b533094bc31c6dffc5768d906cacd7e427d04a9e6b6197f961c55"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/build-dll-x64host.log",
+    "bytes": 3530,
+    "sha256": "385059d2be6fbdd6c5f6e73717c52933a2fd17266cb961d1ea27a9d22a91b88b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/build-dll.log",
+    "bytes": 3577,
+    "sha256": "becad26969c97f5b7d3e14731e7371323d371c861165fdcef9828cdff5b47eee"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/build-final.log",
+    "bytes": 269,
+    "sha256": "7d5fc371191614ee7984b6504cbbe7ef1abeefc55b055d01fcd3e6e6777f5d0b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/build-launcher.log",
+    "bytes": 168,
+    "sha256": "031d33914ea3891d337c0e28971d85c78c92b1e0f2410b3456c2429230b2b1f7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/cpp-final.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/cpp-tests.json",
+    "bytes": 4917,
+    "sha256": "00943a15106fc8cfc0548e0de7d7c8e470e66c1fe2e0a8daade0d607ce3ba075"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/old-c03-compatibility.json",
+    "bytes": 215,
+    "sha256": "979367b94245702455f19a06619082e08303797f03705a90c8e2a21b8637a8bb"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/progress.md",
+    "bytes": 1751,
+    "sha256": "899f9a9dfc3d08d6e114cb1ae2cc449bd73598672399a0b48a4afecc8878505d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/python-final.log",
+    "bytes": 149,
+    "sha256": "1380ed08d9b602e0089338e2d955651d338a3a7c1966f185b9241411e944f990"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/review-fixes-cpp-red.log",
+    "bytes": 2217,
+    "sha256": "df67c3f8f1ab9ac33d3cbe5c4d3f6cbae24b6c385cd3bcaf1958a5b17722ccbe"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_engine_trace_bsp_probe_tests.log",
+    "bytes": 66,
+    "sha256": "8c9c7667d0d8d5175825920c2d2f21fc4038da1721eb2a934ed969262d337ed1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_engine_trace_diagnostics_tests.log",
+    "bytes": 70,
+    "sha256": "d49b3eef8bd5c2ffa550eb1bd2263da4f44860ab989163ceb4c0c2cda16cfa35"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_bsp_binding_tests.log",
+    "bytes": 152,
+    "sha256": "d65abdaf43c9ae3d4b23f6180816711b3eba0737d4e790edae5f4d5aa62e41f1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_bsp_data_tests.log",
+    "bytes": 116,
+    "sha256": "c833185c095081323713738cd70c4868cf45b5ffe52421fb5aaace27e796770f"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_bsp_mutation_tests.log",
+    "bytes": 154,
+    "sha256": "267bad3ac54c9f8ba0832036e5efe22bbde4f784269115d9f2612463a0ae097d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_bsp_query_tests.log",
+    "bytes": 97,
+    "sha256": "644ff64ac3c920fffab07d1c95e7017b9232742f2338f40385fef9e95a0b7c29"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_bsp_types_tests.log",
+    "bytes": 55,
+    "sha256": "531ab1afffd59f79ae56032c63082775b8de8bf65e625292cda0baf2d256ca76"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_eye_continuity_tests.log",
+    "bytes": 112,
+    "sha256": "ec7c8256c156a2a5c85cf62d14fea2fb97f12451d977128c1306f19e3aefba45"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_fall_write_tests.log",
+    "bytes": 56,
+    "sha256": "3e4b41adf554b365d91417cb94c17c5ab7843c42d914f8d31efe08cd6a5da420"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_file_log_policy_tests.log",
+    "bytes": 65,
+    "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_file_log_runtime_tests.log",
+    "bytes": 109,
+    "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_movement_probe_tests.log",
+    "bytes": 71,
+    "sha256": "b6de27c5fc235eec7af9e33b34694e0b7256089ede72abf54e8631df838a82c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_native_cadence_tests.log",
+    "bytes": 64,
+    "sha256": "d308834b084c61557d8f761c4498f9d8013dc92e94961be0d711c022fe6c002b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_native_interpolation_tests.log",
+    "bytes": 76,
+    "sha256": "19bd59f667fba63283cd944ee4cff8c0facec31f01f5c37efb64fc59e9519728"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_near_view_render_policy_tests.log",
+    "bytes": 383,
+    "sha256": "8630ad1fc64a7f339e0988436728c1afa627e630fdfcf120bedd7406f12d0fc8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_physics_mode_tests.log",
+    "bytes": 60,
+    "sha256": "2936b5eb1b86171718c5558b0342ed43d345473b79a73cc8fe518091eba2b4d8"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_physics_probe_tests.log",
+    "bytes": 95,
+    "sha256": "20e4b6e0bd852a1faae874b56ed8249834a0c3f47bd6fc613a6b21180d13d0a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_placement_floor_snap_tests.log",
+    "bytes": 127,
+    "sha256": "c4370e780eacf10d27ba643088eab86f5a3068b540375f5595b7533e1aa4b91d"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_query_comparison_tests.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_render_cadence_tracker_tests.log",
+    "bytes": 134,
+    "sha256": "37198774b80c3753606ff6ea53fc44c7a2524bd00a093bc6dd7a6f8610414c6e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_render_fix_geometry_tests.log",
+    "bytes": 127,
+    "sha256": "4ed704a2efaa42b80b0362681825c3dfbd40f2af658029c47aad8085a4f93dc0"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_render_fix_mesh_writer_tests.log",
+    "bytes": 139,
+    "sha256": "cd3c5a9d4e1f66486c4e8953e24f24c7fb83710d6908f3ea86838e9a0b94cd17"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_transform_tests.log",
+    "bytes": 627,
+    "sha256": "a6b9aefd79ee10faffa40770ba5cc13eae4471d42397d5c3516678d23325c568"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_transition_decision_tests.log",
+    "bytes": 127,
+    "sha256": "03dcbf52f3474ff108f9e25dbdd50bd123b90b7a86a5a0d4df451edf95bde43e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_view_reorientation_tests.log",
+    "bytes": 124,
+    "sha256": "70f4a00f85e58a59a11159e6e765fd5944a7fe80a1b198031bef432cd615b942"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-live-query-2026-10-23/validation/run_portal_visual_continuity_tracker_tests.log",
+    "bytes": 145,
+    "sha256": "04d6b8fe26dfee8e98af161e06d207266a1278f0a3ee4372919275bba4423c77"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-preparation-2026-10-25/L4D2_Portal.dll",
+    "bytes": 1424896,
+    "sha256": "7882ed717b6c29cf0a3dfe8ddaa6a7516d624a52cad54c33b1be06f798c92cee"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-preparation-2026-10-25/L4D2_Portal.exe",
+    "bytes": 32768,
+    "sha256": "2685fbaae77ff7d518bfae8583fb85579ca8dae9192c8154f98288f0e3ce6596"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-preparation-2026-10-25/L4D2_Portal.pdb",
+    "bytes": 7262208,
+    "sha256": "60ab0c4d58780fe1f425df3669ad8c1ca09ecd152e35115e07be4691a194c21c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-preparation-2026-10-25/manifest.json",
+    "bytes": 41617,
+    "sha256": "3e56568a67e6e7670f34129746ed11a91f96868c106cf2c359e7e5e775c30df4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/deployment-latest.json",
+    "bytes": 1053,
+    "sha256": "9d4cb509a5abc301b806e07bda12e87926a690ea969b7ce343694483edc193ed"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/L4D2_Portal.dll",
+    "bytes": 1643008,
+    "sha256": "dfca6dd39cc35532be7550e9470ba7b6d21d71c3e85ab005955c72f65046b6aa"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "0ed775940196b51df18c9392b4b269df66993fcf08c6162d5f2369fc0ebfaa9c"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/L4D2_Portal.pdb",
+    "bytes": 7491584,
+    "sha256": "9eb6f668a35951db88e77221f52d7cf32704a40cea707ffde5b8d952634952c4"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/manifest.json",
+    "bytes": 49109,
+    "sha256": "0981d2006b9df7d0170693b5caabd4d6676ab7a1fc6656c3820a9aa504052266"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/source.zip",
+    "bytes": 568586,
+    "sha256": "b6a09956abd6d1c4b6c7d9efa87f2bf6b1954d751d0528609ffaa0089af24838"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/build.log",
+    "bytes": 2493,
+    "sha256": "eba64aab5e9e9311d59011f1f7faaf72add3ddbccdb7a4c6399c966e9d1f190a"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/failed-candidate-traversal.log",
+    "bytes": 478392,
+    "sha256": "4b63c80543a0afb39319ed88cf4bbaf43d12fe302982f45ce28119bc416bfccd"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/failure-evidence.json",
+    "bytes": 2238,
+    "sha256": "3b8f298b12c0b3e05ee9461da333d671fb1ca2f9cff8f87827f7040bc3a01bbf"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/log-red.log",
+    "bytes": 75,
+    "sha256": "9b6d77dfa950cf3ed7f52431182a34530cdbd5cb49f96cec45e5b558cd8dc12e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/portal_file_log_policy-green.log",
+    "bytes": 65,
+    "sha256": "33fd428d084da786e7d1e39a77e7292d185517d4a8273652ed475818b0ef3639"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/portal_file_log_runtime-green.log",
+    "bytes": 109,
+    "sha256": "1dd4fcd291714cb845e2940a6077d0b9c80526cedcba78f400537df4aa0d14ca"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/portal_movement_probe-green.log",
+    "bytes": 71,
+    "sha256": "b6de27c5fc235eec7af9e33b34694e0b7256089ede72abf54e8631df838a82c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/portal_physics_probe-green.log",
+    "bytes": 95,
+    "sha256": "20e4b6e0bd852a1faae874b56ed8249834a0c3f47bd6fc613a6b21180d13d0a2"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/portal_query_comparison-green.log",
+    "bytes": 131,
+    "sha256": "d3310dc8b5ce976e4659a798af258b83fd2da9a0cfdfd749816c25fb88ed04a7"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/progress.md",
+    "bytes": 970,
+    "sha256": "844772cea1d4b63f3701c6325b245fce92d48852c5be184ceaeef8e7a4c6096e"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/python-green.log",
+    "bytes": 149,
+    "sha256": "78f938b724cc468e841c1a55ef456cd807d16b326809e28e1074b95f460d3e0b"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/query-red.log",
+    "bytes": 7506,
+    "sha256": "f1b3595b9919afbcc43696442af7d0bd4a6a267782341cd131c43646c9743ff1"
+  },
+  {
+    "path": ".superpowers/artifacts/c02-startup-fix-2026-10-23/validation/tests.json",
+    "bytes": 327,
+    "sha256": "bd6414d5b9965ff19e3ca2377f4af1830df0fc57db36620c6477ec6ab2de53c9"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/build-dll.log",
+    "bytes": 21490,
+    "sha256": "96fb293d1b4517e02af9247876ca9c82f9a46f9a0a698c41c5486dcdf1e971c5"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/build-exe.log",
+    "bytes": 3521,
+    "sha256": "69a9a85debf42b419e0ab2db87ff3f17a72cf5291195b5b51f79544657c4f769"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/build-first-failed.log",
+    "bytes": 7242,
+    "sha256": "0ef5b1a9e84b9175f6b454515f7172bee46d2d47a62e34b03f8e0859c40ea22f"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/build-second-failed.log",
+    "bytes": 75211,
+    "sha256": "6d0e5033ffffcbe5744896c0f9371c6603bbe828deff86ca263f7fd5d388f4b0"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/deployment-latest.json",
+    "bytes": 779,
+    "sha256": "ac6bb265b908d1b4c1e4f1bab58c7f3edb157bae95e67c5ce891c7b5178b4813"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/L4D2_Portal.dll",
+    "bytes": 1541632,
+    "sha256": "0cc9ff99828d831b03e708ae5f59e329bf0352ea733b9dc0724bc10389586146"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "b713e9c6956e45e480b38e8efc6ece690f269b1f936d6cbe1be3f420c3be44ba"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/L4D2_Portal.pdb",
+    "bytes": 6262784,
+    "sha256": "ef403f11577470059b541fdf14e581aaaa69c52d875744eb748b8a1bdbb21552"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/manifest.json",
+    "bytes": 42677,
+    "sha256": "e59563033c5678c15d48ad960f6238b6e83f1311bc157fcbce768faa1788a8fb"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-correlation-2026-10-21/source-snapshot.zip",
+    "bytes": 535720,
+    "sha256": "066326917ce5815aea77502a3c5e0b8babcc9544300f0ee6dc10466fa6b7921a"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/build-dll-console.log",
+    "bytes": 3523,
+    "sha256": "cb02827404aa3d9340c306964310452bd87ba3ac83965eaa2e53fc7977c63683"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/build-dll.log",
+    "bytes": 22091,
+    "sha256": "e63c1ec3ebc6ee38844c562f7b0c8f76728eebfa650ae97ba0491e29f2cc19b2"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/build-exe-console.log",
+    "bytes": 230,
+    "sha256": "db6f0ad2d061a0cc0310252147e5dc147cc6da1d67dfda25f893a5b657711930"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/build-exe.log",
+    "bytes": 3596,
+    "sha256": "91df2956732d33c67e891244dd6c79c97a8faaacbcade1a65109f406fb78f437"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/cpp-red.log",
+    "bytes": 147,
+    "sha256": "d54dbdb19533125956b31905b40d8f02991c102eb6fdf78f2624af3636b47205"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/deployment-latest.json",
+    "bytes": 779,
+    "sha256": "fd0637cc06e010b767292b0509c4fb234ce88cb4cb63211e7eacc9a70a8632c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/ground-red.log",
+    "bytes": 889,
+    "sha256": "36ca03fd6abbbef5ce5279d9efb3cf775898b2448d9928ca155bfbef82b3983a"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/L4D2_Portal.dll",
+    "bytes": 1544704,
+    "sha256": "584e57cb2914f1b31afb1cbabcd710d23e5d6700eeda2eea08b182f4bc689091"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "601f85c2ffc452ab2f1c452b6b1315c9773b7528104262073a38bb9858088183"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/L4D2_Portal.pdb",
+    "bytes": 6279168,
+    "sha256": "7241efe04fd57fcdc4171df43b2c26a135de24be5a888a999181bbd0c6f089f1"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/manifest.json",
+    "bytes": 44985,
+    "sha256": "d4d34da85f2338ea4815ce6476fafe1f420c18c6a5d66d42b1bf5933d8c986e5"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/python-red.log",
+    "bytes": 6027,
+    "sha256": "e4e73c5e8a119f1f1b525eace54514382efcb24985d6653f84bb42d744749fae"
+  },
+  {
+    "path": ".superpowers/artifacts/c03-list-coverage-2026-10-23/source-snapshot.zip",
+    "bytes": 537735,
+    "sha256": "7751ea9f2be6eef193a6551fc3dfffec58242a10762b6dd2c23db0aee16d29f7"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/build.log",
+    "bytes": 15723,
+    "sha256": "b575b82f673e661f94e6694c401174fefe29b0c09e5de6a41789980e339325cb"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/deployment-latest.json",
+    "bytes": 899,
+    "sha256": "8965c13611ee30768bf4f4542401dfcb7bab62b86202cd45680d88f72ff08d7b"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/docs/research/portal-official-rebuild/c04-game-capture.zh-CN.md",
+    "bytes": 3991,
+    "sha256": "79b9894364f79e55a34fc0df507c741fa99735a5482f77ea00ede3d0756e5036"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/docs/research/portal-official-rebuild/c04-readonly-probe.zh-CN.md",
+    "bytes": 9869,
+    "sha256": "9f7fe3b468d7d5dfbbdf33afcadf086ba3e222cd4469a705ab2001cb84c6c347"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/docs/superpowers/plans/2026-10-21-c04-baseline-repair.zh-CN.md",
+    "bytes": 2005,
+    "sha256": "a890c57bd4ea0525520282fdc490bbf945e40712d3b1d8192876d1fe26bb6017"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/src/l4d2_base.vcxproj",
+    "bytes": 22769,
+    "sha256": "f4b5b214ba566ed0d7b42173ee2d0d4b170d9b320b9ea7a18987180bcc9a75b9"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/src/l4d2_base.vcxproj.filters",
+    "bytes": 13683,
+    "sha256": "3bec6e7911b91f21a203766ebd90f3f99632e89c4b9820d24c2ed7cbc37148da"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/src/Portal/PortalPhysicsProbe.cpp",
+    "bytes": 22006,
+    "sha256": "ba1791637ccc3425b701b39edd8fb7dac3a35249da6391f85493ac16fac56a9e"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/src/Portal/PortalPhysicsProbeBindings.h",
+    "bytes": 3413,
+    "sha256": "cfd9e4001c37d84ba1f60ae0cb67dd391339a7014abf898c700e32616b7b8f05"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/src/Portal/PortalPhysicsProbePolicy.h",
+    "bytes": 2127,
+    "sha256": "ebe243ce3ed483d87bcd339d09f0aee326a3777249b0fcd3c566e4c15059f50a"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/src/Util/Logger/PortalFileLog.h",
+    "bytes": 10262,
+    "sha256": "5c7bb1ca1d97f577998298809192b33fce95a1cfa4c00401ffdc645cfc8764c4"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/tests/PortalFileLogPolicyTests.cpp",
+    "bytes": 20301,
+    "sha256": "7b52d8d1acc1caae92a8c3e68858782562d21abb1c4e4f8351617b26a7be2649"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/tests/PortalPhysicsProbeTests.cpp",
+    "bytes": 6140,
+    "sha256": "43aec72cff1a26ec44bd142b8eece645cb53ea0c20196f69c5c2f2d5bdb1e993"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/tests/test_portal_physics_probe_log.py",
+    "bytes": 6708,
+    "sha256": "d7a91b82f78eddcee82d6ca72a0d5b8134d45298800f1c5654a04df9d3fce900"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/inputs/tools/analyze_portal_physics_probe.py",
+    "bytes": 6981,
+    "sha256": "01162a8d5141bf33196188c7e3fa3f44e8c93d058b40c5e09b5860b44add5f53"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/L4D2_Portal.dll",
+    "bytes": 1423360,
+    "sha256": "d62184e575e4dc1366eeeb51c751f3ac0ee9d0d196f0cbe7612ba136ead32aee"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "83e321eb9cd9450de81ebf9466489dd4875d88ecae987fc646173eb88635d115"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/L4D2_Portal.pdb",
+    "bytes": 6180864,
+    "sha256": "be0a26d908a49e686d76881510d6f690bbfcdf618587cd5cee328ffd559f1031"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/manifest.json",
+    "bytes": 4112,
+    "sha256": "972c220c65fad6da0ff1de672379e855d0e4a9e0f4ba8e48f3de8f693b93b56a"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-baseline-2026-10-21/working-tree.patch",
+    "bytes": 44988,
+    "sha256": "25c25050846969e898ae02277c60258f8d6e9cb87365941670bbce94d3ea2446"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/deployment-latest.json",
+    "bytes": 829,
+    "sha256": "3c4e3a8157104c17e23d94cbfc5f6ea8a760e654e5748ed234c1f097320a1385"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/L4D2_Portal.dll",
+    "bytes": 1413120,
+    "sha256": "882be049f1e07a17a43b195c2dc842ccebfb1149775d2732b0a0ee64015227ae"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/L4D2_Portal.dll.previous-bd01d2e0f748",
+    "bytes": 1413120,
+    "sha256": "bd01d2e0f748e1a6e2e3233aab09f2fb64180a3845c8524b020cd73f129f27c1"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/L4D2_Portal.exe",
+    "bytes": 58880,
+    "sha256": "a0f64e3034e3dd07b060afec82c77d934d73223f8238509fc67bf9cd27f79615"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/L4D2_Portal.pdb",
+    "bytes": 9162752,
+    "sha256": "74aebf0ff961cf11e06f34e673a0b9983906dbd879bc7a680dc9e4d4b9a596b5"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/manifest.json",
+    "bytes": 4757,
+    "sha256": "8dc9316c5ce3536ec248285f80171de877305f9dbc092e95ceb0eb3abb3259ae"
+  },
+  {
+    "path": ".superpowers/artifacts/c04-readonly-2026-10-18/TEST-STEPS.zh-CN.md",
+    "bytes": 3269,
+    "sha256": "962cce5bfb34f9cdccede6cae3acf3a357cd28c9aa13e83072c97bfc65b7b395"
+  }
+]

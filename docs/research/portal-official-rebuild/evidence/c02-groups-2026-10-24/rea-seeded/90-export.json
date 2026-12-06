@@ -1,0 +1,16 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"G:\\\\Code_Project\\\\Visual Studio 2022 Project\\\\3918831\\\\Github\\\\l4d2-internal-base\\\\docs\\\\research\\\\portal-official-rebuild\\\\evidence\\\\c02-groups-2026-10-24\\\\rea-seeded\\\\evidence.json\",\"bytes\":735071,\"records\":4,\"unknowns\":0}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "G:\\Code_Project\\Visual Studio 2022 Project\\3918831\\Github\\l4d2-internal-base\\docs\\research\\portal-official-rebuild\\evidence\\c02-groups-2026-10-24\\rea-seeded\\evidence.json",
+      "bytes": 735071,
+      "records": 4,
+      "unknowns": 0
+    }
+  }
+}

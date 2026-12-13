@@ -6,7 +6,9 @@ class IClientNetworkable;
 class IClientUnknown;
 class IClientEntity;
 
-//From CS:GO, not checked if same on L4D2
+// Verified on the frozen L4D2 x86 client and engine: cache entry size 8,
+// networkable at 0, dormant word at 6. A null object can leave old metadata.
+// See task5-client-delivery-progress and task5-client-population-progress.
 struct EntityCacheInfo_t {
 	IClientNetworkable* m_pNetworkable;
 	unsigned short m_BaseEntitiesIndex;

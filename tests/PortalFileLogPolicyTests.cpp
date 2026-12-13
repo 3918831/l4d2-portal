@@ -17,6 +17,16 @@ namespace
 
 int main()
 {
+    for (const char* message : {
+        "[PortalParticipant] started readonly=true.",
+        "[PortalParticipant] stopped reason=slow-sample.",
+        "[PortalProduction] collection-unavailable queries=0 restartRequired=0.",
+        "[PortalProduction] shared measured placement enabled=1.",
+        "[PortalSharedCalibration] placement side=0 outline=24 gapAfter=0." })
+    {
+        Expect(U::PortalFileLog::ShouldCapture(message), "production and calibration outcomes reach the file");
+        Expect(!U::PortalFileLog::ShouldSuppressConsole(message), "production and calibration outcomes remain visible");
+    }
     Expect(U::PortalFileLog::ShouldCapture("[PortalGroupProbe] prepared ownedModels=5."), "official group command outcomes reach the file");
     Expect(!U::PortalFileLog::ShouldSuppressConsole("[PortalGroupProbe] saved reason=portal-pair-changed."), "official group outcomes remain visible");
     for(const char* message : {

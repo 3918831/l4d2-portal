@@ -1,5 +1,10 @@
 # M2：L4D2 接入能力与证据缺口
 
+> **当前进展（2026-12-07）：** Task 4 已有受控 displacement/prop 值复制与原生 polyhedron 复制/释放；189 组 hull 回放通过。见[证据表](task4-static-calibration-progress.zh-CN.md)。新增[候选](task4-static-calibration-capture.zh-CN.md)只记录实际几何与模型 bounds，prop 元数据和完整查询/孔径认证仍未通过；C02/C04 总状态不提升。
+
+> **2026-12-06 源码引导阶段：** 任务 1—3 的映射、SDK 必要修正和接入合同已完成，见[合同与旧队列处置](source-guided-contracts.zh-CN.md)、[SDK 审计](sdk-audit.zh-CN.md)。下方历史“下一步/待采集”继续暂停；已证边界复用，新的未证 native 依赖分别处理。2026-12-07 已完成 full-hull 纯值核心、4b 资源核心及[定向采集分析/精确输入重放](source-guided-preparation-analysis.zh-CN.md)。本次准备成功但旧失败未复现，暂不要求重复采集；新代码未部署、未接管 movement，完整 Task 4 与 C04/C05 门槛保持。
+
+
 2026-10-25 准备诊断版：[技术说明与定向步骤](c02-preparation-diagnostics.zh-CN.md)，`pe-6ADE08CC` 已部署。启动拒绝明确可见，完整 native 输入先于模型构建保存，首次失败与 cleanup 分开记录。140 项 Python 及对应 x86/原生回归通过；真实故障尚待新快照定位，当前需要定向采集，不重跑完整三组。碰撞接管、支撑/占位阳性、所有权与 C04 状态均不提升。
 
 2026-10-25 消费者首轮：[分析](c02-consumer-round1-analysis.zh-CN.md)取得 Position 26 server/1 client、Ground 122/122 次完整边界，mask/handle/restore 校验通过，但全为无阻挡或无支撑路径。722 对命令前后位置/速度一致；后续准备失败进入 restartRequired，重试静默拒绝，只保存一包。下一步先补准备失败阶段与输入存证，暂不要求重复实测；C02/M2/C04 总门槛不提升。

@@ -4,6 +4,7 @@
 #include <cstddef>
 
 #include "../Util/Math/Math.h"
+#include "PortalApertureQuery.h"
 
 namespace PortalRenderFixGeometry
 {
@@ -25,6 +26,9 @@ namespace PortalRenderFixGeometry
         Vector portalUp;
         float halfWidth = 32.0f;
         float halfHeight = 54.0f;
+        // Optional measured counterclockwise left/up contour. Empty retains
+        // the existing twelve tangent planes; expansion is visual-only.
+        PortalApertureQuery::Aperture outline;
 
         float apertureScale = 1.1f;
         float frontClipDistance = 0.3f;
@@ -41,7 +45,7 @@ namespace PortalRenderFixGeometry
     };
 
     // Builds the official-style main-view proxy on camera zNear + 0.05, then
-    // clips it against twelve expanded portal-aperture tangent planes and the
+    // clips it against the measured outline (or twelve legacy planes) and the
     // portal front plane. The output remains in world space for the renderer
     // to project with the engine's active view/projection matrices.
     bool BuildNearPlaneAperturePolygon(const BuildInput& input, Polygon& output);

@@ -10,6 +10,7 @@ namespace PortalEyeContinuity
     {
         None,
         OfficialCommandEnd,
+        RenderedEntry,
     };
 
     const char* ShadowRestartSeedSourceName(
@@ -100,7 +101,8 @@ namespace PortalEyeContinuity
             bool advanceFrameClock,
             bool releaseTailEnabled,
             const ShadowRestartSeedInput& restartSeed =
-                ShadowRestartSeedInput());
+                ShadowRestartSeedInput(),
+            bool standingExit = false);
 
     private:
         Vector m_rawEyeAnchor;
@@ -111,6 +113,7 @@ namespace PortalEyeContinuity
         bool m_initialized = false;
         bool m_releaseTailActive = false;
         bool m_releaseTailSawRawAdvance = false;
+        bool m_fromRenderedEntry = false;
         Vector m_restartSeedEye;
         Vector m_advancedRestartSeedEye;
         float m_restartSeedElapsed = 0.0f;

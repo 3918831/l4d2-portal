@@ -15,7 +15,8 @@ enum DataUpdateType_t {
 class IClientNetworkable
 {
 public:
-	virtual void				Release() = 0;
+	// The receive path asks for the owner before checking its full handle.
+	virtual IClientUnknown*	GetIClientUnknown() = 0;
 	virtual ClientClass*		GetClientClass() = 0;
 	virtual void				NotifyShouldTransmit(ShouldTransmitState_t state) = 0;
 	virtual void				OnPreDataChanged(DataUpdateType_t updateType) = 0;

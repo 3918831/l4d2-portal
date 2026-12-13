@@ -38,6 +38,9 @@ namespace U::PortalFileLog
     };
 
     inline constexpr const char* kAlwaysNeedles[] = {
+        "[PortalParticipant]",
+        "[PortalProduction]",
+        "[PortalSharedCalibration]",
         "[PortalGroupProbe]",
         "[PortalQueryProbe]",
         "[PortalMovementProbe]",
@@ -227,6 +230,9 @@ namespace U::PortalFileLog
             return false;
 
         static constexpr const char* kConsoleSummaryNeedles[] = {
+            "[PortalParticipant]",
+            "[PortalProduction]",
+            "[PortalSharedCalibration]",
             "[PortalGroupProbe]",
             "[PortalQueryProbe]",
             "[PortalMovementProbe]",

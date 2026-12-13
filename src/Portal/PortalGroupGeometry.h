@@ -15,6 +15,7 @@ M Rotation(V angles);
 struct Frame { V center,angles; V Point(V local)const; };
 struct Pose { M rotation; V origin,angles; };
 Pose Link(const Frame& entry,const Frame& exit);
+Pose Compose(const Pose& outer,const Pose& inner); // outer(inner(point))
 enum class Cut:int { Original,WorldFront,WallBack,HoleSides,Upper,Lower,Left,Right,Tube,Hole };
 struct Source { int brush=-1,plane=-1,side=-1,boxFace=-1; Cut cut=Cut::Original; };
 struct Plane { V normal; double distance=0; Source source; };

@@ -1,5 +1,7 @@
 #include "PortalBspPhase1.h"
 #include "PortalMovementProbe.h"
+#include "PortalStaticGeometryProbe.h"
+#include "PortalProductionProbe.h"
 #include "PortalNearViewRenderPolicy.h"
 #include "PortalRenderFixRenderer.h"
 #include "PortalTransitionDecision.h"
@@ -13,6 +15,38 @@
 
 #include <cstdlib>
 #include <cstring>
+
+CON_COMMAND(portal_static_probe, "Read-only Task 4 geometry and model bounds: portal_static_probe start / stop / status")
+{
+    PortalStaticGeometryProbe::Command(args.ArgC()>1?args.Arg(1):"status");
+}
+
+CON_COMMAND(portal_source_probe, "Production snapshot: start / watch / status / calibrate / stop")
+{
+    PortalProductionProbe::Command(args.ArgC()>1?args.Arg(1):"status");
+}
+
+CON_COMMAND_F(portal_entry_trial, "Local ssv1 standing movement: start blue / cross blue / repeat blue / status / stop", FCVAR_CHEAT)
+{
+    const char* action=args.ArgC()>1?args.Arg(1):"status";
+    if((!std::strcmp(action,"start")||!std::strcmp(action,"cross")||!std::strcmp(action,"repeat"))
+        &&(args.ArgC()!=3||std::strcmp(args.Arg(2),"blue")))
+    {U::LogInfo("[PortalEntry] usage: portal_entry_trial <start|cross|repeat> blue; / status / stop\n");return;}
+    PortalParticipantProbe::EntryCommand(action);
+}
+
+CON_COMMAND(portal_participant_probe, "Task 5 read-only static or exit comparison: <start|exit> <blue|orange> / status / stop")
+{
+    const char* action=args.ArgC()>1?args.Arg(1):"status";
+    unsigned side=0;
+    if(!std::strcmp(action,"start")||!std::strcmp(action,"exit"))
+    {
+        if(args.ArgC()!=3||(std::strcmp(args.Arg(2),"blue")&&std::strcmp(args.Arg(2),"orange")))
+        {U::LogInfo("[PortalParticipant] usage: portal_participant_probe <start|exit> <blue|orange>;\n");return;}
+        side=!std::strcmp(args.Arg(2),"orange");
+    }
+    PortalParticipantProbe::Command(action,side);
+}
 
 CON_COMMAND(portal_consumer_probe, "Read-only C02 consumers: portal_consumer_probe start <blue|orange> / stop / status")
 {

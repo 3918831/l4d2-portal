@@ -31,6 +31,7 @@ void PortalEyeContinuity::ShadowPredictor::Reset()
     m_initialized = false;
     m_releaseTailActive = false;
     m_releaseTailSawRawAdvance = false;
+    m_fromRenderedEntry = false;
     m_restartSeedEye = Vector();
     m_advancedRestartSeedEye = Vector();
     m_restartSeedElapsed = 0.0f;
@@ -46,6 +47,8 @@ const char* PortalEyeContinuity::ShadowRestartSeedSourceName(
     case ShadowRestartSeedSource::None: return "none";
     case ShadowRestartSeedSource::OfficialCommandEnd:
         return "official-command-end";
+    case ShadowRestartSeedSource::RenderedEntry:
+        return "rendered-entry";
     }
     return "unknown";
 }
@@ -74,7 +77,8 @@ PortalEyeContinuity::ShadowPredictor::Update(
     float predictionHorizon,
     bool advanceFrameClock,
     bool releaseTailEnabled,
-    const ShadowRestartSeedInput& restartSeed)
+    const ShadowRestartSeedInput& restartSeed,
+    bool standingExit)
 {
     if (restart || advanceFrameClock)
     {
@@ -154,6 +158,69 @@ PortalEyeContinuity::ShadowPredictor::Update(
         result.releaseTailResidual = result.predictionOffset.Lenght();
         result.releaseTailSawRawAdvance = m_releaseTailSawRawAdvance;
         result.releaseTailElapsed = m_releaseTailElapsed;
+
+        if (standingExit)
+        {
+            // ssv1: the first full native step lands on the predicted eye,
+            // then holds for another tick. Equality on that step is not
+            // continuous interpolation. Keep the same render owner until the
+            // second sample, then remove its offset over four tick intervals.
+            const float dt = advanceFrameClock ? std::max(0.0f, frameTime) : 0.0f;
+            const float followUntil = 2.0f * safeHorizon;
+            const float remaining = 6.0f * safeHorizon - m_releaseTailElapsed;
+            const Vector horizontal(velocity.x, velocity.y, 0.0f);
+            const float maxLead = std::min(8.0f, horizontal.Lenght() * safeHorizon);
+            const bool following = m_releaseTailElapsed < followUntil;
+            const bool carryingEntry = m_fromRenderedEntry && following;
+            const Vector step = following ? horizontal * dt : result.baselineDelta;
+            Vector offset = m_shadowEye + step - baselineEye;
+            offset.z = 0.0f;
+            // ssv1 commands 929/1198: a frame slightly longer than a tick can
+            // still reach the exit within one tick of the new native eye.
+            // Only bridge it inside the existing two-tick follow window,
+            // and only if the full step fits without clamping the residual.
+            const bool overrun = dt > safeHorizon && !(carryingEntry
+                && m_releaseTailElapsed + dt <= followUntil
+                && offset.LenghtSqr() <= maxLead * maxLead);
+            const bool invalid = overrun || maxLead <= kMinimumVectorLength
+                || result.baselineDelta.Lenght() > 2.0f * maxLead + kEngineCatchUpTolerance;
+            if (invalid || dt >= remaining)
+            {
+                result.releaseTailEnded = true;
+                result.releaseTailEndReason = invalid ? ShadowReleaseTailEndReason::HorizonExpired
+                    : ShadowReleaseTailEndReason::Converged;
+                result.shadowEyeAfter = baselineEye;
+                result.releaseTailResidual = 0.0f;
+                result.predictionOffset = Vector();
+                Reset();
+                result.initializedAfter = false;
+                return result;
+            }
+            if (advanceFrameClock)
+            {
+                // The entry seed is still on the render clock. Do not pull it
+                // towards a command endpoint that is one tick ahead of it.
+                if (!carryingEntry)
+                    offset *= 1.0f - dt / remaining;
+                const float length = offset.Lenght();
+                if (length > maxLead)
+                    offset *= maxLead / length;
+                m_shadowEye = baselineEye + offset;
+                m_previousBaselineEye = baselineEye;
+                m_releaseTailElapsed += dt;
+            }
+            result.active = result.releaseTailActive = true;
+            result.releaseTailElapsed = m_releaseTailElapsed;
+            result.shadowEyeAfter = m_shadowEye;
+            result.shadowFrameDelta = m_shadowEye - result.shadowEyeBefore;
+            result.worldSpaceAdvanced = result.shadowFrameDelta.Lenght() > kMinimumVectorLength;
+            result.predictionOffset = m_shadowEye - baselineEye;
+            result.releaseTailResidual = result.predictionOffset.Lenght();
+            result.applied = result.releaseTailResidual > kMinimumVectorLength;
+            result.eyeOrigin = result.applied ? m_shadowEye : baselineEye;
+            result.initializedAfter = true;
+            return result;
+        }
 
         if (m_releaseTailSawRawAdvance
             && result.releaseTailResidual <= kEngineCatchUpTolerance)
@@ -237,6 +304,7 @@ PortalEyeContinuity::ShadowPredictor::Update(
         m_rawEyeAnchor = rawPhysicalEye;
         m_previousBaselineEye = baselineEye;
         m_shadowEye = baselineEye;
+        m_fromRenderedEntry = false;
         m_predictionElapsed = 0.0f;
         m_initialized = true;
         result.restarted = true;
@@ -267,6 +335,7 @@ PortalEyeContinuity::ShadowPredictor::Update(
             if (IsFiniteVector(advancedSeedEye))
             {
                 m_shadowEye = advancedSeedEye;
+                m_fromRenderedEntry = standingExit && restartSeed.source == ShadowRestartSeedSource::RenderedEntry;
                 m_predictionElapsed = clampedElapsed;
                 m_restartSeedEye = restartSeed.eye;
                 m_advancedRestartSeedEye = advancedSeedEye;

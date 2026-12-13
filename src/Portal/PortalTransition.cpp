@@ -22,6 +22,7 @@
 #include "../SDK/L4D2/Interfaces/MatRenderContext.h"
 #include "../SDK/L4D2/Server/ServerDataMap.h"
 #include "../Util/Logger/Logger.h"
+#include "../Util/Logger/PortalFileLog.h"
 #include "../Util/Offsets/Offsets.h"
 #pragma warning(push)
 #pragma warning(disable: 4819)
@@ -298,6 +299,9 @@ void CPortalTransition::Reset()
     m_eyeContinuityLastCalcViewFrame = -1;
     m_eyeContinuityCalcViewCallOrdinal = 0;
     m_eyeContinuityProjectedPath = false;
+    m_standingExit = false;
+    m_standingView = {};
+    m_lastMainEye = {};
     m_eyeContinuityHistoryRebaseEnabled = false;
     m_lastExitPortal = PortalSide::None;
     m_nextTeleportTime = 0.0f;
@@ -318,7 +322,8 @@ bool CPortalTransition::PublishPortalEyeTeleport(
     int commandNumber,
     std::uint32_t transactionId,
     bool projectedPath,
-    const Vector& projectedHistoryRebaseDelta)
+    const Vector& projectedHistoryRebaseDelta,
+    bool standingExit)
 {
     const bool initializedBefore = m_eyeContinuity.IsInitialized();
     const bool pendingBefore = m_eyeContinuity.HasPendingTeleport();
@@ -335,6 +340,8 @@ bool CPortalTransition::PublishPortalEyeTeleport(
     if (published)
     {
         m_eyeContinuityTransactionId = transactionId;
+        m_standingExit = standingExit;
+        m_standingView = {};
         m_eyeContinuityProjectedPath = projectedPath;
         m_eyeContinuityHistoryRebaseEnabled =
             projectedHistoryRebaseEnabled;
@@ -388,10 +395,52 @@ bool CPortalTransition::PublishPortalEyeTeleport(
     return published;
 }
 
+PortalEyeContinuity::ShadowRestartSeedInput CPortalTransition::StandingSeed(
+    const PortalEyeContinuity::UpdateResult& result, const Vector& velocity,
+    int frame, float dt, float tick)
+{
+    PortalEyeContinuity::ShadowRestartSeedInput seed;
+    auto& view = m_standingView;
+    view.transaction = m_eyeContinuityTransactionId;
+    view.frame = frame;
+    if (frame <= 0 || m_lastMainEye.frame != frame - 1 || !ArePortalsReady()
+        || !(dt > 0 && dt <= tick) || !IsFiniteVector(result.continuityEyeBefore))
+        return seed;
+    const auto& blue = G::G_L4D2Portal.g_BluePortal;
+    const auto& orange = G::G_L4D2Portal.g_OrangePortal;
+    const float distance = SignedDistanceToPortal(blue, result.continuityEyeBefore);
+    if (!(distance >= -0.5f && distance <= 12.0f)
+        || !PortalTransform::IsPointInsideAperture(blue, result.continuityEyeBefore, DefaultAperture())
+        || orange.normal.Dot(result.activeExitPlaneNormal) < 0.999f
+        || !PortalTransform::BuildEntryToExitMatrix(blue, orange, view.toExit)
+        || !U::Math.MatrixInverse(view.toExit, view.toEntry))
+        return seed;
+
+    // Match the visible portal texture (render planes), not the offset
+    // collision planes. Bob is added downstream, so start before bob here.
+    view.entryOrigin = blue.origin;
+    view.exitOrigin = orange.origin;
+    view.entryNormal = blue.normal;
+    view.exitNormal = orange.normal;
+    view.referenceEye = result.continuityEyeBefore;
+    seed.eye = PortalTransform::TransformPoint(view.toExit, view.referenceEye);
+    seed.velocity = Vector(velocity.x, velocity.y, 0.0f);
+    seed.transactionId = view.transaction;
+    seed.pendingTransactionId = m_eyeContinuityTransactionId;
+    seed.source = PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+    // Both times are relative to the previous rendered frame, in game time.
+    seed.renderTime = dt;
+    const Vector advance = seed.eye + seed.velocity * dt;
+    seed.enabled = true;
+    seed.stale = !IsFiniteVector(advance) || (advance - result.eyeOrigin).LenghtSqr() > 64.0f;
+    seed.candidate = !seed.stale;
+    return seed;
+}
+
 bool CPortalTransition::ApplyPortalEyeContinuity(
     C_BasePlayer* player,
     Vector& eyeOrigin,
-    const Vector& eyeAngles)
+    Vector& eyeAngles)
 {
     if (!player || !IsLocalPlayer(player))
         return false;
@@ -480,26 +529,37 @@ bool CPortalTransition::ApplyPortalEyeContinuity(
     const float predictionHorizon = I::GlobalVars
         ? I::GlobalVars->interval_per_tick
         : 0.0f;
+    const bool walkingOut = !m_standingExit || (onGround && I::EngineTrace
+        && playerVelocity.Dot(result.activeExitPlaneNormal) > 0.0f);
+    auto& view = m_standingView;
+    PortalEyeContinuity::ShadowRestartSeedInput seed;
+    const bool predictEye = PortalTransitionDecision::GetPortalEyeShadowPredictorEnabled() && walkingOut;
+    if (m_standingExit && result.consumedPendingTeleport && result.overrideOriginalView && predictEye
+        && PortalTransitionDecision::GetPortalEyeShadowReleaseTailEnabled())
+        seed = StandingSeed(result, playerVelocity, frameCount, frameTime, predictionHorizon);
     const PortalEyeContinuity::ShadowPredictionResult shadowResult =
         m_eyeShadowPredictor.Update(
-            PortalTransitionDecision::GetPortalEyeShadowPredictorEnabled(),
-            result.overrideOriginalView,
+            predictEye,
+            result.overrideOriginalView && !view.seeded,
             result.consumedPendingTeleport,
-            result.eyeOrigin,
+            view.seeded || seed.candidate ? originalViewEye : result.eyeOrigin,
             rawPhysicalEye,
             playerVelocity,
             frameTime,
             predictionHorizon,
             m_eyeContinuityCalcViewCallOrdinal == 0,
-            PortalTransitionDecision::GetPortalEyeShadowReleaseTailEnabled());
-    const Vector candidateEye = shadowResult.eyeOrigin;
+            PortalTransitionDecision::GetPortalEyeShadowReleaseTailEnabled(),
+            seed, m_standingExit);
+    if (shadowResult.restarted)
+        view.seeded = seed.candidate && shadowResult.restartSeedApplied;
+    Vector candidateEye = shadowResult.eyeOrigin;
     const bool shadowViewActive = result.overrideOriginalView
         || shadowResult.releaseTailActive;
     const bool hasActiveExitPlane =
         IsFiniteVector(result.activeExitPlaneOrigin)
         && IsFiniteVector(result.activeExitPlaneNormal)
         && result.activeExitPlaneNormal.LenghtSqr() > 0.5f;
-    const float candidateExitDepth = hasActiveExitPlane
+    float candidateExitDepth = hasActiveExitPlane
         ? (candidateEye - result.activeExitPlaneOrigin).Dot(
             result.activeExitPlaneNormal)
         : result.outputExitDepth;
@@ -509,11 +569,45 @@ bool CPortalTransition::ApplyPortalEyeContinuity(
     EyeSafetySnapshot candidateSafety;
     bool runtimeSafetyFallback = false;
     const char* runtimeSafetyReason = "none";
+    view.entry = false;
+    Vector candidateAngles = eyeAngles;
+    // The player has committed but the interpolated eye can still be on
+    // blue. Present the inverse pose there, never a camera behind orange.
+    if (shadowViewActive && view.seeded && !view.switched)
+    {
+        const auto& blue = G::G_L4D2Portal.g_BluePortal;
+        const auto& orange = G::G_L4D2Portal.g_OrangePortal;
+        if (!ArePortalsReady() || (blue.origin - view.entryOrigin).LenghtSqr() > 0.0001f
+            || (orange.origin - view.exitOrigin).LenghtSqr() > 0.0001f
+            || blue.normal.Dot(view.entryNormal) < 0.999f || orange.normal.Dot(view.exitNormal) < 0.999f)
+        {
+            runtimeSafetyFallback = true;
+            runtimeSafetyReason = "render-pair-changed";
+        }
+        else if ((candidateEye - view.exitOrigin).Dot(view.exitNormal) < 0.0f)
+        {
+            candidateEye = PortalTransform::TransformPoint(view.toEntry, candidateEye);
+            candidateExitDepth = SignedDistanceToPortal(blue, candidateEye);
+            QAngle angles;
+            angles.x = eyeAngles.x; angles.y = eyeAngles.y; angles.z = eyeAngles.z;
+            const auto mapped = PortalTransform::TransformAngles(view.toEntry, angles);
+            candidateAngles = Vector(mapped.x, mapped.y, mapped.z);
+            view.entry = true;
+            if (!PortalTransform::IsPointInsideAperture(blue, candidateEye, DefaultAperture())
+                || !IsFiniteVector(candidateAngles))
+            {
+                runtimeSafetyFallback = true;
+                runtimeSafetyReason = "entry-view-outside-aperture";
+            }
+        }
+        else
+            view.switched = true;
+    }
     if (shadowViewActive && I::EngineTrace)
     {
         candidateSafety = CaptureEyeSafetySnapshot(candidateEye);
         candidateLeaf = candidateSafety.leaf;
-        originalLeaf = I::EngineTrace->GetLeafContainingPoint(originalViewEye);
+        originalLeaf = I::EngineTrace->GetLeafContainingPoint(view.entry ? view.referenceEye : originalViewEye);
         if (!hasActiveExitPlane)
         {
             runtimeSafetyFallback = true;
@@ -534,7 +628,7 @@ bool CPortalTransition::ApplyPortalEyeContinuity(
             runtimeSafetyFallback = true;
             runtimeSafetyReason = "candidate-player-solid";
         }
-        else if (candidateLeaf <= 0)
+        else if (candidateLeaf <= 0 || (view.entry && originalLeaf <= 0))
         {
             runtimeSafetyFallback = true;
             runtimeSafetyReason = "invalid-candidate-leaf";
@@ -553,11 +647,14 @@ bool CPortalTransition::ApplyPortalEyeContinuity(
         // residual to select a different BSP leaf.
         m_eyeContinuity.Reset();
         m_eyeShadowPredictor.Reset();
+        view.entry = view.seeded = false;
         eyeOrigin = originalViewEye;
     }
     else if (shadowViewActive)
     {
         eyeOrigin = candidateEye;
+        if (view.entry)
+            eyeAngles = candidateAngles;
     }
 
     m_renderCadenceCalcView.eyeHistoryActive =
@@ -687,7 +784,7 @@ bool CPortalTransition::ApplyPortalEyeContinuity(
             if (I::EngineTrace)
             {
                 Ray_t ray;
-                ray.Init(rawPhysicalEye, eyeOrigin);
+                ray.Init(view.entry ? view.referenceEye : rawPhysicalEye, eyeOrigin);
                 CTraceFilterWorldAndPropsOnly filter;
                 I::EngineTrace->TraceRay(
                     ray,
@@ -814,9 +911,12 @@ bool CPortalTransition::ApplyPortalEyeContinuity(
 
     if (runtimeSafetyFallback
         || shadowResult.releaseTailEnded
+        || (m_standingExit && !walkingOut)
         || (result.releasedOverride && !shadowResult.releaseTailActive))
     {
         m_eyeContinuityTransactionId = 0;
+        m_standingExit = false;
+        view.seeded = false;
         m_eyeContinuityProjectedPath = false;
         m_eyeContinuityHistoryRebaseEnabled = false;
     }
@@ -846,7 +946,52 @@ void CPortalTransition::CapturePortalRenderCadenceCalcView(
         I::GlobalVars ? I::GlobalVars->framecount : -1;
     m_renderCadenceCalcView.inputEye = calcViewInputEye;
     m_renderCadenceCalcView.originalEye = originalViewEye;
-    m_renderCadenceCalcView.adaptedEye = adaptedViewEye;
+    m_renderCadenceCalcView.adaptedEye = m_standingView.entry
+        ? PortalTransform::TransformPoint(m_standingView.toExit, adaptedViewEye) : adaptedViewEye;
+}
+
+Vector CPortalTransition::TrackStandingView(const CViewSetup& view)
+{
+    const int frame = I::GlobalVars ? I::GlobalVars->framecount : -1;
+    auto& camera = m_standingView;
+    const bool first = camera.transaction && camera.frame == frame;
+    const bool changedSide = m_lastMainEye.entry && !camera.entry;
+    // Compare the two actual main views in a common coordinate system.
+    // Never feed this diagnostic position back to RenderView or movement.
+    Vector common = view.origin;
+    float yaw = view.angles.y;
+    if (camera.entry)
+    {
+        common = PortalTransform::TransformPoint(camera.toExit, common);
+        yaw += RAD2DEGF(std::atan2(camera.toExit[1][0], camera.toExit[0][0]));
+    }
+    if (camera.transaction && frame != m_lastMainEye.frame
+        && (first || changedSide || !camera.seeded)
+        && PortalTransitionDecision::GetPortalTransactionDiagnosticsEnabled())
+    {
+        Vector previous = m_lastMainEye.origin;
+        float previousYaw = m_lastMainEye.yaw;
+        const bool comparable = m_lastMainEye.frame == frame - 1 && (!first || camera.seeded);
+        if (first && comparable)
+        {
+            previous = PortalTransform::TransformPoint(camera.toExit, previous);
+            previousYaw += RAD2DEGF(std::atan2(camera.toExit[1][0], camera.toExit[0][0]));
+        }
+        const Vector delta = common - previous;
+        U::PortalFileLog::WriteAlwaysFormat(
+            "[PortalViewStep] txn=%u frame=%d event=%s seeded=%u entry=%u comparable=%u gameDt=%.6f "
+            "depth=%.4f normalStep=%.4f yawStep=%.4f actual=(%.3f %.3f %.3f) common=(%.3f %.3f %.3f)\n",
+            camera.transaction, frame, first ? "commit" : changedSide ? "switch" : "release",
+            unsigned(camera.seeded), unsigned(camera.entry), unsigned(comparable),
+            I::GlobalVars ? I::GlobalVars->frametime : 0.0f, (common - camera.exitOrigin).Dot(camera.exitNormal),
+            comparable ? delta.Dot(camera.exitNormal) : 0.0f,
+            comparable ? std::remainder(yaw - previousYaw, 360.0f) : 0.0f,
+            view.origin.x, view.origin.y, view.origin.z, common.x, common.y, common.z);
+    }
+    if (!camera.seeded)
+        camera.transaction = 0;
+    m_lastMainEye = {common, yaw, frame, camera.entry};
+    return common;
 }
 
 void CPortalTransition::RecordPortalRenderCadence(
@@ -922,6 +1067,7 @@ void CPortalTransition::RecordPortalRenderCadence(
     const float speed = velocity.Lenght();
 
     const bool shouldLogCadenceDetail = !result.hasPrevious
+        || (m_standingExit && result.ordinal == 8)
         || result.commandAdvanced
         || result.tickAdvanced
         || result.eyeHistoryChanged
@@ -1438,7 +1584,7 @@ void CPortalTransition::LogRenderEnvironmentSnapshot(
     const PortalTransitionContext& context =
         G::G_L4D2Portal.m_PortalTransitionSimulator.GetContext();
     if (isMainView && player)
-        RecordPortalRenderCadence(player, view.origin);
+        RecordPortalRenderCadence(player, TrackStandingView(view));
 
     if (isMainView
         && player

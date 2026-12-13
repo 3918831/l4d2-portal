@@ -10,6 +10,7 @@
 #include "../PortalBspData.h"
 #include "../PortalBspPhase1.h"
 #include "../PortalPlacementFloorSnap.h"
+#include "../PortalProductionSource.h"
 
 // hits solids (not grates) and passes through everything else
 #define MASK_SHOT_PORTAL            (CONTENTS_SOLID|CONTENTS_MOVEABLE|CONTENTS_WINDOW|CONTENTS_MONSTER)
@@ -238,6 +239,9 @@ void CWeaponPortalgun::TraceFirePortal(bool bPortal2, const Vector& vTraceStart,
         // Preserve the existing render-facing normal offset independently of
         // the surface-space floor match used by placement and BSP binding.
         vFinalPosition = finalSurfaceOrigin + tr.plane.normal * 0.5f;
+        // One measured contour feeds floor placement, the rendered entity pose,
+        // and the next immutable collision snapshot. Opt-in candidate only.
+        PortalProductionSource::Placement(bPortal2?1u:0u,rawSurfaceOrigin,qFinalAngles,vFinalPosition);
         vNormal = tr.plane.normal;
     }
 

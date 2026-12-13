@@ -112,6 +112,36 @@ int main()
             "invalid camera basis vectors must fail closed");
     }
 
+    {
+        BuildInput input=MakeHeadOnInput(.634f);input.outline.count=4;
+        input.outline.vertices[0]={-8,0};input.outline.vertices[1]={0,-12};
+        input.outline.vertices[2]={8,0};input.outline.vertices[3]={0,12};
+        PortalRenderFixGeometry::Polygon polygon;Expect(BuildNearPlaneAperturePolygon(input,polygon),"measured contour clips the near plane");
+        for(unsigned i=0;i<polygon.count;++i)
+        {
+            const auto local=polygon.vertices[i]-input.portalOrigin;
+            Expect(std::fabs(local.Dot(input.portalRight))/8+std::fabs(local.Dot(input.portalUp))/12<=1.101f,
+                "measured corners must not expand to legacy ellipse");
+        }
+        input.outline.vertices[1]=input.outline.vertices[0];
+        Expect(!BuildNearPlaneAperturePolygon(input,polygon)&&polygon.count==0,"duplicate contour edge fails closed");
+    }
+    {
+        auto input=MakeHeadOnInput(.634f);input.outline.count=24;
+        for(unsigned i=0;i<24;++i){const double angle=double(i)*2*kPi/24;input.outline.vertices[i]={20*std::cos(angle),30*std::sin(angle)};}
+        input.portalRight={0,.70710678f,.70710678f};input.portalUp={0,-.70710678f,.70710678f};
+        PortalRenderFixGeometry::Polygon polygon;Expect(BuildNearPlaneAperturePolygon(input,polygon),"24-edge rolled contour retains orientation");
+        for(unsigned i=0;i<polygon.count;++i)
+        {
+            const auto local=polygon.vertices[i]-input.portalOrigin;
+            const double left=-local.Dot(input.portalRight),up=local.Dot(input.portalUp);
+            for(unsigned j=0;j<24;++j){const auto a=input.outline.vertices[j],b=input.outline.vertices[(j+1)%24];
+                const double cross=(b.left-a.left)*(up-a.up*input.apertureScale)-(b.up-a.up)*(left-a.left*input.apertureScale);
+                Expect(cross>=-.1,"every proxy vertex remains in the expanded measured halfspaces");}
+        }
+        input.outline.count=33;Expect(!BuildNearPlaneAperturePolygon(input,polygon),"oversized contour fails closed");
+    }
+
     std::cout << "Portal render-fix geometry tests passed\n";
     return 0;
 }

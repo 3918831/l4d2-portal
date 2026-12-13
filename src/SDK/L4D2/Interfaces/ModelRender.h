@@ -27,7 +27,8 @@ public:
 	virtual void					RestoreAllStaticPropColorData(void) = 0;
 	virtual int						DrawModelEx(ModelRenderInfo_t& pInfo) = 0;
 	virtual int						DrawModelExStaticProp(ModelRenderInfo_t& pInfo) = 0;
-	virtual bool					DrawModelSetup(ModelRenderInfo_t& pInfo, DrawModelState_t* pState, matrix3x4_t* pCustomBoneToWorld, matrix3x4_t** ppBoneToWorldOut) = 0;
+	// Frozen engine slot 18 (RVA da040, RET 0xc): three stack arguments.
+	virtual bool					DrawModelSetup(ModelRenderInfo_t& pInfo, DrawModelState_t* pState, matrix3x4_t** ppBoneToWorldOut) = 0;
 	virtual void					DrawModelExecute(const DrawModelState_t& state, const ModelRenderInfo_t& pInfo, matrix3x4_t* pCustomBoneToWorld = NULL) = 0;
 	virtual void					SetupLighting(const Vector& vecCenter) = 0;
 	virtual int						DrawStaticPropArrayFast(StaticPropRenderInfo_t* pProps, int count, bool bShadowDepth) = 0;

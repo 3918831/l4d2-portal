@@ -155,7 +155,8 @@ namespace PortalRenderCadence
     {
     public:
         static constexpr int kCaptureCommandTransitions = 6;
-        static constexpr int kMaximumFrames = 192;
+        // At 300 Hz and host_timescale 0.2 six 30 Hz ticks take ~300 frames.
+        static constexpr int kMaximumFrames = 384;
         static constexpr float kFreezeEpsilon = 0.001f;
         static constexpr float kUnderSpeedRatio = 0.5f;
 

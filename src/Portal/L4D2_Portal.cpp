@@ -16,6 +16,7 @@
 #include "../Util/Math/Vector/Vector4D.h"
 #include "../Util/Logger/Logger.h"
 #include "L4D2_Portal.h"
+#include "PortalProductionSource.h"
 #include "CustomRender.h"
 #include "PortalBspCollisionCarver.h"
 #include "PortalBspPhase1.h"
@@ -1257,6 +1258,7 @@ void L4D2_Portal::StartPortalOpenAnimation(PortalInfo_t* pPortal, const Vector& 
         return; // 正在关闭，不允许打断
     }
 
+    PortalProductionSource::InvalidateInput();
     // 设置新位置
     pPortal->origin = newPosition;
     pPortal->lastOrigin = newPosition;
@@ -1272,6 +1274,7 @@ void L4D2_Portal::StartPortalOpenAnimation(PortalInfo_t* pPortal, const Vector& 
 
 void L4D2_Portal::StartPortalCloseAnimation(PortalInfo_t* pPortal)
 {
+    PortalProductionSource::InvalidateInput();
     m_PortalTransition.Reset();
     m_PortalTransitionSimulator.Reset();
     m_PortalCollisionBridge.Reset();

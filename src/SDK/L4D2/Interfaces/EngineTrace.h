@@ -205,7 +205,7 @@ public:
 
 private:
 	//(int iBrush, CUtlVector<Vector4D> *pPlanesOut, int *pContentsOut)
-	virtual int				GetBrushInfo(int iBrush, void* pPlanesOut, int* pContentsOut) = 0;
+	virtual bool			GetBrushInfo(int iBrush, void* pPlanesOut, int* pContentsOut) = 0;
 
 public:
 	virtual bool			PointOutsideWorld(const Vector& ptTest) = 0;

@@ -22,6 +22,10 @@ public:
         Vector& eyeOrigin,
         Vector& eyeAngles,
         float fov);
+    bool CanPublishEyeTeleport() const
+    {
+        return m_eyeContinuity.IsInitialized() && !m_eyeContinuity.HasPendingTeleport();
+    }
     bool PublishPortalEyeTeleport(
         const matrix3x4_t& entryToExit,
         const Vector& exitPlaneOrigin,
@@ -30,11 +34,12 @@ public:
         int commandNumber,
         std::uint32_t transactionId,
         bool projectedPath,
-        const Vector& projectedHistoryRebaseDelta);
+        const Vector& projectedHistoryRebaseDelta,
+        bool standingExit = false);
     bool ApplyPortalEyeContinuity(
         C_BasePlayer* player,
         Vector& eyeOrigin,
-        const Vector& eyeAngles);
+        Vector& eyeAngles);
     void CapturePortalRenderCadenceCalcView(
         C_BasePlayer* player,
         const Vector& calcViewInputEye,
@@ -180,6 +185,28 @@ private:
     int m_eyeContinuityLastCalcViewFrame = -1;
     int m_eyeContinuityCalcViewCallOrdinal = 0;
     bool m_eyeContinuityProjectedPath = false;
+    bool m_standingExit = false;
+    // The physical actor is already at orange. Keep camera history in the
+    // same coordinates as the blue portal's view until the eye crosses.
+    struct StandingView
+    {
+        matrix3x4_t toExit{}, toEntry{};
+        Vector entryOrigin, exitOrigin, entryNormal, exitNormal, referenceEye;
+        std::uint32_t transaction = 0;
+        int frame = -1;
+        bool seeded = false, entry = false, switched = false;
+    } m_standingView;
+    struct MainEye
+    {
+        Vector origin;
+        float yaw = 0;
+        int frame = -1;
+        bool entry = false;
+    } m_lastMainEye;
+    PortalEyeContinuity::ShadowRestartSeedInput StandingSeed(
+        const PortalEyeContinuity::UpdateResult& result, const Vector& velocity,
+        int frame, float dt, float tick);
+    Vector TrackStandingView(const CViewSetup& view);
     bool m_eyeContinuityHistoryRebaseEnabled = false;
     PortalSide m_lastExitPortal = PortalSide::None;
     float m_nextTeleportTime = 0.0f;

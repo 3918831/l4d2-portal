@@ -1135,6 +1135,122 @@ int main()
             && !clampedSingleOwnerDuplicate.singleOwnerSeedApplied,
         "duplicate CalcView consumption must not apply the command-end seed twice");
 
-    std::cout << "PortalEyeContinuity tests passed\n";
+    // ssv1, command 1421. The first raw movement catches the old predictor
+    // but the next frame still has no horizontal progress for 15.78 ms.
+    const auto exitStep = [](bool standing)
+    {
+        PortalEyeContinuity::ShadowPredictor tracker;
+        const float tick = 1.0f / 30.0f;
+        auto sample = [&](float depth, float speed, float dt, bool first, bool advance = true)
+        {
+            const Vector p(depth, 0, 62);
+            return tracker.Update(true, first, first, p, p, Vector(speed, 0, 0),
+                dt, tick, advance, true, {}, standing);
+        };
+        sample(2.610f, 184.548f, .003334f, true);
+        sample(2.610f, 184.548f, .014238f, false);
+        for (int i = 0; i < 5; ++i)
+            sample(2.610f, 184.548f, .0033336f, false);
+        const auto step = sample(9.158f, 196.609f, .003379f, false);
+        const auto hold = sample(9.158f, 196.609f, .015780f, false);
+        const float advance = hold.eyeOrigin.x - step.eyeOrigin.x;
+        if (!standing)
+            return advance;
+        Expect(hold.releaseTailActive && hold.releaseTailResidual < 7.0f,
+            "early raw step must not end the standing exit handoff");
+        const auto duplicate = sample(9.158f, 196.609f, .015780f, false, false);
+        ExpectNear(duplicate.eyeOrigin.x, hold.eyeOrigin.x, "duplicate render call advanced the eye");
+        ExpectNear(duplicate.releaseTailElapsed, hold.releaseTailElapsed, "duplicate call advanced the clock");
+        float previous = hold.eyeOrigin.x;
+        for (int frame = 1; frame <= 52; ++frame)
+        {
+            const float baseline = 9.158f + (frame > 5 ? (frame - 5) * .68f : 0.0f);
+            const auto r = sample(baseline, 204.0f, tick / 10, false);
+            Expect(r.eyeOrigin.x > previous && r.eyeOrigin.x - previous < 1.1f,
+                "exit handoff stopped, reversed or snapped during recovery");
+            ExpectNear(r.eyeOrigin.z, 62, "standing exit changed height");
+            if (frame >= 46)
+                ExpectNear(r.eyeOrigin.x, baseline, "render correction outlived its bounded window");
+            previous = r.eyeOrigin.x;
+        }
+        return advance;
+    };
+    ExpectNear(exitStep(false), 0, "single-tick control no longer reproduces the recorded hold");
+    const float bridged = exitStep(true);
+    Expect(bridged > 2.0f && bridged < 3.5f, "second interval lost forward progress");
+
+    // ssv1 1076/1136/1216. X is depth relative to the rendered orange
+    // plane. A negative value still has to be presented from blue.
+    const auto checkEntryFrame = [](float before, float end, float speed, float dt)
+    {
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.enabled = seed.candidate = true;
+        seed.transactionId = seed.pendingTransactionId = 17;
+        seed.source = PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye = Vector(before, 0, 62);
+        seed.velocity = Vector(speed, 0, 0);
+        seed.renderTime = dt;
+        const float tick = 1.0f / 30.0f;
+        const Vector raw(end, 0, 62);
+        const auto first = tracker.Update(true, true, true, raw, raw, seed.velocity,
+            dt, tick, true, true, seed, true);
+        Expect(first.restartSeedApplied && first.eyeOrigin.x < 0, "camera skipped the entry side");
+        ExpectNear(first.eyeOrigin.x - before, speed * dt, "camera jumped to the command endpoint");
+        const auto duplicate = tracker.Update(true, false, false, raw, raw, seed.velocity,
+            dt, tick, false, true, {}, true);
+        ExpectNear(duplicate.eyeOrigin.x, first.eyeOrigin.x, "duplicate call advanced the entry eye");
+        float depth = first.eyeOrigin.x;
+        for (int frame = 0; frame < 70 && depth < 0; ++frame)
+        {
+            const auto step = tracker.Update(true, false, false, raw, raw, seed.velocity,
+                dt, tick, true, true, {}, true);
+            ExpectNear(step.eyeOrigin.x - depth, speed * dt, "lost continuity at the rendered plane");
+            depth = step.eyeOrigin.x;
+        }
+        Expect(depth >= 0, "camera did not cross the rendered plane");
+    };
+    checkEntryFrame(-4.890f, 2.003f, 217.064f, .003840f);
+    checkEntryFrame(-4.342f, 2.392f, 219.404f, .003333f);
+    checkEntryFrame(-.820f, 5.581f, 219.749f, .000815f);
+
+    // ssv1 commands 929 and 1198. Start at the submitted commit eye in
+    // orange space, then replay the long frame and the first raw hold.
+    const auto longSwitch = [](Vector commit, Vector raw, Vector next, Vector velocity,
+        float dt, float holdDt)
+    {
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.enabled = seed.candidate = true;
+        seed.transactionId = seed.pendingTransactionId = 18;
+        seed.source = PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye = commit;
+        const float tick = 1.0f / 30.0f;
+        tracker.Update(true, true, true, raw, raw, velocity, 0, tick, true, true, seed, true);
+        const auto step = tracker.Update(true, false, false, next, next, velocity,
+            dt, tick, true, true, {}, true);
+        const float advance = step.eyeOrigin.x - commit.x;
+        std::cout << "switch " << dt * 1000 << " ms, actual " << advance
+                  << ", expected " << velocity.x * dt << '\n';
+        if (!holdDt)
+        {
+            Expect(step.releaseTailEnded && !step.releaseTailActive, "unsafe frame kept the handoff");
+            ExpectNear(step.eyeOrigin.x, next.x, "unsafe frame did not return to the native view");
+            return;
+        }
+        ExpectNear(advance, velocity.x * dt, "long frame snapped to the native command");
+        Expect(step.releaseTailActive && step.releaseTailResidual < 7.34f, "invalid switch residual");
+        const auto hold = tracker.Update(true, false, false, next, next, velocity,
+            holdDt, tick, true, true, {}, true);
+        ExpectNear(hold.eyeOrigin.x - step.eyeOrigin.x, velocity.x * holdDt, "stalled after long frame");
+    };
+    longSwitch(Vector(-786.934f,-1291.456f,62), Vector(-780.663f,-1291.636f,62),
+        Vector(-773.331f,-1291.792f,62), Vector(219.950f,-4.669f,0), .035441f, .010102f);
+    longSwitch(Vector(-782.879f,-1292.665f,62), Vector(-776.550f,-1292.674f,62),
+        Vector(-769.216f,-1292.684f,62), Vector(219.999f,-.322f,0), .038314f, .008008f);
+    // Time bound and spatial bound fail independently.
+    longSwitch(Vector(-6,0,62), Vector(0,0,62), Vector(8,0,62), Vector(220,0,0), .072f, 0);
+    longSwitch(Vector(-6,0,62), Vector(0,0,62), Vector(12,0,62), Vector(220,0,0), .038f, 0);
+    std::cout << "PortalEyeContinuity tests passed, second interval " << bridged << " units\n";
     return 0;
 }

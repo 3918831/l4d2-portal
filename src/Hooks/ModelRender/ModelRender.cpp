@@ -2,6 +2,7 @@
 #include "../../Portal/L4D2_Portal.h"
 #include "../../Portal/PortalNearViewRenderPolicy.h"
 #include "../../Portal/PortalRenderFixRenderer.h"
+#include "../../Portal/PortalStaticGeometryProbe.h"
 #include "../../Hooks/BaseClient/BaseClient.h"
 #include "../Hooks.h"
 #include "../../Util/Logger/Logger.h"
@@ -108,6 +109,9 @@ void __fastcall ModelRender::DrawModelExecute::Detour(void* ecx, void* edx, cons
 
     // 2. 模型过滤
     const char* modelName = I::ModelInfo->GetModelName(pInfo.pModel);
+    if(G::G_L4D2Portal.m_nPortalRenderDepth==0)
+        PortalStaticGeometryProbe::ObserveModel(pInfo.pModel,modelName,pInfo.origin,pInfo.angles,
+            state.m_pStudioHdr,state.m_pModelToWorld,pCustomBoneToWorld);
     // 性能优化：先做简单的字符串首字母检查，再做 strcmp
     if (!modelName || modelName[0] != 'm') {
         Table.Original<FN>(Index)(ecx, edx, state, pInfo, pCustomBoneToWorld);
@@ -251,7 +255,8 @@ void __fastcall ModelRender::DrawModelExecute::Detour(void* ecx, void* edx, cons
                             pInfo.origin,
                             pInfo.angles,
                             entryPortal->currentScale,
-                            isBluePortal ? "Blue" : "Orange");
+                            isBluePortal ? "Blue" : "Orange",
+                            state.m_pStudioHdr);
                     const bool apertureParticipated =
                         proxyResult.applied || proxyResult.guardSuppressed;
                     const PortalNearViewRenderPolicy::FrameContext depthContext{
@@ -432,6 +437,9 @@ void __fastcall ModelRender::DrawModelExecute::Detour(void* ecx, void* edx, cons
 void __fastcall ModelRender::DrawModelExecute::Detour(void* ecx, void* edx, const DrawModelState_t& state, const ModelRenderInfo_t& pInfo, matrix3x4_t* pCustomBoneToWorld)
 {
     const char* modelName = I::ModelInfo->GetModelName(pInfo.pModel);
+    if(G::G_L4D2Portal.m_nPortalRenderDepth==0)
+        PortalStaticGeometryProbe::ObserveModel(pInfo.pModel,modelName,pInfo.origin,pInfo.angles,
+            state.m_pStudioHdr,state.m_pModelToWorld,pCustomBoneToWorld);
     // 性能优化：先做简单的字符串首字母检查，再做 strcmp
     if (!modelName || modelName[0] != 'm') {
         Table.Original<FN>(Index)(ecx, edx, state, pInfo, pCustomBoneToWorld);
@@ -533,6 +541,9 @@ void __fastcall ModelRender::DrawModelExecute::Detour(void* ecx, void* edx, cons
 {
     // ... 检查是否是传送门模型 ...
     const char* modelName = I::ModelInfo->GetModelName(pInfo.pModel);
+	if(G::G_L4D2Portal.m_nPortalRenderDepth==0)
+		PortalStaticGeometryProbe::ObserveModel(pInfo.pModel,modelName,pInfo.origin,pInfo.angles,
+			state.m_pStudioHdr,state.m_pModelToWorld,pCustomBoneToWorld);
     // 性能优化：先做简单的字符串首字母检查，再做 strcmp
     if (!modelName || modelName[0] != 'm') {
         Table.Original<FN>(Index)(ecx, edx, state, pInfo, pCustomBoneToWorld);

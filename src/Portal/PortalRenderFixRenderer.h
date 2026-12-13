@@ -27,5 +27,6 @@ namespace PortalRenderFixRenderer
         const Vector& portalOrigin,
         const QAngle& portalAngles,
         float portalScale,
-        const char* portalName);
+        const char* portalName,
+        const void* modelHeader);
 }

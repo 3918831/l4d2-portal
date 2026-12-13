@@ -2,6 +2,7 @@
 
 #include "PortalRenderFixGeometry.h"
 #include "PortalRenderFixMeshWriter.h"
+#include "PortalProductionSource.h"
 
 #include "../SDK/SDK.h"
 #include "../SDK/L4D2/Interfaces/MatRenderContext.h"
@@ -462,7 +463,8 @@ namespace
         const PortalRenderFixGeometry::Polygon& ndcPolygon,
         float eyeDepth,
         float zNear,
-        const MeshDrawDiagnostics& diagnostics)
+        const MeshDrawDiagnostics& diagnostics,
+        unsigned outlineCount)
     {
         static float lastBlueTime = -1000.0f;
         static float lastOrangeTime = -1000.0f;
@@ -497,7 +499,7 @@ namespace
             minX <= -0.999f || maxX >= 0.999f
             || minY <= -0.999f || maxY >= 0.999f;
         U::PortalFileLog::WriteFormat(
-            "[PortalRenderFix] applied=true portal=%s time=%.3f vertices=%zu eyeDepth=%.4f zNear=%.3f ndcBounds=(%.4f %.4f %.4f %.4f) ndcArea=%.4f touchesViewportEdge=%s extremeNearGuard=%s firstVertex=%d firstIndex=%u indexSize=%u firstIndexValue=%u lastIndexValue=%u proxyNdcZ=0.00001 mode=StencilProxyOnly.\n",
+            "[PortalRenderFix] applied=true portal=%s time=%.3f vertices=%zu eyeDepth=%.4f zNear=%.3f ndcBounds=(%.4f %.4f %.4f %.4f) ndcArea=%.4f touchesViewportEdge=%s extremeNearGuard=%s firstVertex=%d firstIndex=%u indexSize=%u firstIndexValue=%u lastIndexValue=%u proxyNdcZ=0.00001 mode=StencilProxyOnly outline=%u.\n",
             portalName ? portalName : "Unknown",
             currentTime,
             ndcPolygon.count,
@@ -516,7 +518,8 @@ namespace
             static_cast<unsigned int>(
                 diagnostics.indexWrite.firstIndexValue),
             static_cast<unsigned int>(
-                diagnostics.indexWrite.lastIndexValue));
+                diagnostics.indexWrite.lastIndexValue),
+            outlineCount);
     }
 
     void LogGuardSuppressed(
@@ -565,7 +568,8 @@ PortalRenderFixRenderer::DrawMainViewStencilProxy(
     const Vector& portalOrigin,
     const QAngle& portalAngles,
     float portalScale,
-    const char* portalName)
+    const char* portalName,
+    const void* modelHeader)
 {
     DrawResult result;
     if (!renderContext
@@ -592,6 +596,24 @@ PortalRenderFixRenderer::DrawMainViewStencilProxy(
         &input.portalUp);
     input.halfWidth = 32.0f * std::clamp(portalScale, 0.01f, 1.0f);
     input.halfHeight = 54.0f * std::clamp(portalScale, 0.01f, 1.0f);
+    // Only the fully opened contour is certified by the measured asset/pose.
+    // Opening animation keeps its existing proxy until Task 7 covers it.
+    if (portalScale >= 0.999f && portalName
+        && (!std::strcmp(portalName, "Blue") || !std::strcmp(portalName, "Orange"))
+        && PortalProductionSource::RenderOutline(
+            !std::strcmp(portalName, "Blue") ? 0u : 1u, modelHeader, input.outline))
+    {
+        const float scale = std::clamp(portalScale, 0.01f, 1.0f);
+        input.apertureScale *= scale;
+        input.halfWidth = input.halfHeight = 0.0f;
+        for (unsigned i = 0; i < input.outline.count; ++i)
+        {
+            input.halfWidth = std::max(input.halfWidth,
+                static_cast<float>(std::fabs(input.outline.vertices[i].left)) * scale);
+            input.halfHeight = std::max(input.halfHeight,
+                static_cast<float>(std::fabs(input.outline.vertices[i].up)) * scale);
+        }
+    }
     input.rejectCameraInsideFrontClip = GetExtremeNearGuardEnabled();
     result.eyeDepth =
         (view.origin - portalOrigin).Dot(input.portalForward);
@@ -637,6 +659,7 @@ PortalRenderFixRenderer::DrawMainViewStencilProxy(
         ndcPolygon,
         result.eyeDepth,
         view.zNear,
-        diagnostics);
+        diagnostics,
+        input.outline.count);
     return result;
 }

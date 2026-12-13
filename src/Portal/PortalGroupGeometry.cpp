@@ -22,11 +22,20 @@ M Rotation(V angles)
     return {{{cp*cy,sr*sp*cy-cr*sy,cr*sp*cy+sr*sy},{cp*sy,sr*sp*sy+cr*cy,cr*sp*sy-sr*cy},{-sp,sr*cp,cr*cp}}};
 }
 V Frame::Point(V p)const{return Add(Apply(Rotation(angles),p),center);}
+static V Angles(const M& m)
+{
+    const double xy=std::hypot(m.row[0].x,m.row[1].x);
+    return Scale({std::atan2(-m.row[2].x,xy),xy>1e-6?std::atan2(m.row[1].x,m.row[0].x):std::atan2(-m.row[0].y,m.row[1].y),xy>1e-6?std::atan2(m.row[2].y,m.row[2].z):0},180/pi);
+}
 Pose Link(const Frame& entry,const Frame& exit)
 {
     Pose p;M flip{{{-1,0,0},{0,-1,0},{0,0,1}}};p.rotation=Mul(Mul(Rotation(entry.angles),flip),Transpose(Rotation(exit.angles)));
-    p.origin=Add(entry.center,Scale(Apply(p.rotation,exit.center),-1));auto& m=p.rotation;double xy=std::hypot(m.row[0].x,m.row[1].x);
-    p.angles=Scale({std::atan2(-m.row[2].x,xy),xy>1e-6?std::atan2(m.row[1].x,m.row[0].x):std::atan2(-m.row[0].y,m.row[1].y),xy>1e-6?std::atan2(m.row[2].y,m.row[2].z):0},180/pi);return p;
+    p.origin=Add(entry.center,Scale(Apply(p.rotation,exit.center),-1));p.angles=Angles(p.rotation);return p;
+}
+Pose Compose(const Pose& outer,const Pose& inner)
+{
+    Pose p;p.rotation=Mul(outer.rotation,inner.rotation);p.origin=Add(outer.origin,Apply(outer.rotation,inner.origin));
+    p.angles=Angles(p.rotation);return p;
 }
 bool Contains(const Piece& p,V v){for(const auto& x:p.planes)if(Dot(x.normal,v)>x.distance+eps)return false;return true;}
 static bool Bounded(const Piece& p)
@@ -54,8 +63,12 @@ Result Make(Piece& p)
     {
         const auto &a=p.planes[i],&b=p.planes[j],&c=p.planes[k];auto bc=Cross(b.normal,c.normal);double det=Dot(a.normal,bc);if(std::fabs(det)<1e-12)continue;
         V v=Scale(Add(Add(Scale(bc,a.distance),Scale(Cross(c.normal,a.normal),b.distance)),Scale(Cross(a.normal,b.normal),c.distance)),1/det);
-        if(!Finite(v))return Result::Unavailable;
         if(!Contains(p,v))continue;
+        // Nearly parallel, non-adjacent planes may intersect far OUTSIDE an
+        // otherwise small bounded polyhedron. Only retained vertices consume
+        // the coordinate budget; do not reject a measured 24-edge contour for
+        // an irrelevant exterior intersection. Interior/nonfinite stays closed.
+        if(!Finite(v))return Result::Unavailable;
         bool duplicate=false;for(V old:p.points)if(Max(Add(v,Scale(old,-1)))<=eps){duplicate=true;break;}
         if(!duplicate){p.points.push_back(v);if(p.points.size()>256)return Result::Unavailable;}
     }

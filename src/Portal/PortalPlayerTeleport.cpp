@@ -317,7 +317,8 @@ bool PortalPlayerTeleport::Commit(
     const Vector& velocity,
     const matrix3x4_t& entryToExit,
     std::uint32_t traversalEpoch,
-    int commandNumber)
+    int commandNumber,
+    Snapshot snapshot)
 {
     if (!PortalPhysicsMode::ShouldCommitTeleport())
     {
@@ -343,8 +344,20 @@ bool PortalPlayerTeleport::Commit(
 
     using FnTeleport = void(__thiscall*)(void*, const Vector*, const QAngle*, const Vector*);
     const FnTeleport teleport = reinterpret_cast<FnTeleport>(vtable[kServerTeleportVTableIndex]);
-    if (PortalTransitionDecision::GetPortalTransactionDiagnosticsEnabled())
+    const auto record=[&](const char* stage)
     {
+        if(!PortalTransitionDecision::GetPortalTransactionDiagnosticsEnabled())return;
+        // Trial movement already records position, velocity and yaw. Retain
+        // the independent tools sample without a first-use datamap search.
+        if(snapshot==Snapshot::ToolsOnly)
+        {
+            Vector pos(0,0,0);
+            QAngle view;
+            const bool valid=I::CServerTools&&I::CServerTools->GetPlayerPosition(pos,view,clientPlayer);
+            U::LogInfo("[PortalServerTeleportTxn] epoch=%u cmd=%d stage=%s snapshot=tools-only toolsPositionValid=%s toolsOrigin=(%.3f %.3f %.3f) toolsAngles=(%.3f %.3f %.3f).\n",
+                traversalEpoch,commandNumber,stage,BoolText(valid),pos.x,pos.y,pos.z,view.x,view.y,view.z);
+            return;
+        }
         matrix3x4_t exitToEntry;
         Vector expectedEntryOrigin;
         Vector expectedEntryVelocity;
@@ -357,7 +370,7 @@ bool PortalPlayerTeleport::Commit(
         }
 
         LogServerTeleportSnapshot(
-            "pre",
+            stage,
             traversalEpoch,
             commandNumber,
             serverPlayer,
@@ -367,35 +380,10 @@ bool PortalPlayerTeleport::Commit(
             velocity,
             expectedEntryOrigin,
             expectedEntryVelocity);
-    }
-
+    };
+    record("pre");
     teleport(serverPlayer, &origin, &angles, &velocity);
     PortalFallWrite::Arm(serverPlayer, traversalEpoch, commandNumber);
-
-    if (PortalTransitionDecision::GetPortalTransactionDiagnosticsEnabled())
-    {
-        matrix3x4_t exitToEntry;
-        Vector expectedEntryOrigin;
-        Vector expectedEntryVelocity;
-        if (U::Math.MatrixInverse(entryToExit, exitToEntry))
-        {
-            expectedEntryOrigin =
-                PortalTransform::TransformPoint(exitToEntry, origin);
-            expectedEntryVelocity =
-                PortalTransform::TransformVector(exitToEntry, velocity);
-        }
-
-        LogServerTeleportSnapshot(
-            "post",
-            traversalEpoch,
-            commandNumber,
-            serverPlayer,
-            reinterpret_cast<void*>(teleport),
-            CaptureServerTeleportSnapshot(serverPlayer, clientPlayer),
-            origin,
-            velocity,
-            expectedEntryOrigin,
-            expectedEntryVelocity);
-    }
+    record("post");
     return true;
 }

@@ -2,7 +2,7 @@
 
 日期：2026-12-06（Asia/Hong_Kong）。依据：用户要求先提交/推送官方机制分支，说明分支状态，再创建新分支准备按新计划实施。
 
-**当前分支为 `codex/portal-source-guided-rebuild`，从已推送的检查点 `c10f9a0d06b708b3bedb359b0253d3dc01774b4a` 建立。任务 0 已完成；下一步是[新计划](../../superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md)任务 1，SDK 修正和产品接入尚未开始。**
+**当前分支为 `codex/portal-source-guided-rebuild`，从已推送的检查点 `c10f9a0d06b708b3bedb359b0253d3dc01774b4a` 建立。任务 0 保全已完成；后续执行已完成[新计划](../../superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md)任务 1—3 与 4a 离线几何；2026-12-07 增加[4b 资源核心、定向采集分析和实采重放](source-guided-preparation-analysis.zh-CN.md)。当前进度见[实现合同](source-guided-contracts.zh-CN.md)，SDK 修正见[审计](sdk-audit.zh-CN.md)；完整局部环境和实际产品接入尚未完成。下文保留建分支时的基线。**
 
 ## 分支与工作区身份
 

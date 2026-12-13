@@ -2,9 +2,9 @@
 
 This file provides guidance to Codex (Codex.ai/code) when working with code in this repository.
 
-## Project-wide source-guided policy (2026-12-06)
+## Project-wide source-guided policy (updated 2026-12-13)
 
-This section governs Portal work together with the research policy below. Read the [current implementation plan](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md) and the unchanged behavioral [scope](docs/superpowers/specs/2026-10-10-portal-official-mechanism-scope.zh-CN.md) before continuing. R01–R12 remain required; O01–O03 remain non-blocking. The [original plan](docs/superpowers/plans/2026-10-10-portal-official-mechanism-rebuild.zh-CN.md) is retained as execution history, not the current task queue.
+Read the [current plan](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5) and the unchanged [scope](docs/superpowers/specs/2026-10-10-portal-official-mechanism-scope.zh-CN.md) when working on Portal. R01 through R12 remain required and O01 through O03 remain optional. The [original plan](docs/superpowers/plans/2026-10-10-portal-official-mechanism-rebuild.zh-CN.md) is history.
 
 ### Source-first investigation
 
@@ -23,19 +23,28 @@ This section governs Portal work together with the research policy below. Read t
 - The assessed reference snapshot is `c6e36f88f0ce10ee115451060d56d3efe0b46c82`; record any later change and its impact. Provenance, missing `src/lib` payload, absent VPhysics/IVP backend implementations and Portal/L4D interface differences are documented in the [source assessment](docs/research/portal-official-rebuild/2026-12-06-l4d2-source-assessment.zh-CN.md). Do not describe it as Valve-certified, retail-identical or build-verified.
 - Source availability does not pass runtime gates. Keep C04 player proxy, filtering, contact refresh and lifecycle independent; successful custom-model creation/destruction is not C04 evidence. Preserve ordinary prediction correction and the verified signed-fall/eye-continuity assets.
 
-### Paused queue and next branch
+### Task 5 working agreement (2026-12-13)
+
+- Work inline on `codex/portal-source-guided-rebuild` for one local survivor on a single-player listen server. Use [Task 5 in the main plan](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5) as the sole queue and [the design decisions](docs/research/portal-official-rebuild/source-guided-contracts.zh-CN.md#task5-design) for ownership. User directions on scope, iteration, testing and record keeping take priority over suggested skill workflows. Keep ordinary L4D2 movement, prediction correction and the original BSP intact.
+- Start with the smallest playable case and a falsifiable prediction. Use an existing verified interface where possible, build Debug x86 and check only what could invalidate this experiment. When a live result can change the next decision, offer a short, reversible game test promptly. Do not wait for the full matrix, a second movement implementation, packet-by-packet reconstruction or exhaustive fault injection.
+- The first question is whether the current player's actual query can distinguish a clear exit from a blocked one before the result is consumed. Capture one relevant action with bounded diagnostics. A returned opaque filter cannot answer this. Do not replay it, infer a decision for an unseen member or treat missing data as clear. If the trial cannot discriminate, change the observation point or the design before requesting another run.
+- Keep inactive players and ordinary movement on their original path. On missing evidence during a trial, keep the original result and identify the first missing input. Separate an observed result, a movement change and final acceptance. C04, exit obstruction and a single crossing commit remain acceptance requirements. Unrelated uncertainties do not block an independent experiment.
+- Record the build, scenario, outcome and next decision once. Keep a useful failure sample. No routine evidence bundles, full-history rehashing, repeated finalizers, new reports for every small change or progress logs in this file. Add a focused regression for a real failure when it helps. Expand coverage after a working path exists.
+- The [old query plan](docs/superpowers/plans/2026-12-11-portal-task5-query-entry.zh-CN.md), lab reports and local `.superpowers/sdd` continuation notes are historical. Their next steps, skill mandates, checklists and deployment restrictions describe those runs. Never rerun a sealed finalizer. Preserve original evidence and the old branch checkpoints. Do not resume a paused goal, deploy, launch, commit or push just because an old note says to.
+
+### Preserved baselines
 
 - As agreed on 2026-12-06, pause the old pending game-capture/verification queue, including C02 preparation diagnostics and outstanding C03/C04 capture instructions. Preserve all existing logs, REA evidence, probes, tests, failures and gate statuses. Historical documents saying “next capture” or “next step” do not override this pause.
-- Resume only the relevant checks after source mapping, SDK audit and evidence reassessment identify an unresolved dependency and a concrete candidate with expected observations. This pause does not block useful source research, offline replay or SDK validation. It does not erase the C02 preparation failure or permit bypassing poisoned/restart safeguards if that construction path is reused.
-- The initial documentation-only round made no source changes. The user subsequently authorized the official-mechanism checkpoint and new branch. `codex/portal-official-mechanism` is preserved and pushed at `c10f9a0d06b708b3bedb359b0253d3dc01774b4a`; the active development branch is now `codex/portal-source-guided-rebuild` in the same checkout. Task 0 is complete; read the [baseline record](docs/research/portal-official-rebuild/source-guided-baseline.zh-CN.md) and continue with Task 1, then the SDK prerequisite. Preserve both older branch pointers and all necessary local evidence; Git does not contain ignored references, raw game logs or candidate binaries. Do not clean, reset, blanket-stage or silently omit evidence. Checkpoint verification does not resume game capture or authorize deployment.
+- The existing [Task 4 results](docs/research/portal-official-rebuild/task4-static-query-progress.zh-CN.md), [Task 5 capture](docs/research/portal-official-rebuild/task5-participant-capture-analysis.zh-CN.md), [filter finding](docs/research/portal-official-rebuild/task5-movement-filter-progress.zh-CN.md) and [command study](docs/research/portal-official-rebuild/task5-movement-command-progress.zh-CN.md) are available when relevant. Do not request the same broad captures. Preserve poisoned-owner and restart handling.
+- The active checkout is `codex/portal-source-guided-rebuild`. Preserve `codex/portal-official-mechanism` at `c10f9a0d06b708b3bedb359b0253d3dc01774b4a` and `codex/bsp-portal-traversal`. Tasks 0–3 are complete for their scoped dependencies. The remaining Task 4 consumer check belongs with Task 5.
 
 ## Project-wide research policy (2026-10-24)
 
-The 2026-12-06 source-guided policy above updates the investigation order, task queue and branch starting point; the following tooling and evidence requirements remain in force.
+Follow the working agreement above for scheduling and the rules below for tooling.
 
 - For L4D2 shipped-binary, ABI, vtable, call-chain or layout questions that require reverse engineering, use the installed **REA** tools and the `reverse-engineer-anything` skill. Reuse existing verified evidence and supported REA entry points. Do not write a new disassembler, binary parser, custom analysis service or replacement REA tooling for these tasks. If a required REA capability is unavailable, report the concrete blocker and use supported recovery; do not silently replace it with custom analysis code.
 - This policy concerns reverse-engineering tooling. Implementing the mod, bounded native validation probes, log analysis and regression tests remains part of the approved development work. Such tests must consume verified interfaces, not guess native signatures.
-- Preserve the official-mechanism baseline on `codex/portal-official-mechanism`, `codex/bsp-portal-traversal` and existing uncommitted assets; use the new-branch procedure above for the next source changes. Original BSP mutation is not an implementation dependency of the official path.
+- Preserve existing uncommitted work. Continue on the active development branch. The new path must leave the original BSP unchanged.
 - Distinguish offline evidence, game read-only observation, and actual movement replacement. Keep C04 player-proxy/filter/lifecycle validation independent; balanced custom-model create/destroy calls do not close C04.
 - Game test instructions must be explicit, separated into start/actions/stop, with every console command ending in `;`. Request testing only after the candidate and expected observations are concrete.
 

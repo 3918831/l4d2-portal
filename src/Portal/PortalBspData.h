@@ -3,6 +3,7 @@
 #include "PortalBspBrushAccess.h"
 #include "PortalBspQuery.h"
 #include "PortalBspTypes.h"
+#include "PortalMemoryReader.h"
 
 #include <array>
 #include <cstddef>
@@ -13,14 +14,6 @@
 namespace PortalBsp
 {
     inline constexpr std::size_t kCollisionModelRequiredBytes = 40u;
-
-    class IMemoryReader
-    {
-    public:
-        virtual ~IMemoryReader() = default;
-        virtual bool Read(std::uintptr_t address, void* destination, std::size_t size) const = 0;
-        virtual bool IsReadableRange(std::uintptr_t address, std::size_t size) const = 0;
-    };
 
     struct TableSnapshot
     {

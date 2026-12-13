@@ -1,12 +1,20 @@
 # L4D2 Internal Base 项目文档
 
-## Portal 重构：当前方向与源码使用原则（2026-12-06）
+## Portal 重构与源码使用原则
 
-**分支状态：** 当前开发分支为 `codex/portal-source-guided-rebuild`，已从推送完成的 `codex/portal-official-mechanism` 检查点 `c10f9a0` 建立；[基线与任务 0 完成记录](docs/research/portal-official-rebuild/source-guided-baseline.zh-CN.md)已准备。旧分支保存为[官方机制研究与诊断阶段检查点](docs/research/portal-official-rebuild/2026-12-06-branch-checkpoint.zh-CN.md)。官方新穿越路径尚未完成，C02 原生准备失败与 C04 玩家代理门槛仍未闭合；旧游戏采集继续暂停，下一步从新计划任务 1 的源码/证据映射开始。
+**2026-12-13 起，Task 5 采用单人本地快速试验。** 以一名本地幸存者、一对门、一个能改变实现选择的问题开始。先做可关闭的小改动，检查本次依赖并构建，能用实机区分假设时就请测试者短测。先跑通主流程，再扩展姿态、实体种类和低频异常。保留普通运动、预测纠正、原 BSP 和全部首版验收目标。
+
+当前进度与下一步统一看[总计划 Task 5](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5)。[架构决定](docs/research/portal-official-rebuild/source-guided-contracts.zh-CN.md#task5-design)说明原生运动与门环境各自负责什么。[旧查询子计划](docs/superpowers/plans/2026-12-11-portal-task5-query-entry.zh-CN.md)仅供查证。每轮只记录构建、场景、结果和下一步，不再把实验过程复制到工程首页和代理指令。
+
+**当前节点为 Task 5D 同室墙门复测结束，下一步是 5E-1 动态阻挡。** 单人本地 `ssv1` 的站立步行试验已经接入真实运动。已验证浅进入、停留、退回、连续穿越和同室木箱阻挡。试验需显式开启，仍有场景和方向限制。空出口可通行、整条通道被占用时否决穿越，后续要按宿主实际接触规则细分。见[复测结果与暂留问题](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5-latest)。
+
+[Task 4 静态几何与共享校准](docs/research/portal-official-rebuild/task4-shared-render-ab-analysis.zh-CN.md)已有实测依据。静态结果在实际移动中的完整使用、玩家物理反馈及不同朝向组合仍待验收。[历史原生准备故障](docs/research/portal-official-rebuild/source-guided-preparation-analysis.zh-CN.md)在定向复测中未复现，旧采集队列维持暂停。
+
+**分支状态**　`codex/portal-source-guided-rebuild` 从[官方机制研究检查点](docs/research/portal-official-rebuild/2026-12-06-branch-checkpoint.zh-CN.md) `c10f9a0` 建立，任务 0–3 已完成。`codex/portal-official-mechanism` 和 `codex/bsp-portal-traversal` 保留为历史基线。分支起点和工作区范围见[基线记录](docs/research/portal-official-rebuild/source-guided-baseline.zh-CN.md)。
 
 首版目标继续遵循[范围与验收约定](docs/superpowers/specs/2026-10-10-portal-official-mechanism-scope.zh-CN.md)：保留 L4D2 普通运动，在原 BSP 不变的条件下实现本地玩家的官方式穿越、两端静态/动态阻挡、身体与武器呈现及完整生命周期。R01—R12 不缩减，HDR、手电和投掷物仍是非阻塞观察项。
 
-**当前执行入口：[源码指导的 Portal 重构实施计划](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md)。** [原实施计划](docs/superpowers/plans/2026-10-10-portal-official-mechanism-rebuild.zh-CN.md)保留目标、阶段定义和执行历史，旧的待采集、重复验证与准备诊断队列暂停。暂停不代表问题解决或门槛通过；原始日志、REA 证据、探针、失败记录和连续性成果全部保留。本轮只更新文档，下次源码改动另起分支。
+**当前执行入口：[源码指导的 Portal 重构实施计划](docs/superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md)。** [原实施计划](docs/superpowers/plans/2026-10-10-portal-official-mechanism-rebuild.zh-CN.md)保留目标、阶段定义和执行历史，旧的待采集、重复验证与准备诊断队列暂停。暂停不代表问题解决或门槛通过；原始日志、REA 证据、探针、失败记录和连续性成果全部保留。当前源码修改在上述新分支进行；进度与验收范围见[实现合同](docs/research/portal-official-rebuild/source-guided-contracts.zh-CN.md)及[SDK 审计](docs/research/portal-official-rebuild/sdk-audit.zh-CN.md)。
 
 ### 两份参考源码如何使用
 
@@ -28,7 +36,7 @@ SDK 审计与必要修正是新实现的前置任务。先列 Portal 路径实�
 
 本次固定新参考提交为 `c6e36f88f0ce10ee115451060d56d3efe0b46c82`，来自 [dreadcraftteam/left4dead2_src](https://github.com/dreadcraftteam/left4dead2_src)。它是高价值实现快照，尚不能认证为 Valve 官方发布、当前零售版精确源码或完整可构建工程。`src/lib` 子模块未初始化，VPhysics/IVP 后端实现缺失，部分 Portal 接口与 L4D 宿主存在代际差异；缺失部分需明确边界，不能猜补。详见[源码核实报告](docs/research/portal-official-rebuild/2026-12-06-l4d2-source-assessment.zh-CN.md)。
 
-`codex/portal-official-mechanism` 及 `codex/bsp-portal-traversal` 的旧分支指针保持不变。官方机制检查点已推送，新分支已在当前工作区创建并切换；参考目录、原始游戏日志和本地候选二进制均保留。任务 0 已完成，SDK 修正仍是后续实现的前置任务，详见基线记录与新计划。
+**本地资料范围**　源码指导阶段的新增原始实验记录保留在本机 `docs/research/portal-official-rebuild/evidence/` 下。历史研究文档中指向 `source-guided-*`、`task4-*`、`task5-*` 证据目录的链接依赖本地归档。仓库保留源码、测试夹具、分析工具和研究结论。参考树、游戏原始日志、候选二进制及独立游戏自动化会话的文件均不随本次阶段版本发布。
 
 ## 项目概述
 

@@ -70,6 +70,7 @@ void __fastcall EngineRay(void* self,void*,const void* ray,Word mask,void* filte
     reinterpret_cast<void(__thiscall*)(void*,const void*,Word,void*,void*)>(g_original[0])(self,ray,mask,filter,trace);
     scope.Trace(trace,ray);
     if(g_queryState.ShouldCompare()) scope.Compare(ray,trace,self);
+    scope.EntryResult(trace);
 }
 void __fastcall ServerProcess(void* self,void*,void* player,CMoveData* move)
 {
@@ -85,6 +86,7 @@ void __fastcall EngineListRay(void* self,void*,const void* ray,void* list,Word m
     reinterpret_cast<void(__thiscall*)(void*,const void*,void*,Word,void*,void*)>(g_original[2])(self,ray,list,mask,filter,trace);
     scope.Trace(trace,ray);
     if(g_queryState.ShouldCompare()) scope.Compare(ray,trace,self);
+    scope.EntryResult(trace);
 }
 bool Install()
 {
@@ -182,7 +184,7 @@ void Stop(const char* reason)
 }
 }
 
-Scope::Scope(Domain domain,Kind kind,void* actor,void* caller,const CUserCmd* command,void* participant,CMoveData* move):guard_(g_context)
+Scope::Scope(Domain domain,Kind kind,void* actor,void* caller,const CUserCmd* command,void* participant,CMoveData* move):participant_(domain,kind,actor,caller,command,participant,move),guard_(g_context)
 {
     if(g_queryState.shadow) return;
     const Word token=g_epoch.load(std::memory_order_acquire);
@@ -222,11 +224,12 @@ Scope::~Scope()
 }
 void Scope::Read(unsigned index,const void* source,unsigned bytes,unsigned bit)
 {
+    participant_.Read(index,source,bytes,bit);
     if(context_.id && bit<32 && index<80 && bytes<=sizeof(event_.data)-index*4
         && ReadMemory(source,event_.data+index,bytes)) event_.valid|=1u<<bit;
 }
-void Scope::Value(unsigned index,Word value) { if(context_.id && index<80) event_.data[index]=value; }
-void Scope::Result(Word value) { if(context_.id) event_.result=value; }
+void Scope::Value(unsigned index,Word value) { participant_.Value(index,value);if(context_.id && index<80) event_.data[index]=value; }
+void Scope::Result(Word value) { participant_.Result(value);if(context_.id) event_.result=value; }
 void Scope::GroundHandle(unsigned index,unsigned bit)
 {
     if(!context_.id) return;
@@ -251,11 +254,13 @@ void Scope::MoveSnapshot(unsigned offset,unsigned bit)
 }
 void Scope::Ray(const void* ray,Word mask,const void* filter)
 {
+    participant_.Ray(ray,mask,filter);
     Read(0,ray,80,0); Value(20,mask); Value(21,Address(filter));
     if(context_.id && event_.data[16]) Read(52,reinterpret_cast<void*>(event_.data[16]),48,4);
 }
 void Scope::Trace(const void* trace,const void* originalRay)
 {
+    participant_.Trace(trace,originalRay);
     Read(29,trace,84,3);
     if(context_.id && originalRay)
     {
@@ -271,7 +276,12 @@ void Scope::Compare(const void* ray,const void* trace,void* engine)
     PortalGroupProbe::Observe(event_,ray,trace,engine);
 }
 bool Busy() { return g_epoch.load()!=0 || g_pending.load() || PortalQueryComparison::Busy() || PortalGroupProbe::Busy(); }
-bool ConsumersActive() { return g_epoch.load(std::memory_order_acquire)!=0 && g_consumers.load(std::memory_order_acquire); }
+bool ConsumersActive() { return PortalParticipantProbe::Active() || (g_epoch.load(std::memory_order_acquire)!=0 && g_consumers.load(std::memory_order_acquire)); }
+bool PrepareParticipant(void*& original,void*& serverEngine,void*& clientEngine)
+{
+    if(Busy()||PortalPhysicsProbe::Busy()||BspActive()||!Install()||!PortalConsumerProbe::Prepare())return false;
+    original=g_original[0];serverEngine=reinterpret_cast<void*>(g_traceServer);clientEngine=I::EngineTrace;return true;
+}
 void Command(const char* action,bool compare,int groupSide,bool consumers)
 {
     if(!std::strcmp(action,"stop")) { Stop("console"); return; }
@@ -283,7 +293,7 @@ void Command(const char* action,bool compare,int groupSide,bool consumers)
         U::LogInfo("[PortalMovementProbe] schema=%u consumers=%u active=%u installed=%u pending=%u events=%u dropped=%u contention=%u usage=portal_movement_probe <start|stop|status>.\n",
             g_capture.consumers?3u:2u,g_capture.consumers,g_epoch.load()!=0,g_installed,g_pending.load(),g_capture.count,g_capture.dropped,g_contention.load()); return;
     }
-    if(Busy() || PortalPhysicsProbe::Busy()) { U::LogWarning("[PortalMovementProbe] refused: stop/save the active C03 or C04 capture first.\n"); return; }
+    if(Busy() || PortalPhysicsProbe::Busy() || PortalParticipantProbe::Busy()) { U::LogWarning("[PortalMovementProbe] refused: stop/save the active probe first.\n"); return; }
     if(BspActive()) { U::LogWarning("[PortalMovementProbe] refused: run portal_bsp_phase1 0 before capture.\n"); return; }
     Word client=0,server=0;
     if(!Resolve(client,server) || !I::GameMovement || !I::ServerGameMovement)

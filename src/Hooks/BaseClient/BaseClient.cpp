@@ -1,5 +1,6 @@
 ﻿#include <memory>
 #include "../../Portal/PortalMovementProbe.h"
+#include "../../Portal/PortalParticipantProbe.h"
 #include "../../Portal/PortalStaticGeometryProbe.h"
 #include "../../Portal/PortalProductionSource.h"
 #include <intrin.h>
@@ -170,6 +171,10 @@ void __fastcall BaseClient::RenderView::Detour(void* ecx, void* edx, CViewSetup&
 	const bool isMainView =
 		!g_bIsRenderingPortalTexture
 		&& G::G_L4D2Portal.m_nPortalRenderDepth == 0;
+	const float originalNear = setup.zNear;
+	const float trialNear = isMainView ? PortalParticipantProbe::MainViewNearClip(setup) : originalNear;
+	if (trialNear < originalNear)
+		setup.zNear = trialNear;
 	G::G_L4D2Portal.m_PortalTransition.LogRenderEnvironmentSnapshot(
 		"main-render", setup, isMainView);
 	G::G_L4D2Portal.m_PortalTransition.LogVisualPlaneProbe(setup);
@@ -194,6 +199,8 @@ void __fastcall BaseClient::RenderView::Detour(void* ecx, void* edx, CViewSetup&
 
 	// 调用原始函数。当它内部渲染到传送门时，会触发 DrawModelExecute
 	Func.Original<FN>()(ecx, edx, setup, hudViewSetup, nClearFlags, whatToDraw);
+	if (trialNear < originalNear)
+		setup.zNear = originalNear;
 
 	if (traceViewmodelState)
 	{

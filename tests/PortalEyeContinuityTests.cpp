@@ -1213,11 +1213,156 @@ int main()
     checkEntryFrame(-4.890f, 2.003f, 217.064f, .003840f);
     checkEntryFrame(-4.342f, 2.392f, 219.404f, .003333f);
     checkEntryFrame(-.820f, 5.581f, 219.749f, .000815f);
+    // 5E-11, backwards through orange (3162, 3313). Express depth in
+    // the blue display plane's normal, with the eye still in the other room.
+    checkEntryFrame(-6.551f, .302f, 219.999f, .003333f);
+    checkEntryFrame(-6.639f, .301f, 219.999f, .003333f);
 
+    // ssv1 2327 and 2410. Work in the exit's normal/tangent coordinates.
+    // The raw eye holds for a tick, advances by ~20 and holds again.
+    const auto fastWall = [](Vector before, Vector raw, Vector next, Vector velocity,
+        int advanceFrame, float secondDt)
+    {
+        const float tick = 1.f / 30, dt = .001333f;
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.transactionId = seed.pendingTransactionId = 19;
+        seed.source = PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye = before;
+        seed.velocity = velocity;
+        seed.renderTime = dt;
+        seed.enabled = seed.candidate = PortalEyeContinuity::CanCarryWallEye(
+            -before.x, before + velocity * dt - raw, velocity, tick);
+        Expect(seed.candidate, "lost previous wall frame at 600 u/s");
+        Vector last = before;
+        for (int frame = 0; frame < 47; ++frame)
+        {
+            if (frame == advanceFrame)
+                velocity.z -= 800.f * tick;
+            const Vector sample = frame < advanceFrame ? raw : next;
+            const float elapsed = frame == 1 ? secondDt : dt;
+            const auto eye = tracker.Update(true, !frame, !frame, sample, sample, velocity,
+                elapsed, tick, true, true, seed, true);
+            ExpectNear(eye.eyeOrigin.x - last.x, velocity.x * elapsed,
+                "fast exit snapped, reversed or stopped across the native update");
+            last = eye.eyeOrigin;
+        }
+    };
+    fastWall(Vector(-.707f, 1.706f, -27.469f), Vector(18.443f, 2.777f, -23.993f),
+        Vector(38.415f, 3.838f, -21.444f), Vector(599.155f, 31.838f, 89.8f), 23, .002999f);
+    fastWall(Vector(-11.720f, -7.315f, -31.903f), Vector(7.842f, -7.559f, -27.431f),
+        Vector(27.841f, -7.796f, -23.993f), Vector(599.958f, -7.116f, 116.467f), 22, .005356f);
+    const Vector fast(600, 0, 0);
+    Expect(PortalEyeContinuity::CanCarryWallEye(18, Vector(-19, 0, 0), fast, 1.f / 30)
+        && !PortalEyeContinuity::CanCarryWallEye(1, Vector(19, 0, 0), fast, 1.f / 30)
+        && !PortalEyeContinuity::CanCarryWallEye(1, Vector(-1, 19, 0), fast, 1.f / 30)
+        && !PortalEyeContinuity::CanCarryWallEye(1, Vector(-21, 0, 0), fast, 1.f / 30),
+        "one tick of lag must not permit forward, lateral or stale seeds");
+    Expect(PortalEyeContinuity::CanCarryWallEye(108, Vector(-106, 0, 0), Vector(3500,0,0), 1.f/30)
+        && !PortalEyeContinuity::CanCarryWallEye(108, Vector(-119, 0, 0), Vector(3500,0,0), 1.f/30),
+        "the extreme wall eye must stay within a single native step");
+    // The mapped entry eye starts behind the wall, at the aperture centre.
+    // Keep it there vertically until the viewpoint has moved through.
+    {
+        const float tick=1.f/30, dt=tick/8;
+        const Vector physical(17.28125f,0,26.5f), v(560,0,0);
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.transactionId=seed.pendingTransactionId=8001;
+        seed.source=PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye=Vector(-27.44f,0,0);
+        seed.velocity=v;seed.renderTime=dt;
+        seed.enabled=seed.candidate=PortalEyeContinuity::CanCarryFloorToWallEye(
+            27.44f,seed.eye+v*dt-physical,v,tick);
+        Expect(seed.candidate&&!PortalEyeContinuity::CanCarryFloorToWallEye(
+            27.44f,Vector(-42,0,0),v,tick),"turn requires an upright wall eye");
+        auto result=tracker.Update(true,true,true,physical,physical,v,dt,tick,true,true,seed,true,false,true);
+        Expect(result.restartSeedApplied&&result.eyeOrigin.x<0,"turn lost the entry view");
+        for(int i=1;i<=12;++i)
+        {
+            const auto raw=i<8?physical:physical+v*tick;
+            result=tracker.Update(true,false,false,raw,raw,v,dt,tick,true,true,{},true,false,true);
+            Expect(std::fabs(result.eyeOrigin.z)<.01f,"turn raised the eye behind the wall");
+        }
+        Expect(result.eyeOrigin.x>0&&result.eyeOrigin.x<5,"turn missed the wall switch");
+    }
+    // ssv1 drop 1114. The engine eye held for six frames, then advanced
+    // 18.222 units at 9201 and held again until 9210.
+    {
+        const float tick=1.f/30;
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.transactionId=seed.pendingTransactionId=1114;
+        seed.source=PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye=Vector(191.969f,322,167.104f);
+        seed.velocity=Vector(0,0,-533.333f);
+        seed.renderTime=.003333f;
+        const Vector raw(191.969f,322,150.160f);
+        seed.enabled=seed.candidate=PortalEyeContinuity::CanCarryDropEye(
+            39.635f,seed.eye+seed.velocity*seed.renderTime-raw,seed.velocity,tick);
+        Expect(seed.candidate&&!PortalEyeContinuity::CanCarryDropEye(39,Vector(0,0,27),seed.velocity,tick)
+            &&!PortalEyeContinuity::CanCarryDropEye(39,Vector(4,0,10),seed.velocity,tick),
+            "drop history must be close to both the axis and the simulated step");
+        auto previous=tracker.Update(true,true,true,raw,raw,seed.velocity,seed.renderTime,tick,true,true,seed,true,true);
+        Expect(previous.restartSeedApplied,"drop did not carry the prior rendered eye");
+        for(int i=1;i<=15;++i)
+        {
+            const float dt=i==1?.011145f:i==8?.008367f:.003333f;
+            const Vector baseline(191.969f,322,i<7?150.160f:131.938f);
+            const Vector v(0,0,i<7?-533.333f:-560.f);
+            auto next=tracker.Update(true,false,false,baseline,baseline,v,dt,tick,true,true,{},true,true);
+            const float distance=previous.eyeOrigin.z-next.eyeOrigin.z;
+            Expect(distance>-.5f*dt*v.z&&distance<-1.5f*dt*v.z,"drop eye stalled or skipped at tick boundary");
+            previous=next;
+        }
+    }
+    // 2852: land on commit, jump again at 18716. The native physical eye
+    // rose while the engine's corrected view moved down by 17.57 units.
+    {
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.transactionId = seed.pendingTransactionId = 2852;
+        seed.enabled = seed.candidate = true;
+        seed.source = PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye = Vector(-779.178f,-1403.450f,-57.713f);
+        const float tick = 1.f/30;
+        const Vector velocity(599.813f,14.959f,223.133f);
+        const Vector prior(-779.763f,-1403.440f,-57.713f);
+        tracker.Update(true,true,true,prior,prior,velocity,0,tick,true,true,seed,true);
+        const Vector raw(-759.770f,-1402.941f,-50.071f);
+        const auto jump = tracker.Update(true,false,false,Vector(-772.098f,-1403.249f,-75.285f),
+            raw,velocity,.003333f,tick,true,true,{},true);
+        const auto hold = tracker.Update(true,false,false,Vector(-768.073f,-1403.148f,-67.247f),
+            raw,velocity,.026667f,tick,true,true,{},true);
+        Expect(jump.eyeOrigin.z > seed.eye.z && hold.eyeOrigin.z > jump.eyeOrigin.z,
+            "re-jump followed the downward correction");
+        ExpectNear(hold.eyeOrigin.x-seed.eye.x,velocity.x*.03f,"re-jump lost horizontal progress");
+    }
+
+    // ssv1 cmd 1344. Raw feet have already moved down one command, but
+    // the previous rendered eye is still on the entrance side.
+    {
+        PortalEyeContinuity::ShadowPredictor tracker;
+        PortalEyeContinuity::ShadowRestartSeedInput seed;
+        seed.enabled = seed.candidate = true;
+        seed.transactionId = seed.pendingTransactionId = 1344;
+        seed.source = PortalEyeContinuity::ShadowRestartSeedSource::RenderedEntry;
+        seed.eye = Vector(-784.587f, -1400, -38.819f);
+        seed.velocity = Vector(220, 0, -220);
+        seed.renderTime = .003334f;
+        const Vector raw(-776.937f, -1400, -45.969f);
+        const float tick = 1.f / 30;
+        auto first = tracker.Update(true, true, true, raw, raw, seed.velocity,
+            seed.renderTime, tick, true, true, seed, true);
+        auto next = tracker.Update(true, false, false, raw, raw, seed.velocity,
+            .011797f, tick, true, true, {}, true);
+        ExpectNear(next.eyeOrigin.x - first.eyeOrigin.x, 220 * .011797f, "lost forward step in descent");
+        ExpectNear(next.eyeOrigin.z - first.eyeOrigin.z, -220 * .011797f, "snapped down to raw feet");
+    }
     // ssv1 commands 929 and 1198. Start at the submitted commit eye in
     // orange space, then replay the long frame and the first raw hold.
     const auto longSwitch = [](Vector commit, Vector raw, Vector next, Vector velocity,
-        float dt, float holdDt)
+        float dt, float holdDt, Vector nextDelta = Vector())
     {
         PortalEyeContinuity::ShadowPredictor tracker;
         PortalEyeContinuity::ShadowRestartSeedInput seed;
@@ -1240,7 +1385,7 @@ int main()
         }
         ExpectNear(advance, velocity.x * dt, "long frame snapped to the native command");
         Expect(step.releaseTailActive && step.releaseTailResidual < 7.34f, "invalid switch residual");
-        const auto hold = tracker.Update(true, false, false, next, next, velocity,
+        const auto hold = tracker.Update(true, false, false, next + nextDelta, next + nextDelta, velocity,
             holdDt, tick, true, true, {}, true);
         ExpectNear(hold.eyeOrigin.x - step.eyeOrigin.x, velocity.x * holdDt, "stalled after long frame");
     };
@@ -1248,6 +1393,11 @@ int main()
         Vector(-773.331f,-1291.792f,62), Vector(219.950f,-4.669f,0), .035441f, .010102f);
     longSwitch(Vector(-782.879f,-1292.665f,62), Vector(-776.550f,-1292.674f,62),
         Vector(-769.216f,-1292.684f,62), Vector(219.999f,-.322f,0), .038314f, .008008f);
+    // ssv1 descent, second landing. Preserve forward progress through the
+    // long frame even though the native eye is now on the ground.
+    longSwitch(Vector(-762.277f,-1400,-53.957f), Vector(-769.237f,-1400,-53.957f),
+        Vector(-760.494f,-1400,-58.551f), Vector(190.666f,0,0), .040255f, .003494f,
+        Vector(.672f,0,-.024f));
     // Time bound and spatial bound fail independently.
     longSwitch(Vector(-6,0,62), Vector(0,0,62), Vector(8,0,62), Vector(220,0,0), .072f, 0);
     longSwitch(Vector(-6,0,62), Vector(0,0,62), Vector(12,0,62), Vector(220,0,0), .038f, 0);

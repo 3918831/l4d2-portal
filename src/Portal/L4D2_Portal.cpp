@@ -772,12 +772,9 @@ bool L4D2_Portal::RenderPortalViewRecursive(const CViewSetup& previousView, Port
     // 从池中获取当前深度的渲染目标纹理
     ITexture* pRenderTarget = m_vPortalTextures[m_nPortalRenderDepth - 1];
 
-    // 6. 临时切换第三人称 (为了在传送门里看到自己)
-    bool* pCameraInThirdPerson = I::IInput->m_fCameraInThirdPerson();
-    bool bOriginalThirdPerson = *pCameraInThirdPerson;
-    *pCameraInThirdPerson = true;
-
-    // 7. 设置渲染上下文
+    // Keep the host camera mode at every recursion depth. Forcing third
+    // person here can put the local body in front of the crossing eye.
+    // 6. 设置渲染上下文
     LogPortalRenderState("recursive-before-push-rt", m_nPortalRenderDepth, newPortalView, entryPortal, exitPortal, pRenderTarget, pRenderContext, &customVis, nullptr);
     pRenderContext->PushRenderTargetAndViewport();
     pRenderContext->SetRenderTarget(pRenderTarget);
@@ -786,7 +783,7 @@ bool L4D2_Portal::RenderPortalViewRecursive(const CViewSetup& previousView, Port
     pRenderContext->ClearBuffers(true, true, true);
     LogPortalRenderState("recursive-after-push-rt", m_nPortalRenderDepth, newPortalView, entryPortal, exitPortal, pRenderTarget, pRenderContext, &customVis, nullptr);
 
-    // 8. 设置剪裁平面 (Clip Plane) - 解决物理遮挡
+    // 7. 设置剪裁平面 (Clip Plane) - 解决物理遮挡
     float clipPlane[4];
     clipPlane[0] = exitNormal.x;
     clipPlane[1] = exitNormal.y;
@@ -809,7 +806,7 @@ bool L4D2_Portal::RenderPortalViewRecursive(const CViewSetup& previousView, Port
     pRenderContext->PushCustomClipPlane(clipPlane);
     pRenderContext->EnableClipping(true);
 
-    // 9. 执行渲染
+    // 8. 执行渲染
     // Push 真实视角 (墙后)
     I::CustomRender->Push3DView(newPortalView, 0, pRenderTarget, I::CustomView->GetFrustum(), nullptr);
     
@@ -826,14 +823,13 @@ bool L4D2_Portal::RenderPortalViewRecursive(const CViewSetup& previousView, Port
     I::CustomView->DrawWorldAndEntities(true, newPortalView, m_nClearFlags, &fog_1, &water_1, &customVis);
     LogPortalRenderState("recursive-after-draw", m_nPortalRenderDepth, newPortalView, entryPortal, exitPortal, pRenderTarget, pRenderContext, &customVis, &fog_1);
     
-    // 10. 恢复与清理
+    // 9. 恢复与清理
     I::CustomRender->PopView(I::CustomView->GetFrustum());
     pRenderContext->EnableClipping(false);
     pRenderContext->PopCustomClipPlane();
     LogPortalRenderState("recursive-before-pop-rt", m_nPortalRenderDepth, newPortalView, entryPortal, exitPortal, pRenderTarget, pRenderContext, &customVis, &fog_1);
     pRenderContext->PopRenderTargetAndViewport();
     LogPortalRenderState("recursive-after-pop-rt", m_nPortalRenderDepth, newPortalView, entryPortal, exitPortal, pRenderTarget, pRenderContext, &customVis, &fog_1);
-    *pCameraInThirdPerson = bOriginalThirdPerson;        
     m_vViewStack.pop_back();
     m_nPortalRenderDepth--;
     return true;

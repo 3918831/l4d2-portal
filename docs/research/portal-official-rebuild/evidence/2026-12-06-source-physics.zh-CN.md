@@ -20,6 +20,29 @@ L4D2 两个 VPC 都定义 `TERROR` 和 `CSTRIKE_DLL`，各自选入 base、CS �
 
 已有 C03 记录中 4,364 次 BBox 均关联了列表子查询，另有 6,486 次辅助列表查询绕过 BBox。源码给出了可按调用者区分的来源。此前 C02 消费者首轮 32 个完整 Ground 候选全 clear。新发现的第三象限阈值可作为离线反例：选择第三象限为唯一命中、法线 z 介于动态阈值与 0.7 之间，分别检查 helper 早退及外层最终 ground。冻结目标是否保留该常量仍需对照；这轮没有采到新的支撑、重叠或出口获选阳性。[C03 双域基线](../c03-round2-analysis.zh-CN.md) · [C02 消费者实测](../c02-consumer-round1-analysis.zh-CN.md)
 
+<a id="wall-speed"></a>
+
+### 高速运动与出口速度（2026-12-18）
+
+- **L4D2 宿主**　同一参考快照的 [movevars_shared.cpp](<../../../../Reference Code/left4dead2_src/src/game/shared/movevars_shared.cpp#L60>) 将 `sv_maxvelocity` 默认设为 3500。[FullWalkMove](<../../../../Reference Code/left4dead2_src/src/game/shared/gamemovement.cpp#L2318>) 在行走或空中移动前后调用 [CheckVelocity](<../../../../Reference Code/left4dead2_src/src/game/shared/gamemovement.cpp#L3452>)，逐轴限制在正负上限内。Terror 的 [AirMove](<../../../../Reference Code/left4dead2_src/src/game/shared/terror/terrorgamemovement.cpp#L904>) 限制输入期望速度，保留已有的空中动量。地面 [WalkMove](<../../../../Reference Code/left4dead2_src/src/game/shared/terror/terrorgamemovement.cpp#L1105>) 另按玩家最大速度限制水平分量。连跳能否保速由实际起跳时序和插件共同决定。
+- **Portal 参考**　[L4D2 树内 Portal](<../../../../Reference Code/left4dead2_src/src/game/server/portal/prop_portal.cpp#L1190>) 和 [2013 参考树](<../../../../Reference Code/portal-sdk-2013/src/game/server/portal/prop_portal.cpp#L1155>) 在出口变换后将超限速度向量整体缩放到 1000。该逻辑属于各自的 Portal 目标。当前 L4D2 单人试验保留宿主动量，记录这项适配差异。
+- **运行边界**　用 [VScript GetFloat](<../../../../Reference Code/left4dead2_src/src/game/server/vscript_server.cpp#L63>) 只读记录本局配置，取不到时记为未知。30 Hz、轴对齐墙门的单步法向范围按 3500 / 30 向上取整为 117。不可直接外推到任意斜面、其他 tick 间隔或总速上限。上下对门还需核对每次跨面前后的有符号竖直速度、真实累计落差、碰撞盒中心、正常预测纠正与最终落地。
+
+<a id="drop-center"></a>
+
+### 站姿直落的穿越点（2026-12-18）
+
+- **参考代码**　宿主 [Terror 空中移动](<../../../../Reference Code/left4dead2_src/src/game/shared/terror/terrorgamemovement.cpp#L864>) 经 [TryPlayerMove](<../../../../Reference Code/left4dead2_src/src/game/shared/gamemovement.cpp#L2792>) 请求玩家盒体移动，另有占位和地面查询。两个 Portal 目标均对照实体中心和门平面，随后确认洞内占位，玩家变换保留原点与中心的偏移。参见 [L4D2 树内判定](<../../../../Reference Code/left4dead2_src/src/game/server/portal/prop_portal.cpp#L925>)、[变换](<../../../../Reference Code/left4dead2_src/src/game/server/portal/prop_portal.cpp#L1092>)、[2013 判定](<../../../../Reference Code/portal-sdk-2013/src/game/server/portal/prop_portal.cpp#L890>)、[变换](<../../../../Reference Code/portal-sdk-2013/src/game/server/portal/prop_portal.cpp#L1057>)。两份客户端 [CalcPortalView](<../../../../Reference Code/left4dead2_src/src/game/client/portal/c_portal_player.cpp#L1550>) 和 [2013 对应实现](<../../../../Reference Code/portal-sdk-2013/src/game/client/portal/c_portal_player.cpp#L1538>) 另算眼位到平面的距离。
+- **本项目适配**　[5F-1](../../../superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5-drop) 限定入口朝上、出口朝下，刚体变换保持世界 Z 轴。因此变换脚底与先变换中心再减去 35.5 在本例等价。站姿眼高约 62，身体中心过面后眼位还需约 26.5 单位的下落。单独观测脚底接触、中心提交、眼位换侧和盒顶离开。[5G-1](../../../superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5-floor-wall) 地面到墙面时，直接旋转脚底会多走 35.5 单位且抬高 35.5 单位。`MapStandingFeet` 在玩家盒查询和提交中统一先变换中心，再沿世界 Z 减去 35.5。地面 −X 映到墙面 +Z，入口空间的静态检查同时覆盖两侧站姿盒。是否全身离开按出口法向半径判断，墙面用 16 加余量，顶板用 35.5 加余量。
+- **连续落体**　[StartGravity](<../../../../Reference Code/left4dead2_src/src/game/shared/gamemovement.cpp#L1438>) 和 [FinishGravity](<../../../../Reference Code/left4dead2_src/src/game/shared/gamemovement.cpp#L1892>) 分两半应用重力。空中 [CategorizePosition](<../../../../Reference Code/left4dead2_src/src/game/shared/gamemovement.cpp#L4408>) 向下探 2 单位，完整站姿的接地盒从高 4 单位处扫至脚底下 2 单位。设计[连续落体试验](../../../superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5-cap)时区分这一检查和真实向下移动。在 30 Hz 下单步最大位移约 116.67，穿越 247.9375 单位高的上下门后单步净上升量可低至 131.27。双端实际中心越面后深度达到 35.625 即已全身离开，允许与穿越同一命令。这个阈值是本项目站姿净空选择。
+
+<a id="float-convex"></a>
+
+### 原生凸体的单精度顶点（2026-12-18）
+
+- [宿主树的接口](<../../../../Reference Code/left4dead2_src/src/public/vphysics_interface.h#L202>) 与两套 Portal 模拟器的[宿主树调用](<../../../../Reference Code/left4dead2_src/src/game/shared/portal/portalsimulation.cpp#L2685>)、[2013 调用](<../../../../Reference Code/portal-sdk-2013/src/game/shared/portal/portalsimulation.cpp#L296>) 都使用多面体建立碰撞凸体。参考树缺少后端实现，实际行为以现有已验证适配器和本机物理库为准。
+- [5F-1](../../../superpowers/plans/2026-12-06-portal-source-guided-rebuild.zh-CN.md#task5-drop) 的 `ssv1` 楼梯斜坡刷 18 产生 12 个双精度交点，转成原生单精度后有 4 条边的端点重合。本机 `ConvexFromConvexPolyhedron` 对原输入返回空值。[`PortalGroupGeometry::Make`](../../../../src/Portal/PortalGroupGeometry.cpp) 仅合并转成单精度后三个坐标全部相同的顶点，利用原交点归属重建各面和来源索引，仍检查闭合和边方向。斜坡保留 8 顶点、12 边、6 面。回归样本见 [PortalGroupTests](../../../../tests/PortalGroupTests.cpp)。未扩大裁剪容差，未跳过原生失败的模型。
+
 ## C04：玩家代理的建立、目标与反馈
 
 1. **建立时机。** CBasePlayer::Spawn 和 Restore 均虚调 InitVCollision。Terror 在这个入口读取 `sv_turbophysics_shadow`，默认 0 时清代理，为真才交给 CS/base 建立。CS 对普通 `sv_turbophysics` 的 return 位于 `#ifndef TERROR`；这里的 shadow ConVar 声明没有变更回调。单次改开关并不能由此推导出既有玩家已重建。该开关还参与低速较轻 prop 的碰撞反应，改变它会同时改变玩法条件。[Spawn](https://github.com/dreadcraftteam/left4dead2_src/blob/c6e36f88f0ce10ee115451060d56d3efe0b46c82/src/game/server/player.cpp#L5284-L5292) · [Restore](https://github.com/dreadcraftteam/left4dead2_src/blob/c6e36f88f0ce10ee115451060d56d3efe0b46c82/src/game/server/player.cpp#L5489-L5497) · [Terror 门槛](https://github.com/dreadcraftteam/left4dead2_src/blob/c6e36f88f0ce10ee115451060d56d3efe0b46c82/src/game/server/terror/terrorplayer.cpp#L1406-L1416) · [CS 层](https://github.com/dreadcraftteam/left4dead2_src/blob/c6e36f88f0ce10ee115451060d56d3efe0b46c82/src/game/server/cstrike/cs_player.cpp#L1379-L1394) · [默认值](https://github.com/dreadcraftteam/left4dead2_src/blob/c6e36f88f0ce10ee115451060d56d3efe0b46c82/src/game/shared/terror/terrorgamerules.cpp#L910-L915) · [prop 反应](https://github.com/dreadcraftteam/left4dead2_src/blob/c6e36f88f0ce10ee115451060d56d3efe0b46c82/src/game/shared/terror/terrorgamerules.cpp#L1853-L1874)

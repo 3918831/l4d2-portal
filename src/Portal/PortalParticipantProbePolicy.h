@@ -5,6 +5,20 @@ namespace PortalParticipantProbePolicy
 {
     constexpr unsigned kKinds=14,kCapacity=96,kGapMs=250,kDomainFallbackMs=1000;
     constexpr std::uint64_t kSlowSampleMicros=50000;
+    // Only the owner thread requests cleanup. A poisoned owner remains
+    // busy after cleanup and cannot be used as the pending-stop signal.
+    enum class Stop { Ignore,Defer,Finish };
+    struct StopGate
+    {
+        bool open=false;
+        Stop Request(bool inCommand)
+        {
+            if(!open)return Stop::Ignore;
+            if(inCommand)return Stop::Defer;
+            open=false;
+            return Stop::Finish;
+        }
+    };
     // A status command in the same console batch must not cancel start/stop.
     struct Mailbox
     {

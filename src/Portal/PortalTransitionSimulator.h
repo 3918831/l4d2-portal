@@ -10,13 +10,6 @@ class C_TerrorPlayer;
 class CUserCmd;
 struct PortalInfo_t;
 
-enum class PortalTransitionSide
-{
-    None,
-    Blue,
-    Orange,
-};
-
 struct PortalPlayerAnchor
 {
     Vector origin;

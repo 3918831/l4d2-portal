@@ -114,6 +114,7 @@
     <ClCompile Include="Portal\PortalParticipantProbe.cpp" />
     <ClCompile Include="Portal\PortalEntryTrial.cpp" />
     <ClCompile Include="Portal\PortalTrialCrossing.cpp" />
+    <ClCompile Include="Portal\PortalTrialCrossingHost.cpp" />
     <ClCompile Include="Portal\PortalExitProbe.cpp" />
     <ClCompile Include="Portal\PortalBrushMetadata.cpp" />
     <ClCompile Include="Portal\PortalQueryConsumers.cpp" />

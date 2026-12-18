@@ -1,4 +1,5 @@
 #include "PortalEyeContinuity.h"
+#include "PortalTransitionDecision.h"
 
 #include <algorithm>
 #include <cmath>
@@ -12,6 +13,7 @@ namespace
     constexpr float kExitPlaneTolerance = 0.001f;
     constexpr float kShadowRawAdvanceEpsilon = 0.001f;
     constexpr float kMaximumShadowPredictionHorizon = 0.05f;
+    constexpr float kMaxEyeLead = 8.0f;
 
     bool IsFiniteVector(const Vector& value)
     {
@@ -19,6 +21,60 @@ namespace
             && std::isfinite(value.y)
             && std::isfinite(value.z);
     }
+
+    float WallStep(const Vector& velocity, float tick)
+    {
+        const Vector horizontal(velocity.x, velocity.y, 0.0f);
+        return std::min(PortalTransitionDecision::kAxisStep, horizontal.Lenght() * tick);
+    }
+}
+
+bool PortalEyeContinuity::CanCarryWallEye(float entryDepth, const Vector& offset,
+    const Vector& velocity, float tick)
+{
+    if (!IsFiniteVector(offset) || !IsFiniteVector(velocity) || !(tick > 0 && tick <= kMaximumShadowPredictionHorizon))
+        return false;
+    const float step = WallStep(velocity, tick);
+    if (!(entryDepth >= -0.5f && entryDepth <= std::max(12.0f, step)))
+        return false;
+    // A rendered entry can trail a 600 u/s command by nearly 20 units.
+    // Only extend the distance behind the player along the actual motion.
+    if (offset.LenghtSqr() <= kMaxEyeLead * kMaxEyeLead)
+        return true;
+    const Vector motion(velocity.x, velocity.y, 0);
+    const float along = offset.Dot(motion);
+    if (along >= 0 || offset.LenghtSqr() > step * step)
+        return false;
+    const Vector lateral = offset - motion * (along / motion.LenghtSqr());
+    return lateral.LenghtSqr() <= kMaxEyeLead * kMaxEyeLead;
+}
+
+bool PortalEyeContinuity::CanCarryFloorToWallEye(float entryDepth, const Vector& offset,
+    const Vector& velocity, float tick)
+{
+    // The floor eye is 26.5 units above the centre. On a +X exit its
+    // rotated offset points backwards, while the physical eye stays upright.
+    if (!IsFiniteVector(offset) || !IsFiniteVector(velocity) || !(tick > 0 && tick <= kMaximumShadowPredictionHorizon))
+        return false;
+    const float step = velocity.x * tick;
+    return step > 0 && step <= 34.0f && std::fabs(velocity.y) < 1 && std::fabs(velocity.z) < 1
+        && entryDepth >= -0.5f && entryDepth <= 27.5f + step
+        && offset.x >= -(28.0f + step) && offset.x <= -26.5f + step + 1.5f
+        && std::fabs(offset.y) <= 2.0f && std::fabs(offset.z + 26.5f) <= 3.0f;
+}
+
+bool PortalEyeContinuity::CanCarryDropEye(float entryDepth, const Vector& offset,
+    const Vector& velocity, float tick)
+{
+    if (!IsFiniteVector(offset) || !IsFiniteVector(velocity) || !(tick > 0 && tick <= kMaximumShadowPredictionHorizon))
+        return false;
+    // The eye trails the standing centre by 26.5 units. Allow one tick
+    // of interpolation lag and the two half-unit display offsets.
+    const float step = -velocity.z * tick;
+    return step > 0 && step <= PortalTransitionDecision::kAxisStep
+        && entryDepth >= -0.5f && entryDepth <= 27.5f + step
+        && offset.x * offset.x + offset.y * offset.y <= 4.0f
+        && offset.z >= -kMaxEyeLead && offset.z <= step + 1.0f;
 }
 
 void PortalEyeContinuity::ShadowPredictor::Reset()
@@ -78,7 +134,7 @@ PortalEyeContinuity::ShadowPredictor::Update(
     bool advanceFrameClock,
     bool releaseTailEnabled,
     const ShadowRestartSeedInput& restartSeed,
-    bool standingExit)
+    bool standingExit, bool drop, bool floorToWall)
 {
     if (restart || advanceFrameClock)
     {
@@ -168,13 +224,38 @@ PortalEyeContinuity::ShadowPredictor::Update(
             const float dt = advanceFrameClock ? std::max(0.0f, frameTime) : 0.0f;
             const float followUntil = 2.0f * safeHorizon;
             const float remaining = 6.0f * safeHorizon - m_releaseTailElapsed;
-            const Vector horizontal(velocity.x, velocity.y, 0.0f);
-            const float maxLead = std::min(8.0f, horizontal.Lenght() * safeHorizon);
+            const Vector motion = drop ? Vector(0, 0, velocity.z) : Vector(velocity.x, velocity.y, 0);
+            const float stepLimit = drop ? std::min(PortalTransitionDecision::kAxisStep, -velocity.z * safeHorizon)
+                : WallStep(velocity, safeHorizon);
             const bool following = m_releaseTailElapsed < followUntil;
             const bool carryingEntry = m_fromRenderedEntry && following;
-            const Vector step = following ? horizontal * dt : result.baselineDelta;
+            const Vector step = following ? motion * dt : result.baselineDelta;
             Vector offset = m_shadowEye + step - baselineEye;
-            offset.z = 0.0f;
+            // The rendered entry also lags the command vertically in flight.
+            // Carry that step under the same spatial bound. On landing the
+            // native eye immediately owns the floor and landing response.
+            const bool turning = floorToWall && m_fromRenderedEntry;
+            if (!drop && !turning && m_fromRenderedEntry && velocity.z != 0.0f)
+            {
+                if (following)
+                    offset.z += velocity.z * dt;
+            }
+            else if (!drop && !turning)
+                offset.z = 0.0f;
+            // The raw eye advances a whole tick, then holds. Its step can
+            // exceed the forward lead limit even when our eye trails it.
+            // During a re-jump the original view can dip well below the
+            // rising player for a tick. Bound travel against the physical
+            // eye there, while still returning to the engine-smoothed view.
+            const Vector correction = rawPhysicalEye - baselineEye;
+            const bool rising = m_fromRenderedEntry && velocity.z > 0.0f
+                && correction.LenghtSqr() <= 4.0f * stepLimit * stepLimit;
+            const Vector anchor = rising ? correction : Vector();
+            // Retain both components of the eye offset until we emerge,
+            // then let the ordinary bounded release restore the upright eye.
+            const float maxLead = turning ? std::hypot(28.0f + stepLimit, 29.5f)
+                : m_fromRenderedEntry && (offset - anchor).Dot(motion) < 0
+                ? stepLimit : std::min(kMaxEyeLead, stepLimit);
             // ssv1 commands 929/1198: a frame slightly longer than a tick can
             // still reach the exit within one tick of the new native eye.
             // Only bridge it inside the existing two-tick follow window,
@@ -183,7 +264,7 @@ PortalEyeContinuity::ShadowPredictor::Update(
                 && m_releaseTailElapsed + dt <= followUntil
                 && offset.LenghtSqr() <= maxLead * maxLead);
             const bool invalid = overrun || maxLead <= kMinimumVectorLength
-                || result.baselineDelta.Lenght() > 2.0f * maxLead + kEngineCatchUpTolerance;
+                || result.baselineDelta.Lenght() > 2.0f * stepLimit + kEngineCatchUpTolerance;
             if (invalid || dt >= remaining)
             {
                 result.releaseTailEnded = true;
@@ -202,9 +283,9 @@ PortalEyeContinuity::ShadowPredictor::Update(
                 // towards a command endpoint that is one tick ahead of it.
                 if (!carryingEntry)
                     offset *= 1.0f - dt / remaining;
-                const float length = offset.Lenght();
+                const float length = (offset - anchor).Lenght();
                 if (length > maxLead)
-                    offset *= maxLead / length;
+                    offset = anchor + (offset - anchor) * (maxLead / length);
                 m_shadowEye = baselineEye + offset;
                 m_previousBaselineEye = baselineEye;
                 m_releaseTailElapsed += dt;

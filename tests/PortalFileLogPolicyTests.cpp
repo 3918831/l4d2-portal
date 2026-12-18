@@ -18,6 +18,10 @@ namespace
 int main()
 {
     for (const char* message : {
+        "[PortalEntry] Waiting for both visible models and the source snapshot.",
+        "[PortalEntry] ready build=sample.",
+        "[PortalEntry] Setup stopped (15s timeout).",
+        "[PortalProductionSource] outcome=running watching=1 active=1 seen=0/1 input=0.",
         "[PortalParticipant] started readonly=true.",
         "[PortalParticipant] stopped reason=slow-sample.",
         "[PortalProduction] collection-unavailable queries=0 restartRequired=0.",

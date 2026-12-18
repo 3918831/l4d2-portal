@@ -1,5 +1,12 @@
 #pragma once
 
+enum class PortalTransitionSide
+{
+    None,
+    Blue,
+    Orange,
+};
+
 enum class PortalTransitionPhase
 {
     Idle,
@@ -43,6 +50,10 @@ struct PortalServerRunCommandClassification
 
 namespace PortalTransitionDecision
 {
+    // ceil(3500 / 30). L4D2's sv_maxvelocity bounds individual axes.
+    // Size the wall and drop queries and their eye histories, never clamp movement.
+    constexpr float kAxisStep = 117.0f;
+
     bool RequiresControlledNoclip(PortalTransitionPhase phase);
     bool ShouldApplyLegacyBridgeMovement(PortalTransitionPhase phase);
     bool ShouldRunOriginalPlayerMove(PortalTransitionPhase phase);

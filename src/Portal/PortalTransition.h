@@ -4,6 +4,7 @@
 #include "PortalEyeContinuity.h"
 #include "PortalRenderCadenceTracker.h"
 #include "PortalTransform.h"
+#include "PortalTransitionDecision.h"
 
 class C_TerrorPlayer;
 class C_BasePlayer;
@@ -35,7 +36,7 @@ public:
         std::uint32_t transactionId,
         bool projectedPath,
         const Vector& projectedHistoryRebaseDelta,
-        bool standingExit = false);
+        PortalTransitionSide standingEntry = PortalTransitionSide::None);
     bool ApplyPortalEyeContinuity(
         C_BasePlayer* player,
         Vector& eyeOrigin,
@@ -77,12 +78,7 @@ public:
         trace_t* trace);
 
 private:
-    enum class PortalSide
-    {
-        None,
-        Blue,
-        Orange,
-    };
+    using PortalSide = PortalTransitionSide;
 
     enum class TraversalMode
     {
@@ -186,15 +182,17 @@ private:
     int m_eyeContinuityCalcViewCallOrdinal = 0;
     bool m_eyeContinuityProjectedPath = false;
     bool m_standingExit = false;
-    // The physical actor is already at orange. Keep camera history in the
-    // same coordinates as the blue portal's view until the eye crosses.
+    // The eye can trail the actor. Keep the committed direction until
+    // the rendered eye has crossed, even when walking backwards.
     struct StandingView
     {
+        PortalSide entrySide = PortalSide::None;
         matrix3x4_t toExit{}, toEntry{};
         Vector entryOrigin, exitOrigin, entryNormal, exitNormal, referenceEye;
         std::uint32_t transaction = 0;
         int frame = -1;
-        bool seeded = false, entry = false, switched = false;
+        bool seeded = false, entry = false, switched = false, airborne = false;
+        bool drop = false, floorToWall = false;
     } m_standingView;
     struct MainEye
     {
@@ -205,7 +203,7 @@ private:
     } m_lastMainEye;
     PortalEyeContinuity::ShadowRestartSeedInput StandingSeed(
         const PortalEyeContinuity::UpdateResult& result, const Vector& velocity,
-        int frame, float dt, float tick);
+        const Vector& originalEye, int frame, float dt, float tick);
     Vector TrackStandingView(const CViewSetup& view);
     bool m_eyeContinuityHistoryRebaseEnabled = false;
     PortalSide m_lastExitPortal = PortalSide::None;

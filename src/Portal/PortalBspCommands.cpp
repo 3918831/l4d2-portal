@@ -8,13 +8,19 @@
 #include "PortalPlacementFloorSnap.h"
 #include "PortalFallWrite.h"
 #include "PortalPhysicsProbe.h"
+#include "PortalBspCollisionCarver.h"
+#include "PortalPlayerTeleport.h"
 #include "L4D2_Portal.h"
 
+#include "../SDK/L4D2/Entities/C_TerrorPlayer.h"
+#include "../SDK/L4D2/Interfaces/IPlayerInfoManager.h"
+#include "../SDK/L4D2/Includes/iserverunknown.h"
 #include "../SDK/L4D2/Includes/convar.h"
 #include "../Util/Logger/Logger.h"
 
 #include <cstdlib>
 #include <cstring>
+#include <cmath>
 
 CON_COMMAND(portal_static_probe, "Read-only Task 4 geometry and model bounds: portal_static_probe start / stop / status")
 {
@@ -26,13 +32,73 @@ CON_COMMAND(portal_source_probe, "Production snapshot: start / watch / status / 
     PortalProductionProbe::Command(args.ArgC()>1?args.Arg(1):"status");
 }
 
-CON_COMMAND_F(portal_entry_trial, "Local ssv1 standing movement: start blue / cross blue / repeat blue / status / stop", FCVAR_CHEAT)
+// Companion to portal_5e_setup.nut. Place from the settled local eye using
+// the normal placement path. No simulated mouse input or held buttons.
+CON_COMMAND_F(portal_5e_place, "Local ssv1 setup only: blue / orange / ready or floor / ceiling / drop or floor / overhead / loop or cap or floor / orange / turn", FCVAR_CHEAT)
+{
+    auto& portals=G::G_L4D2Portal;
+    const char* step=args.ArgC()==2?args.Arg(1):"";
+    const bool cap=!std::strcmp(step,"cap");
+    const bool overhead=!std::strcmp(step,"overhead"),loop=cap||!std::strcmp(step,"loop");
+    const bool floorShot=!std::strcmp(step,"floor"),ceilingShot=overhead||!std::strcmp(step,"ceiling");
+    const bool turn=!std::strcmp(step,"turn");
+    const bool drop=turn||loop||!std::strcmp(step,"drop");
+    const bool blue=floorShot||!std::strcmp(step,"blue"),orange=ceilingShot||!std::strcmp(step,"orange");
+    const char* map=I::EngineClient&&I::EngineClient->IsInGame()?I::EngineClient->GetLevelName():nullptr;
+    auto* globals=I::PlayerInfoManager?I::PlayerInfoManager->GetGlobalVars():nullptr;
+    if((!blue&&!orange&&!drop&&std::strcmp(step,"ready"))||!map||std::strcmp(map,"maps/ssv1.bsp")
+        ||!globals||!globals->pEdicts||globals->maxClients<1||I::EngineClient->GetLocalPlayer()!=1
+        ||!I::ClientEntityList||!portals.m_pWeaponPortalgun||PortalParticipantProbe::Busy()
+        ||PortalMovementProbe::Busy()||PortalPhysicsProbe::Busy()||PortalStaticGeometryProbe::Busy()
+        ||G::PortalBspCollisionCarver.IsPhase1Enabled()||G::PortalBspCollisionCarver.IsCarvingActive()
+        ||!PortalPlacementFloorSnap::GetEnabled())
+    {U::LogWarning("[P5E] Setup requires idle local ssv1, original BSP and floor snap.\n");return;}
+    auto* player=reinterpret_cast<C_TerrorPlayer*>(I::ClientEntityList->GetClientEntity(1));
+    auto* host=globals->pEdicts[1].GetUnknown();
+    if(!player||player->deadflag()||player->m_iTeamNum()!=2||!host||!host->GetBaseEntity()
+        ||host->GetBaseEntity()!=PortalPlayerTeleport::ResolveServerLocalPlayer(player))
+    {U::LogWarning("[P5E] Local survivor not ready.\n");return;}
+    if(blue||orange)
+    {
+        const auto eye=player->EyePosition(),angles=player->EyeAngles();
+        const bool vertical=floorShot||ceilingShot;
+        const float x=overhead?129.009f:vertical?(blue?-118.929f:-1.009f):(blue?-530.f:-630.f);
+        const float y=overhead?318.f:vertical?326.f:(blue?-1380.f:-1404.f);
+        const float pitch=vertical?(blue?45.f:-45.f):0.f;
+        const float yaw=overhead?180.f:vertical?0.f:(blue?-90.f:180.f);
+        if(!(std::fabs(eye.x-x)<.1f&&std::fabs(eye.y-y)<.1f&&std::fabs(eye.z+57.96875f)<.5f
+            &&std::fabs(std::remainder(angles.x-pitch,360.f))<.02f
+            &&std::fabs(std::remainder(angles.y-yaw,360.f))<.02f))
+        {U::LogWarning("[P5E] %s pose not settled. Keep still until setup finishes.\n",step);return;}
+        portals.m_pWeaponPortalgun->FirePortal(orange);
+        return;
+    }
+    const auto& a=portals.g_BluePortal;
+    const auto& b=portals.g_OrangePortal;
+    const auto blueError=a.origin-(drop?Vector(-64,322,-119.46875f):Vector(-534,-1520.46875f,-65.96875f));
+    const auto orangeError=b.origin-(drop&&!turn?Vector(loop?-64.f:192.f,322,127.46875f):Vector(-780.46875f,-1400,-65.96875f));
+    const float tolerance=drop?.75f:.125f;
+    if(!a.bIsActive||!b.bIsActive||a.bIsClosing||b.bIsClosing
+        ||!(blueError.Dot(blueError)<tolerance*tolerance&&orangeError.Dot(orangeError)<tolerance*tolerance))
+    {
+        U::LogWarning("[PortalEntry] %s pair mismatch. Blue=(%.3f %.3f %.3f) orange=(%.3f %.3f %.3f). Trial not started.\n",
+            drop?"Platform":"Wall",a.origin.x,a.origin.y,a.origin.z,b.origin.x,b.origin.y,b.origin.z);
+        return;
+    }
+    PortalProductionProbe::Command("watch");
+    PortalParticipantProbe::EntryCommand("setup",turn?"turn":cap?"cap":drop?"drop":"auto");
+}
+
+CON_COMMAND_F(portal_entry_trial, "Local ssv1 movement: start blue / cross blue / repeat blue / contact blue / floor blue|orange|auto / posture blue (crouch to stop, stand and walk) / status / stop", FCVAR_CHEAT)
 {
     const char* action=args.ArgC()>1?args.Arg(1):"status";
-    if((!std::strcmp(action,"start")||!std::strcmp(action,"cross")||!std::strcmp(action,"repeat"))
-        &&(args.ArgC()!=3||std::strcmp(args.Arg(2),"blue")))
-    {U::LogInfo("[PortalEntry] usage: portal_entry_trial <start|cross|repeat> blue; / status / stop\n");return;}
-    PortalParticipantProbe::EntryCommand(action);
+    const bool floor=!std::strcmp(action,"floor");
+    const char* side=args.ArgC()==3?args.Arg(2):"";
+    const bool floorSide=floor&&(!std::strcmp(side,"orange")||!std::strcmp(side,"auto"));
+    if((floor||!std::strcmp(action,"start")||!std::strcmp(action,"cross")||!std::strcmp(action,"repeat")||!std::strcmp(action,"contact")||!std::strcmp(action,"posture"))
+        &&!floorSide&&std::strcmp(side,"blue"))
+    {U::LogInfo("[PortalEntry] usage: portal_entry_trial <start|cross|repeat|contact|posture> blue; / floor <blue|orange|auto>; / status / stop\n");return;}
+    PortalParticipantProbe::EntryCommand(action,side);
 }
 
 CON_COMMAND(portal_participant_probe, "Task 5 read-only static or exit comparison: <start|exit> <blue|orange> / status / stop")

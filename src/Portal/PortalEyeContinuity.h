@@ -6,6 +6,13 @@
 
 namespace PortalEyeContinuity
 {
+    bool CanCarryWallEye(float entryDepth, const Vector& offset,
+        const Vector& velocity, float tick);
+    bool CanCarryFloorToWallEye(float entryDepth, const Vector& offset,
+        const Vector& velocity, float tick);
+    bool CanCarryDropEye(float entryDepth, const Vector& offset,
+        const Vector& velocity, float tick);
+
     enum class ShadowRestartSeedSource
     {
         None,
@@ -102,7 +109,7 @@ namespace PortalEyeContinuity
             bool releaseTailEnabled,
             const ShadowRestartSeedInput& restartSeed =
                 ShadowRestartSeedInput(),
-            bool standingExit = false);
+            bool standingExit = false, bool drop = false, bool floorToWall = false);
 
     private:
         Vector m_rawEyeAnchor;

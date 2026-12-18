@@ -37,6 +37,8 @@ namespace
     namespace R=PortalStaticGeometryCapture;namespace E=PortalLocalEnvironment;
     std::atomic<int> command{0};std::recursive_mutex mutex;
     bool active=false,poisoned=false,placementEnabled=false,seen[2]{},watching=false,diagnostics=false;
+    const char* drawState[2]={"idle","idle"};
+    bool loggedIncomplete[2]{};
     std::uint64_t attemptedRevision=0;
     unsigned thread=0,attempt=0,collectionStarted=0,created=0,destroyed=0,queries=0,unavailable=0,terrainQueries=0,terrainUnavailable=0;
     std::uintptr_t engine=0;N::Adapter native;PortalStaticNative::Extractor extractor;PortalMountedAssets::Reader files;
@@ -49,6 +51,11 @@ namespace
     const char* lastOutcome="not-started";
     const char* collectionStage="not-started";
     unsigned collectionSide=UINT32_MAX,collectionSource=UINT32_MAX;
+    const char* MissingDraw()
+    {
+        if(!seen[0]&&!seen[1])return "both";
+        return !seen[0]?"blue":!seen[1]?"orange":"none";
+    }
     class Memory final:public PortalBsp::IMemoryReader
     {
         bool IsReadableRange(std::uintptr_t address,std::size_t bytes)const override
@@ -142,6 +149,9 @@ namespace
         if(log)
         {
             lastOutcome=reason;
+            if(!seen[0]||!seen[1])
+                fprintf(log,"{\"type\":\"draw-wait\",\"missing\":\"%s\",\"blue\":\"%s\",\"orange\":\"%s\"}\n",
+                    MissingDraw(),drawState[0],drawState[1]);
             fprintf(log,"{\"type\":\"end\",\"reason\":");C::String(log,reason);
             fprintf(log,",\"queries\":%u,\"unavailable\":%u,\"created\":%u,\"destroyed\":%u,\"extracted\":%u,\"extractionReleased\":%u,\"restartRequired\":%s,\"movementReplacement\":false,\"sharedPrepared\":%s,\"collectionSide\":%u,\"collectionSource\":%u,\"collectionStage\":",queries,unavailable,created,destroyed,extractor.created,extractor.released,poisoned?"true":"false",shared&&shared->version.pair==calibration.version.pair?"true":"false",collectionSide,collectionSource);
             C::String(log,collectionStage);fprintf(log,",\"terrainQueries\":%u,\"terrainUnavailable\":%u}\n",terrainQueries,terrainUnavailable);
@@ -246,6 +256,7 @@ namespace
     {return PortalProductionSnapshotLog::Write(log,models,scene,direction)&&Current()&&Flush()&&_commit(_fileno(log))==0;}
     bool BeginCollection()
     {
+        collectionStage="shared-calibration";
         const auto pair=PortalSharedCalibration::Build(calibration);if(!pair){Finish("calibration-unavailable");return false;}shared=pair;
         for(unsigned side=0;side<2;++side)
         {
@@ -335,10 +346,15 @@ namespace
         if(!modelApi||!physicsApi||!soupApi||!extractionApi||!filesApi||!map)return;
         if(attempt==UINT32_MAX){ReportNativeFailure();return;}
         calibration={};calibration.version={G::PortalBspData.GetMapGeneration(),++attempt};calibration.mapName=G::PortalBspData.GetSnapshot().mapName;
-        for(unsigned side=0;side<2;++side){H::Frame frame;if(!ReadFrame(side,frame)){U::LogWarning("[PortalProduction] open both portals fully first.\n");return;}
-            calibration.measured[side]=PortalMeasuredAssets::Measurement(side);calibration.observed[side].context={calibration.version.map,calibration.version.pair,side,frame};seen[side]=false;}
+        for(unsigned side=0;side<2;++side)
+        {
+            H::Frame frame;if(!ReadFrame(side,frame)){U::LogWarning("[PortalProduction] open both portals fully first.\n");return;}
+            calibration.measured[side]=PortalMeasuredAssets::Measurement(side);
+            calibration.observed[side].context={calibration.version.map,calibration.version.pair,side,frame};
+            seen[side]=loggedIncomplete[side]=false;drawState[side]="no-main-draw";
+        }
         thread=GetCurrentThreadId();collectionStarted=GetTickCount();created=destroyed=queries=unavailable=terrainQueries=terrainUnavailable=0;extractor.created=extractor.released=0;extractor.creationLimit=2048;
-        collectionStage="not-started";collectionSide=collectionSource=UINT32_MAX;lastOutcome="running";
+        collectionStage="waiting-for-draw";collectionSide=collectionSource=UINT32_MAX;lastOutcome="running";
         const char* module=U::PortalFileLog::GetLoadedModulePath();const char* slash=std::strrchr(module,'\\');if(!slash)return;
         SYSTEMTIME now{};GetSystemTime(&now);if(sprintf_s(path,"%.*s\\PortalProduction_%04u%02u%02u_%02u%02u%02u_%u_%u.jsonl",int(slash-module),module,now.wYear,now.wMonth,now.wDay,now.wHour,now.wMinute,now.wSecond,GetCurrentProcessId(),attempt)<0||fopen_s(&log,path,"wb")||!log)return;
         active=true;fputs(diagnostics?"{\"schema\":\"portal-production-2\",\"build\":" : "{\"schema\":\"portal-production-source-1\",\"build\":",log);C::String(log,U::PortalFileLog::GetBuildId());
@@ -361,6 +377,9 @@ void Request(Action action)
     std::lock_guard<std::recursive_mutex> lock(mutex);
     U::LogInfo("[PortalProductionSource] outcome=%s watching=%u active=%u seen=%u/%u input=%u shared=%u placement=%u queries=%u models=%u/%u restartRequired=%u stage=%s side=%u source=%u file=%s.\n",
         lastOutcome,watching,active,seen[0],seen[1],bool(inputs.Acquire()),bool(shared),placementEnabled,queries,created,destroyed,poisoned,collectionStage,collectionSide,collectionSource,path);
+    if(active&&(!seen[0]||!seen[1]))
+        U::LogInfo("[PortalProductionSource] waitingFor=%s blue=%s orange=%s. View the missing portal directly after both open.\n",
+            MissingDraw(),drawState[0],drawState[1]);
     U::PortalFileLog::Flush();
 }
 void Frame()
@@ -382,9 +401,18 @@ void Frame()
         }
         if(!active)return;
         if(!Current()){Finish("context-invalidated");return;}
-        if(GetTickCount()-collectionStarted>=30000){Finish("collection-time-limit");return;}
+        // A continuous watch may see one portal much later than the other.
+        // Only charge actual collection against its deadline. The one-shot
+        // diagnostic still has its original total time limit.
+        const bool waiting=inputs.Phase()==PortalProductionJob::State::Idle;
+        const auto now=GetTickCount();
+        if((diagnostics||!waiting)&&now-collectionStarted>=30000){Finish("collection-time-limit");return;}
         if(!seen[0]||!seen[1])return;
-        if(inputs.Phase()==PortalProductionJob::State::Idle&&!BeginCollection())return;
+        if(waiting)
+        {
+            if(!diagnostics)collectionStarted=now;
+            if(!BeginCollection())return;
+        }
         // One entire side per frame in continuous mode. A native call itself is
         // synchronous and bounded by existing reader/allocation limits, not a
         // hard time limit. Finite diagnostics retain their old batch semantics.
@@ -428,14 +456,22 @@ void ObserveModel(const char* name,const Vector& origin,const QAngle& angles,con
 {
     if(!name)return;
     const int side=!std::strcmp(name,"models/blackops/portal.mdl")?0:!std::strcmp(name,"models/blackops/portal_og.mdl")?1:-1;
-    if(side<0)return;std::lock_guard<std::recursive_mutex> lock(mutex);if(!active||!Current()||seen[side])return;
+    if(side<0)return;std::lock_guard<std::recursive_mutex> lock(mutex);if(!active||seen[side])return;
+    if(!Current()){drawState[side]=thread!=GetCurrentThreadId()?"wrong-thread":"context-mismatch";return;}
     const auto frame=calibration.observed[side].context.renderFrame;
-    for(unsigned i=0;i<3;++i)if(std::fabs(origin[i]-frame.center[i])>1e-4||std::fabs(angles[i]-frame.angles[i])>1e-4)return;
+    for(unsigned i=0;i<3;++i)if(!(std::fabs(origin[i]-frame.center[i])<=1e-4&&std::fabs(angles[i]-frame.angles[i])<=1e-4))
+    {drawState[side]="frame-mismatch";return;}
     std::int32_t checksum=0;const bool matched=header&&N::Copy(static_cast<const char*>(header)+8,&checksum,4)&&checksum==PortalMeasuredAssets::Checksum(side);
     const auto pose=PortalModelPoseCapture::Read(memory,reinterpret_cast<std::uintptr_t>(header),reinterpret_cast<std::uintptr_t>(modelToWorld),reinterpret_cast<std::uintptr_t>(bones));
-    fprintf(log,"{\"type\":\"draw-pose\",\"side\":%d,\"checksum\":%d,\"checksumMatched\":%s,\"complete\":%s,\"modelToWorld\":",side,checksum,matched?"true":"false",pose.complete?"true":"false");C::Words(log,pose.modelToWorld.data(),12);fputs(",\"boneToWorld\":",log);C::Words(log,pose.boneToWorld.data(),12);fputs("}\n",log);
-    if(!matched){Finish("loaded-model-checksum-mismatch");return;}if(!pose.complete){Flush();return;}
-    calibration.observed[side].pose=pose;calibration.mountedIdentity[side]=true;seen[side]=Flush();
+    drawState[side]=matched?pose.reason:"checksum-mismatch";
+    // Keep retrying incomplete draws without writing a record every frame.
+    if(matched&&!pose.complete&&loggedIncomplete[side])return;
+    fprintf(log,"{\"type\":\"draw-pose\",\"side\":%d,\"elapsedMs\":%u,\"checksum\":%d,\"checksumMatched\":%s,\"complete\":%s,\"modelToWorld\":",side,unsigned(GetTickCount()-collectionStarted),checksum,matched?"true":"false",pose.complete?"true":"false");C::Words(log,pose.modelToWorld.data(),12);fputs(",\"boneToWorld\":",log);C::Words(log,pose.boneToWorld.data(),12);fputs("}\n",log);
+    if(!matched){Finish("loaded-model-checksum-mismatch");return;}
+    if(!Flush()){drawState[side]="save-failed";Finish("save-failed");return;}
+    if(!pose.complete){loggedIncomplete[side]=true;return;}
+    calibration.observed[side].pose=pose;calibration.mountedIdentity[side]=true;
+    seen[side]=true;drawState[side]="ready";
 }
 bool RenderOutline(unsigned side,const void* header,PortalApertureQuery::Aperture& outline)
 {

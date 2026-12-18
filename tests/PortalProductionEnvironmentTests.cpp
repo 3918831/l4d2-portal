@@ -1,6 +1,29 @@
 #include "fixtures/PortalProductionEnvironmentFixture.h"
 int main()
 {
+    // One source pair, both orientations live for the same movement command.
+    {
+        Fixture f;f.Select();
+        V::Environment reverse{Adapter(f.native)};
+        assert(reverse.Select(f.input,1,f.Live(),f.Save())==E::Status::Ok);
+        const auto other=reverse.Bound().query;
+        const auto built=f.native.built;
+        auto forward=f.Call(),back=forward;
+        back.entrySide=1;back.request.version={other.version.map,other.version.pair};
+        assert(other.version.pair!=forward.request.version.pair);
+        A::Gate second;assert(second.Bind(other));
+        {
+            A::CommandScope a(f.gate,f.player,f.execution),b(second,f.player,f.execution);
+            assert(reverse.Static(second,a.Get(),back,{},f.Live()).status!=S::Status::CompleteStatic);
+            assert(f.environment.Static(f.gate,a.Get(),forward,{},f.Live()).status==S::Status::CompleteStatic);
+            back.request.ray.start[0]+=400;
+            assert(reverse.Static(second,b.Get(),back,{},f.Live()).status==S::Status::CompleteStatic);
+            assert(f.environment.Static(f.gate,a.Get(),forward,{},f.Live()).status==S::Status::CompleteStatic);
+        }
+        assert(f.native.built==built&&!f.native.destroyed);
+        assert(f.environment.Retire()==E::Status::Ok&&reverse.Current(other,f.Live()));
+        assert(reverse.Retire()==E::Status::Ok&&f.native.destroyed==built);
+    }
     {Fixture f;f.Select();const auto first=f.environment.Bound();const auto models=f.native.built;
      f.Select();assert(f.saves==1&&f.native.built==models);
      f.Select(1);const auto second=f.environment.Bound();assert(second.query.version.pair>first.query.version.pair&&second.query.entrySide==1&&second.source.pair==first.source.pair);
@@ -66,5 +89,5 @@ int main()
      assert(f.environment.Static(f.gate,scope.Get(),call,{},f.Live()).status==S::Status::Unavailable);
      assert(f.native.queries==before&&!f.environment.RestartRequired());
      assert(f.environment.Static(f.gate,scope.Get(),ordinary,{},f.Live()).status==S::Status::CompleteStatic);}
-    puts("PortalProductionEnvironment: 17 behavior groups passed.");
+    puts("PortalProductionEnvironment: paired directions, ownership and invalidation checks passed.");
 }

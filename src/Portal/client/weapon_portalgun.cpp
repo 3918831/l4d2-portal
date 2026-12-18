@@ -143,7 +143,7 @@ void CWeaponPortalgun::TraceFirePortal(bool bPortal2, const Vector& vTraceStart,
     CTraceFilter pTraceFilter;
     UTIL_TraceLine(vTraceStart, vTraceEnd, MASK_SHOT, &pTraceFilter, &tr);
 
-    if (!tr.DidHit() || tr.startsolid)
+    if (!tr.DidHit() || tr.startsolid || !tr.m_pEnt)
     {
         // 射线如果什么都没打中，则直接返回
         // If it didn't hit anything, fizzle
@@ -339,6 +339,10 @@ void CWeaponPortalgun::FirePortal(bool bPortal2, Vector* pVector /*= 0*/, bool b
     QAngle qFinalAngles;
     Vector vFinalPosition;
     TraceFirePortal(bPortal2, vTracerOrigin, vTracerEnd, tr, vFinalPosition, vNormal, qFinalAngles, ePlacedBy, bTest);
+    // Only the world-hit branch supplies a placement pose. A moving object
+    // can interrupt either a manual placement or the scripted wall pair.
+    if (!tr.DidHit() || tr.startsolid || !tr.m_pEnt || tr.m_pEnt->entindex() != 0)
+        return;
     //Ray_t ray;
     //ray.Init(vTracerOrigin, vTracerEnd);
     //unsigned int fMask = MASK_SHOT | CONTENTS_GRATE;

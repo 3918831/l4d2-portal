@@ -22,5 +22,21 @@ int main()
     {P::Budget b;CHECK(b.Take(1,0,0,0));b.CompleteSample(20,20000);b.NextFrame();
      b.CompletePreparation(200);CHECK(!b.Ready(1000));CHECK(b.total==1&&b.completed==1&&b.nextDomain==2);
      b.NextFrame();CHECK(!b.Ready(449));CHECK(b.Take(2,0,0,450));}
-    std::puts("PortalParticipantProbePolicy: 12 frame/gap/domain/quota/slow-stop/wrap/command/preparation groups passed.");
+    // A poisoned owner remains busy until restart. Frame, manual stop and
+    // level shutdown must not consume its 48-model report a second time.
+    {
+        P::StopGate stop;
+        CHECK(stop.Request(false)==P::Stop::Ignore);
+        stop.open=true;
+        unsigned lines=0,models=0;
+        for(unsigned i=0;i<7742;++i)
+            if(stop.Request(false)==P::Stop::Finish){++lines;models+=48;}
+        CHECK(lines==1&&models==48&&!stop.open);
+        CHECK(stop.Request(false)==P::Stop::Ignore);
+        stop.open=true;
+        CHECK(stop.Request(true)==P::Stop::Defer&&stop.open);
+        CHECK(stop.Request(false)==P::Stop::Finish&&!stop.open);
+        CHECK(stop.Request(true)==P::Stop::Ignore);
+    }
+    std::puts("PortalParticipantProbePolicy: frame, quota, commands, preparation and one-shot stop passed.");
 }

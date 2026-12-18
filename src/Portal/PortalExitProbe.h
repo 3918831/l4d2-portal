@@ -18,7 +18,10 @@ namespace PortalExitProbe
         Q::Ray exitLane;
     };
     bool Supported(const G::Frame& entry,const G::Frame& exit);
-    Site Select(const G::Frame& entry,const G::Frame& exit,const Q::Ray&,Sample&);
+    // The read-only control stays level. Live approaches may include the
+    // feet-anchored crouch hull or an airborne player sweep.
+    Site Select(const G::Frame& entry,const G::Frame& exit,const Q::Ray&,Sample&,
+        bool allowCrouch=false,double sideLimit=12.,bool airborne=false,double maxDepth=32.);
     struct Control
     {
         Word handle=UINT32_MAX,mask=0;

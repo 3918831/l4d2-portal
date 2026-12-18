@@ -73,22 +73,52 @@ Result Make(Piece& p)
         if(!duplicate){p.points.push_back(v);if(p.points.size()>256)return Result::Unavailable;}
     }
     if(p.points.size()<4)return Result::Empty;
+    // Plane intersections are doubles, but the native polyhedron stores
+    // floats. Keep the original incidences until each face has been remapped.
+    // ssv1 brush 18 otherwise sends four zero-length edges to VPhysics.
+    std::vector<V> intersections;
+    intersections.swap(p.points);
+    std::vector<Vertex> vertices;
+    vertices.reserve(intersections.size());
+    p.points.reserve(intersections.size());
+    std::array<unsigned,256> index{};
+    for(unsigned i=0;i<intersections.size();++i)
+    {
+        const auto v=Float(intersections[i]);
+        unsigned j=0;
+        for(;j<vertices.size();++j)
+        {
+            const auto& old=vertices[j];
+            if(v.x==old.x&&v.y==old.y&&v.z==old.z)break;
+        }
+        index[i]=j;
+        if(j==vertices.size())
+        {
+            vertices.push_back(v);
+            p.points.push_back(intersections[i]);
+        }
+    }
+    if(p.points.size()<4)return Result::Unavailable;
     double volume=0;
     for(unsigned i=1;i<p.points.size()&&volume<1e-8;i++)for(unsigned j=i+1;j<p.points.size()&&volume<1e-8;j++)for(unsigned k=j+1;k<p.points.size()&&volume<1e-8;k++)
         volume=std::max(volume,std::fabs(Dot(Add(p.points[i],Scale(p.points[0],-1)),Cross(Add(p.points[j],Scale(p.points[0],-1)),Add(p.points[k],Scale(p.points[0],-1))))));
     if(volume<=1e-18)return Result::Empty;if(volume<1e-8)return Result::Unavailable;
     std::vector<Plane> active;
-    for(const auto& plane:p.planes)
-    {
-        unsigned count=0;for(V v:p.points)if(std::fabs(Dot(plane.normal,v)-plane.distance)<=eps)++count;if(count<3)continue;
-        bool duplicate=false;for(const auto& old:active)if(Max(Add(plane.normal,Scale(old.normal,-1)))<1e-8 && std::fabs(plane.distance-old.distance)<eps){duplicate=true;break;}
-        if(!duplicate)active.push_back(plane);
-    }
-    p.planes=std::move(active);
     std::map<std::pair<unsigned,unsigned>,unsigned> edges;std::vector<unsigned> directions,uses;
     for(const auto& plane:p.planes)
     {
-        std::vector<unsigned> face;V center{};for(unsigned i=0;i<p.points.size();i++)if(std::fabs(Dot(plane.normal,p.points[i])-plane.distance)<=eps){face.push_back(i);center=Add(center,p.points[i]);}
+        std::vector<unsigned> face;V center{};
+        for(unsigned i=0;i<intersections.size();++i)
+        {
+            if(std::fabs(Dot(plane.normal,intersections[i])-plane.distance)>eps)continue;
+            const auto vertex=index[i];
+            if(std::find(face.begin(),face.end(),vertex)!=face.end())continue;
+            face.push_back(vertex);center=Add(center,p.points[vertex]);
+        }
+        if(face.size()<3)continue;
+        bool duplicate=false;for(const auto& old:active)if(Max(Add(plane.normal,Scale(old.normal,-1)))<1e-8 && std::fabs(plane.distance-old.distance)<eps){duplicate=true;break;}
+        if(duplicate)continue;
+        active.push_back(plane);
         center=Scale(center,1.0/face.size());V u=Add(p.points[face[0]],Scale(center,-1));u=Scale(u,1/std::sqrt(Dot(u,u)));V v=Cross(plane.normal,u);
         std::sort(face.begin(),face.end(),[&](unsigned a,unsigned b){auto x=Add(p.points[a],Scale(center,-1)),y=Add(p.points[b],Scale(center,-1));return std::atan2(Dot(x,v),Dot(x,u))>std::atan2(Dot(y,v),Dot(y,u));});
         p.polygons.push_back({std::uint16_t(p.refs.size()),std::uint16_t(face.size()),Float(plane.normal)});
@@ -101,7 +131,9 @@ Result Make(Piece& p)
     }
     if(p.points.size()+p.polygons.size()!=p.lines.size()+2 || p.refs.size()>=65536)return Result::Unavailable;
     for(unsigned i=0;i<uses.size();i++)if(uses[i]!=2 || directions[i]!=3)return Result::Unavailable;
-    for(V v:p.points)p.vertices.push_back(Float(v));return Result::Ok;
+    p.planes=std::move(active);
+    p.vertices=std::move(vertices);
+    return Result::Ok;
 }
 Piece Box(V lo,V hi,int brush,Cut cut)
 {

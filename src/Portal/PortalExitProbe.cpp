@@ -29,13 +29,15 @@ namespace PortalExitProbe
         const auto delta=G::Add(entry.center,G::Scale(exit.center,-1));
         return Upright(entry)&&Upright(exit)&&G::Dot(delta,delta)>=128.*128.;
     }
-    Site Select(const G::Frame& entry,const G::Frame& exit,const Q::Ray& ray,Sample& out)
+    Site Select(const G::Frame& entry,const G::Frame& exit,const Q::Ray& ray,Sample& out,
+        bool allowCrouch,double sideLimit,bool airborne,double maxDepth)
     {
         // Quarter turns preserve the shape and offset of this axis-aligned box.
         if(!Supported(entry,exit)||ray.axis||ray.isRay||!ray.swept
-            ||ray.extents[0]!=16||ray.extents[1]!=16||ray.extents[2]!=35.5f
-            ||ray.offset[0]!=0||ray.offset[1]!=0||ray.offset[2]!=-35.5f
-            ||ray.delta[2]!=0)return Site::Other;
+            ||ray.extents[0]!=16||ray.extents[1]!=16
+            ||(ray.extents[2]!=35.5f&&!(allowCrouch&&ray.extents[2]==27.5f))
+            ||ray.offset[0]!=0||ray.offset[1]!=0||ray.offset[2]!=-ray.extents[2]
+            ||(!airborne&&ray.delta[2]!=0))return Site::Other;
         const auto start=Read(ray.start),travel=Read(ray.delta);
         for(unsigned i=0;i<3;++i)
             if(!std::isfinite(start[i])||!std::isfinite(travel[i]))return Site::Other;
@@ -43,8 +45,8 @@ namespace PortalExitProbe
         const auto rel=G::Add(start,G::Scale(entry.center,-1));
         const double depth=G::Dot(rel,forward),advance=-G::Dot(travel,forward);
         const double offset=G::Dot(rel,G::Cross({0,0,1},forward));
-        if(advance>.03&&depth>=15&&depth<=32&&depth-advance<=16.25
-            &&std::fabs(offset)<=12&&std::fabs(rel.z)<=32)
+        if(advance>.03&&depth>=15&&depth<=maxDepth&&depth-advance<=16.25
+            &&std::fabs(offset)<=sideLimit&&std::fabs(rel.z)<=32)
         {
             const auto through=G::Link(exit,entry);
             out.exitStep=Through(ray,through);

@@ -326,6 +326,9 @@
     <ClCompile Include="Portal\PortalTrialCrossing.cpp">
       <FloatingPointModel>Strict</FloatingPointModel>
     </ClCompile>
+    <ClCompile Include="Portal\PortalTrialCrossingHost.cpp">
+      <FloatingPointModel>Strict</FloatingPointModel>
+    </ClCompile>
     <ClCompile Include="Portal\PortalEntryTrial.cpp">
       <FloatingPointModel>Strict</FloatingPointModel>
     </ClCompile>

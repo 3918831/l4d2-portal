@@ -11,6 +11,7 @@ namespace PortalProfileGeometry
     };
     struct Fragment { G::Group group=G::World; G::Piece piece; };
     // Local standing-hull probe only. The observed outline remains immutable.
+    inline constexpr double kStandingClearance=.1;
     PortalApertureQuery::Aperture StandingProbeOpening(const G::Frame&,
         const PortalApertureQuery::Aperture& measured);
     struct Result

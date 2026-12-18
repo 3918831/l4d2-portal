@@ -64,8 +64,7 @@ namespace PortalProfileGeometry
             w=std::fmax(w,std::fabs(measured.vertices[i].left));
             h=std::fmax(h,std::fabs(measured.vertices[i].up));
         }
-        constexpr double clearance=.1;
-        return A::Rectangle(w+clearance,h+clearance);
+        return A::Rectangle(w+kStandingClearance,h+kStandingClearance);
     }
     Result Build(const std::vector<G::Piece>& input,const G::Frame& frame,
         const PortalApertureQuery::Aperture& aperture,const Settings& settings)

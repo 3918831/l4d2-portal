@@ -6,6 +6,24 @@
 namespace G=PortalGroupGeometry;
 int main()
 {
+    // ssv1, drop trial 968, model 48. A stair ramp has 12 plane
+    // intersections but only 8 distinct vertices in the native float hull.
+    {
+        auto ramp=G::Box({-241,-62,8},{-177,194,136},18);
+        const G::V slope{0,.4472135901451111,-.8944271802902222};
+        ramp.planes.push_back({slope,-34.882659912109375,{18,94,14}});
+        ramp.planes.push_back({G::Scale(slope,-1),42.03807830810547,{18,92,15}});
+        if(G::Make(ramp)!=G::Result::Ok||ramp.vertices.size()!=8||ramp.lines.size()!=12
+            ||ramp.polygons.size()!=6||ramp.planes.size()!=6)
+        {std::fprintf(stderr,"ssv1 ramp: %zu vertices, %zu edges, %zu faces\n",
+            ramp.vertices.size(),ramp.lines.size(),ramp.polygons.size());return 1;}
+        assert(ramp.planes[4].source.side==14&&ramp.planes[5].source.side==15);
+        for(const auto& edge:ramp.lines)
+        {
+            const auto a=ramp.vertices[edge.ends[0]],b=ramp.vertices[edge.ends[1]];
+            assert(a.x!=b.x||a.y!=b.y||a.z!=b.z);
+        }
+    }
     const G::V angles[]={{0,0,0},{-90,0,0},{90,0,0},{23,37,11}};
     for(const auto a:angles)
     {
